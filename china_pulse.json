@@ -1,16 +1,16 @@
 {
     "social_pulse": [
         "TAIWAN",
-        "INDIA",
         "ELECTIONS",
+        "INDIA",
         "TAIPEI",
         "LOSES",
-        "LOCAL"
+        "JAPAN"
     ],
     "daily_figurements": {
         "weibo_activity": "SURGING",
         "market_sentiment": "OPTIMISTIC",
         "data_nodes": "58"
     },
-    "last_updated": "04:00 UTC"
+    "last_updated": "04:34 UTC"
 }

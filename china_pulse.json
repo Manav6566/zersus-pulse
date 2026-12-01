@@ -1,16 +1,16 @@
 {
     "social_pulse": [
+        "CRACKDOWN",
         "TAIWAN",
-        "ELECTIONS",
         "INDIA",
-        "TAIPEI",
-        "LOSES",
-        "JAPAN"
+        "CAPITAL",
+        "ELECTIONS",
+        "PAKISTAN"
     ],
     "daily_figurements": {
         "weibo_activity": "SURGING",
         "market_sentiment": "OPTIMISTIC",
         "data_nodes": "58"
     },
-    "last_updated": "04:34 UTC"
+    "last_updated": "12:25 UTC"
 }

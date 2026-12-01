@@ -1,111 +1,111 @@
 [
     {
         "id": 1,
+        "title": "China tackles offshore gambling in widening capital flight crackdown",
+        "summary": "China unveiled sweeping new rules targeting cross-border gambling, escalating a clampdown on capital flight.\nThe measures include ...",
+        "category": "DIPLOMACY",
+        "source": "SCMP Diplomacy",
+        "url": "https://www.scmp.com/plus/economy/china-economy/article/3376428/china-tackles-offshore-gambling-widening-capital-flight-crackdown",
+        "timestamp": "12:25 UTC"
+    },
+    {
+        "id": 2,
+        "title": "Power, temptation and why China will press on with the fight against corruption",
+        "summary": "China’s fight against corruption must be sustained and strengthened or the country risks more cases like that of Shanghai Communis...",
+        "category": "DIPLOMACY",
+        "source": "SCMP Diplomacy",
+        "url": "https://www.scmp.com/news/china/politics/article/3376403/power-temptation-and-why-china-will-press-fight-against-corruption",
+        "timestamp": "12:25 UTC"
+    },
+    {
+        "id": 3,
+        "title": "Anti-corruption drive: China takes another swing at golf, closing dozens of courses",
+        "summary": "Chinese authorities have shut down dozens of golf courses, long seen as a symbol of extravagance by Beijing, in what observers bel...",
+        "category": "DIPLOMACY",
+        "source": "SCMP Diplomacy",
+        "url": "https://www.scmp.com/news/china/politics/article/3376387/anti-corruption-drive-china-takes-another-swing-golf-closing-dozens-courses",
+        "timestamp": "12:25 UTC"
+    },
+    {
+        "id": 4,
+        "title": "Taipei plans a key dialogue with Shanghai but uncertainties remain on both sides",
+        "summary": "Taipei is preparing to host a major cross-strait dialogue soon after the main opposition Kuomintang (KMT) secured a stronghold in ...",
+        "category": "DIPLOMACY",
+        "source": "SCMP Diplomacy",
+        "url": "https://www.scmp.com/news/china/politics/article/3376316/taipei-plans-key-dialogue-shanghai-uncertainties-remain-both-sides",
+        "timestamp": "12:25 UTC"
+    },
+    {
+        "id": 5,
         "title": "Taiwan elections: KMT faces reckoning after setbacks cloud 2028 bid",
         "summary": "Taiwan’s main opposition party, the Kuomintang, faces a period of soul-searching after Saturday’s local election setbacks exposed ...",
         "category": "DIPLOMACY",
         "source": "SCMP Diplomacy",
         "url": "https://www.scmp.com/news/china/politics/article/3376196/taiwan-elections-kmt-faces-reckoning-after-setbacks-cloud-2028-bid",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
-        "id": 2,
+        "id": 6,
         "title": "Foreigners in Shenzhen: the outsiders inside China’s hyper-modern city",
         "summary": "After 15 years in China, entrepreneur Yoann Boudou is still very French. He drinks a double espresso in the mornings, without any ...",
         "category": "DIPLOMACY",
         "source": "SCMP Diplomacy",
         "url": "https://www.scmp.com/news/china/politics/article/3376174/foreigners-shenzhen-outsiders-inside-chinas-hyper-modern-city",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
-        "id": 3,
+        "id": 7,
         "title": "‘The moon is too bright’: is China’s 12345 hotline a victim of its own success?",
         "summary": "When a shopper complained that a durian bought from a street stall in southeastern China was rotten and the vendor had disappeared...",
         "category": "DIPLOMACY",
         "source": "SCMP Diplomacy",
         "url": "https://www.scmp.com/news/china/politics/article/3376005/moon-too-bright-chinas-12345-hotline-victim-its-own-success",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
-        "id": 4,
+        "id": 8,
         "title": "Taiwan’s local election results won’t change cross-strait course, Beijing says",
         "summary": "Shifts in Taiwan’s political landscape will not alter the trajectory of cross-strait relations or stop the trend towards reunifica...",
         "category": "DIPLOMACY",
         "source": "SCMP Diplomacy",
         "url": "https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
-        "id": 5,
+        "id": 9,
         "title": "Must teachers have children? How Chinese schools are facing a rise in ‘irrational’ demands",
         "summary": "Claims that Chinese teachers are being hit by a surge in “irrational” complaints from parents have thrust the country’s deep-seate...",
         "category": "DIPLOMACY",
         "source": "SCMP Diplomacy",
         "url": "https://www.scmp.com/news/china/politics/article/3376047/must-teachers-have-children-how-chinese-schools-are-facing-rise-irrational-demands",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
-        "id": 6,
+        "id": 10,
         "title": "Will the KMT’s setbacks in Taiwan’s local elections affect its chances in 2028?",
         "summary": "Despite its high-profile win in Taipei, the KMT’s setbacks in Taiwan’s local elections – including an unexpected defeat in the cen...",
         "category": "DIPLOMACY",
         "source": "SCMP Diplomacy",
         "url": "https://www.scmp.com/news/china/politics/article/3376160/will-kmts-setbacks-taiwans-local-elections-affect-its-chances-2028",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
-        "id": 7,
+        "id": 11,
         "title": "Taiwan elections: KMT holds Taipei, New Taipei but loses Taichung as challenges rise",
         "summary": "Wayne Chiang Wan-an of the Kuomintang secured a second term as Taipei mayor on Saturday, fending off an unexpectedly strong challe...",
         "category": "DIPLOMACY",
         "source": "SCMP Diplomacy",
         "url": "https://www.scmp.com/news/china/politics/article/3376154/taiwan-elections-kmt-holds-taipei-new-taipei-loses-taichung-challenges-rise",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
-        "id": 8,
+        "id": 12,
         "title": "Taiwan elections: KMT loses 25-year hold on Hsinchu tech hub in magistrate vote",
         "summary": "Kuomintang candidate Hsu Hsin-ying lost the Hsinchu county magistrate election on Saturday, failing to retain the main opposition ...",
         "category": "DIPLOMACY",
         "source": "SCMP Diplomacy",
         "url": "https://www.scmp.com/news/china/politics/article/3376147/taiwan-elections-kmt-loses-25-year-hold-hsinchu-tech-hub-magistrate-vote",
-        "timestamp": "04:34 UTC"
-    },
-    {
-        "id": 9,
-        "title": "Taiwan elections: KMT loses Yilan county in setback ahead of 2028 general election",
-        "summary": "Kuomintang legislator Wu Tsung-hsien lost the Yilan magistrate election, failing to defend the Taiwanese opposition party’s leader...",
-        "category": "DIPLOMACY",
-        "source": "SCMP Diplomacy",
-        "url": "https://www.scmp.com/news/china/politics/article/3376122/taiwan-elections-kmt-loses-yilan-county-setback-ahead-2028-general-election",
-        "timestamp": "04:34 UTC"
-    },
-    {
-        "id": 10,
-        "title": "KMT extends 21-year grip on New Taipei as Lee Shu-chuan beats DPP’s Su Chiao-hui",
-        "summary": "Kuomintang candidate Lee Shu-chuan won the New Taipei City mayoral election on Saturday, extending the party’s 21-year leadership ...",
-        "category": "DIPLOMACY",
-        "source": "SCMP Diplomacy",
-        "url": "https://www.scmp.com/news/china/politics/article/3376145/kmt-extends-21-year-grip-new-taipei-lee-shu-chuan-beats-dpps-su-chiao-hui",
-        "timestamp": "04:34 UTC"
-    },
-    {
-        "id": 11,
-        "title": "Taiwan elections: KMT’s Johnny Chiang loses key Taichung race in possible 2028 blow",
-        "summary": "The Kuomintang suffered a major setback in central Taiwan’s key battleground of Taichung on Saturday as Johnny Chiang Chi-chen los...",
-        "category": "DIPLOMACY",
-        "source": "SCMP Diplomacy",
-        "url": "https://www.scmp.com/news/china/politics/article/3376143/taiwan-elections-kmts-johnny-chiang-loses-key-taichung-race-possible-2028-blow",
-        "timestamp": "04:34 UTC"
-    },
-    {
-        "id": 12,
-        "title": "KMT challenger Ko Chih-en falls short as DPP retains Kaohsiung stronghold",
-        "summary": "Kuomintang candidate Ko Chih-en lost the Kaohsiung mayoral election on Saturday, falling short in her bid to flip control of the s...",
-        "category": "DIPLOMACY",
-        "source": "SCMP Diplomacy",
-        "url": "https://www.scmp.com/news/china/politics/article/3376141/kmt-challenger-ko-chih-en-falls-short-dpp-retains-kaohsiung-stronghold",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 13,
@@ -114,7 +114,7 @@
         "category": "DEFENCE",
         "source": "Defense News Asia",
         "url": "https://www.defensenews.com/global/asia-pacific/2026/11/25/japan-to-use-indian-ranges-for-long-range-missile-training-under-new-pact/",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 14,
@@ -123,7 +123,7 @@
         "category": "DEFENCE",
         "source": "Defense News Asia",
         "url": "https://www.defensenews.com/global/asia-pacific/2026/11/24/from-horsepower-to-firepower-japan-draws-auto-suppliers-into-major-arms-buildup/",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 15,
@@ -132,7 +132,7 @@
         "category": "DEFENCE",
         "source": "Defense News Asia",
         "url": "https://www.defensenews.com/global/asia-pacific/2026/11/23/chinas-fourth-aircraft-carrier-bigger-than-others-and-nuclear-powered-nears-completion/",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 16,
@@ -141,7 +141,7 @@
         "category": "DEFENCE",
         "source": "Defense News Asia",
         "url": "https://www.defensenews.com/global/asia-pacific/2026/11/20/trump-xi-agreed-that-military-ai-decisions-should-involve-humans-bessent-says/",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 17,
@@ -150,7 +150,7 @@
         "category": "DEFENCE",
         "source": "Defense News Asia",
         "url": "https://www.defensenews.com/opinion/2026/11/19/japanese-nuclear-submarines-are-a-bad-idea-for-east-china-sea-security-for-now/",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 18,
@@ -159,7 +159,7 @@
         "category": "DEFENCE",
         "source": "Defense News Asia",
         "url": "https://www.defensenews.com/global/the-americas/2026/11/18/us-surges-power-projection-to-westernmost-island-chain-as-russia-china-loom/",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 19,
@@ -168,7 +168,7 @@
         "category": "DEFENCE",
         "source": "Defense News Asia",
         "url": "https://www.defensenews.com/global/asia-pacific/2026/11/17/new-pact-positions-the-philippines-as-a-defense-hub-for-australian-troops/",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 20,
@@ -177,7 +177,7 @@
         "category": "DEFENCE",
         "source": "Defense News Asia",
         "url": "https://www.defensenews.com/air/2026/11/16/first-permanently-assigned-f-15exs-touch-down-at-kadena-air-base/",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 21,
@@ -186,7 +186,7 @@
         "category": "DEFENCE",
         "source": "Defense News Asia",
         "url": "https://www.defensenews.com/global/asia-pacific/2026/11/16/china-has-normalized-naval-presence-near-japan-since-political-spat-of-2025/",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 22,
@@ -195,7 +195,7 @@
         "category": "DEFENCE",
         "source": "Defense News Asia",
         "url": "https://www.defensenews.com/global/asia-pacific/2026/11/06/us-air-force-eyes-reviving-wwii-air-bases-in-the-pacific/",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 23,
@@ -204,7 +204,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/opinion/china-opinion/article/3373304/midterm-swing-wont-change-trajectory-us-china-rivalry",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 24,
@@ -213,7 +213,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/news/china/money-wealth/article/3372235/icbc-makes-history-record-us19-billion-ipo-dual-listing-2006-scmp-archive",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 25,
@@ -222,7 +222,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/news/china/money-wealth/article/3372032/leading-chinese-economic-commentator-ren-zepings-social-media-account-restricted",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 26,
@@ -231,7 +231,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/opinion/china-opinion/article/3371259/chinas-offshore-tax-crackdown-could-inadvertently-fuel-digital-dollar-boom",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 27,
@@ -240,7 +240,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/opinion/china-opinion/article/3368293/chinas-industrial-strengths-must-also-benefit-its-trading-partners",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 28,
@@ -249,7 +249,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/opinion/china-opinion/article/3368285/chinas-top-priority-should-be-wages-not-ai",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 29,
@@ -258,7 +258,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/business/china-business/article/3364770/chinese-regulators-slap-us78m-penalty-guotai-haitong-arm-amid-capital-flow-crackdown",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 30,
@@ -267,7 +267,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/news/us/economy-trade-business/article/3359912/chinas-biggest-daily-us-soybean-order-confirmation-xi-trump-summit-pact",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 31,
@@ -276,7 +276,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/opinion/china-opinion/article/3358927/when-and-how-will-china-ease-capital-controls",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 32,
@@ -285,7 +285,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/news/china/money-wealth/article/3357971/european-central-banks-president-lagarde-urges-talks-yuan-undervaluation",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 33,
@@ -294,7 +294,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3355567/hong-kong-emerging-leading-capital-hub-multipolar-era",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 34,
@@ -303,222 +303,222 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/business/banking-finance/article/3355729/chinas-tiger-brokers-reports-strong-results-no-mention-trading-crackdown",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 35,
+        "title": "The mysterious downfall of Shanghai’s party boss",
+        "summary": "Chen Jining was a model technocrat on track for the highest echelons of China’s leadership",
+        "category": "MARKETS",
+        "source": "Financial Times China",
+        "url": "https://www.ft.com/content/f40035b1-c9ad-4ae5-972f-78a03acb7cd9?syn-25a6b1a6=1",
+        "timestamp": "12:25 UTC"
+    },
+    {
+        "id": 36,
+        "title": "Trump is making his tariff wall impossible to dismantle",
+        "summary": "Restrictive trade policies are notoriously tricky to lift once vested interests come to rely on them",
+        "category": "MARKETS",
+        "source": "Financial Times China",
+        "url": "https://www.ft.com/content/bb3d3992-33df-416d-bc63-4e610983a55f",
+        "timestamp": "12:25 UTC"
+    },
+    {
+        "id": 37,
+        "title": "Nscale’s Chinese AI deals face scrutiny amid new US chip controls",
+        "summary": "UK-based neocloud’s lease agreements with Chinese customers are more extensive than previously understood",
+        "category": "MARKETS",
+        "source": "Financial Times China",
+        "url": "https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f?syn-25a6b1a6=1",
+        "timestamp": "12:25 UTC"
+    },
+    {
+        "id": 38,
+        "title": "Drake’s Junyin Gibson on making ‘a place feel like home’ at Christmas",
+        "summary": "The menswear designer puts his own cultural spin on the holidays",
+        "category": "MARKETS",
+        "source": "Financial Times China",
+        "url": "https://www.ft.com/content/c1faadf5-fbf7-4654-9359-8c6bf06d43b2",
+        "timestamp": "12:25 UTC"
+    },
+    {
+        "id": 39,
+        "title": "Angelica Cheung: ‘Lots of champagne, lots of English festive food, but no turkey’",
+        "summary": "In Hong Kong, New Year’s Day is the main event for the former Vogue China editor-in-chief but Christmas has taken on special meani...",
+        "category": "MARKETS",
+        "source": "Financial Times China",
+        "url": "https://www.ft.com/content/9e1d6b1b-b563-4d23-91d1-ce66467412f8?syn-25a6b1a6=1",
+        "timestamp": "12:25 UTC"
+    },
+    {
+        "id": 40,
+        "title": "From Monte Carlo to Macau, casinos will never lose their glamour",
+        "summary": "The house may always have the edge, but that has never stopped the world’s wealthiest gamblers coming back for more",
+        "category": "MARKETS",
+        "source": "Financial Times China",
+        "url": "https://www.ft.com/content/b57a3980-9542-47d4-8fee-9c2f9ebab16d",
+        "timestamp": "12:25 UTC"
+    },
+    {
+        "id": 41,
+        "title": "North Korea’s Kim Jong Un in China for talks with Xi Jinping",
+        "summary": "Analysts say visit aimed at deepening countries’ economic and geopolitical partnership",
+        "category": "MARKETS",
+        "source": "Financial Times China",
+        "url": "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706",
+        "timestamp": "12:25 UTC"
+    },
+    {
+        "id": 42,
+        "title": "US warns American companies of ‘heightened’ business risks in China",
+        "summary": "Washington says Beijing’s rules around supply chains and compliance with foreign laws ‘fundamentally altered the landscape’",
+        "category": "MARKETS",
+        "source": "Financial Times China",
+        "url": "https://www.ft.com/content/152cfafc-4f9e-4641-936b-a39d26db8a64?syn-25a6b1a6=1",
+        "timestamp": "12:25 UTC"
+    },
+    {
+        "id": 43,
+        "title": "China controls export of ‘legged’ robots with possible military use",
+        "summary": "New rules cover some advanced humanoid automatons as Beijing builds chokeholds in advanced technologies",
+        "category": "MARKETS",
+        "source": "Financial Times China",
+        "url": "https://www.ft.com/content/0d6a477b-dd91-4a77-bfe8-b8895ee67d19?syn-25a6b1a6=1",
+        "timestamp": "12:25 UTC"
+    },
+    {
+        "id": 44,
+        "title": "China widens lead in clinical trials as west falls behind",
+        "summary": "European drugmakers warn that the continent risks losing out on medical innovation",
+        "category": "MARKETS",
+        "source": "Financial Times China",
+        "url": "https://www.ft.com/content/4e240bc0-92bb-4b6e-9a02-ea1fe54801ab?syn-25a6b1a6=1",
+        "timestamp": "12:25 UTC"
+    },
+    {
+        "id": 45,
+        "title": "Simmons & Simmons plans China expansion with Shanghai licence bid",
+        "summary": "Joint operation office application by UK ‘silver circle’ law firm follows exodus of US rivals",
+        "category": "MARKETS",
+        "source": "Financial Times China",
+        "url": "https://www.ft.com/content/d2c73ae0-9bdc-45d9-b1b8-66ac1995ccba?syn-25a6b1a6=1",
+        "timestamp": "12:25 UTC"
+    },
+    {
+        "id": 46,
         "title": "China’s green energy trading revolution",
         "summary": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
         "category": "MARKETS",
         "source": "Financial Times China",
         "url": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
-        "timestamp": "04:34 UTC"
-    },
-    {
-        "id": 36,
-        "title": "The Chinese car champion turning to police and nurse robots",
-        "summary": "Jaecoo owner Chery tries to make up lost ground after coming late to EV revolution",
-        "category": "MARKETS",
-        "source": "Financial Times China",
-        "url": "https://www.ft.com/content/f83dd2dc-f51e-4151-9139-cf1918eb9d0a?syn-25a6b1a6=1",
-        "timestamp": "04:34 UTC"
-    },
-    {
-        "id": 37,
-        "title": "The  ‘diehard separatist’ shaking up Taipei’s election",
-        "summary": "Local polls across Taiwan are a test of support for the governing DPP ahead of crucial presidential vote in 2028",
-        "category": "MARKETS",
-        "source": "Financial Times China",
-        "url": "https://www.ft.com/content/1953fdc7-b061-4a0c-86c5-5ffd00ebcec4?syn-25a6b1a6=1",
-        "timestamp": "04:34 UTC"
-    },
-    {
-        "id": 38,
-        "title": "EU weighs tighter export controls to prevent battery waste going to China",
-        "summary": "‘Black mass’ containing key minerals is often processed abroad and the extracted metals re-exported to Europe",
-        "category": "MARKETS",
-        "source": "Financial Times China",
-        "url": "https://www.ft.com/content/a8ecccda-f986-4ae9-9f45-9470d2be8c65?syn-25a6b1a6=1",
-        "timestamp": "04:34 UTC"
-    },
-    {
-        "id": 39,
-        "title": "Japanese carmakers’ sales collapse amid China market plunge",
-        "summary": "Nissan’s October sales in the country tumbled 67%, the lowest monthly figure since the Covid-19 pandemic",
-        "category": "MARKETS",
-        "source": "Financial Times China",
-        "url": "https://www.ft.com/content/f627ff39-58e4-4def-8e79-794d3dc2996b?syn-25a6b1a6=1",
-        "timestamp": "04:34 UTC"
-    },
-    {
-        "id": 40,
-        "title": "Chinese shares soar after Beijing signals more support",
-        "summary": "Biggest one-day rise for CSI 300 index in two years following months of weakness",
-        "category": "MARKETS",
-        "source": "Financial Times China",
-        "url": "https://www.ft.com/content/fedc6392-ad25-43e4-9d9f-20216cbf331e?syn-25a6b1a6=1",
-        "timestamp": "04:34 UTC"
-    },
-    {
-        "id": 41,
-        "title": "Hong Kong seeks to lure sovereign wealth funds with tax breaks",
-        "summary": "Move comes after some global investors pulled out or scaled back teams in Asian financial hub",
-        "category": "MARKETS",
-        "source": "Financial Times China",
-        "url": "https://www.ft.com/content/0285a2eb-5312-443d-bd60-b094af9575b1?syn-25a6b1a6=1",
-        "timestamp": "04:34 UTC"
-    },
-    {
-        "id": 42,
-        "title": "China’s super-rich have a new obsession: million-dollar fish",
-        "summary": "Collectors are spending fortunes on koi, but an economic slowdown and Beijing’s crackdown on conspicuous wealth are threatening th...",
-        "category": "MARKETS",
-        "source": "Financial Times China",
-        "url": "https://www.ft.com/content/5a8b6b3c-c293-4f38-9f14-f5cc6cf98a34?syn-25a6b1a6=1",
-        "timestamp": "04:34 UTC"
-    },
-    {
-        "id": 43,
-        "title": "Rest of the world plays catch-up with China’s solar power dominance",
-        "summary": "Europe, India and the US are all investing in domestic manufacturing capacity but have a long way to go to reduce their reliance o...",
-        "category": "MARKETS",
-        "source": "Financial Times China",
-        "url": "https://www.ft.com/content/8aafaa00-9b46-4513-9be9-b5ec5c6d123f?syn-25a6b1a6=1",
-        "timestamp": "04:34 UTC"
-    },
-    {
-        "id": 44,
-        "title": "China’s wind turbine makers look abroad as pressures grow at home",
-        "summary": "A highly competitive domestic market has driven a rapid international expansion in recent years with a focus on emerging markets d...",
-        "category": "MARKETS",
-        "source": "Financial Times China",
-        "url": "https://www.ft.com/content/f683c0d1-c48e-45fe-a0bb-666380299b31?syn-25a6b1a6=1",
-        "timestamp": "04:34 UTC"
-    },
-    {
-        "id": 45,
-        "title": "Chinese households shed billions in consumer debt",
-        "summary": "A three-year decline in mortgages in China is now spreading to consumer loans",
-        "category": "MARKETS",
-        "source": "Financial Times China",
-        "url": "https://www.ft.com/content/8c5e0298-58f0-47e9-a843-513178d9fa2e?syn-25a6b1a6=1",
-        "timestamp": "04:34 UTC"
-    },
-    {
-        "id": 46,
-        "title": "Trafigura calls for greater European metals support after zinc shutdown",
-        "summary": "The trading house will close Dutch zinc operations after calling for greater government help with power costs",
-        "category": "MARKETS",
-        "source": "Financial Times China",
-        "url": "https://www.ft.com/content/bece6b13-2af4-4704-8511-ac460985582f?syn-25a6b1a6=1",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
         "id": 47,
+        "title": "Afghan-Pakistan gas plans get a Saudi-led revival amid Hormuz turmoil",
+        "summary": "With the future of Gulf energy supply chains in the balance because of the wars in Iran and Yemen, efforts are under way to revive...",
+        "category": "SCIENCE",
+        "source": "SCMP Tech",
+        "url": "https://www.scmp.com/week-asia/economics/article/3376435/afghan-pakistan-gas-plans-get-saudi-led-revival-amid-hormuz-turmoil",
+        "timestamp": "12:25 UTC"
+    },
+    {
+        "id": 48,
+        "title": "Asia must act on Myanmar genocide verdict so Rohingya can go home",
+        "summary": "For nine years, the Rohingya waited for the world to formally recognise what had been done to them. On November 19, they gathered ...",
+        "category": "SCIENCE",
+        "source": "SCMP Tech",
+        "url": "https://www.scmp.com/opinion/asia-opinion/article/3376336/asia-must-act-myanmar-genocide-verdict-so-rohingya-can-go-home",
+        "timestamp": "12:25 UTC"
+    },
+    {
+        "id": 49,
+        "title": "Troops to Saudi Arabia, outreach to Iran: Pakistan’s ‘calculated risks’",
+        "summary": "Pakistan’s decision to deploy troops to Saudi Arabia appears to be a calculated attempt to honour its commitments to a long-standi...",
+        "category": "SCIENCE",
+        "source": "SCMP Tech",
+        "url": "https://www.scmp.com/week-asia/politics/article/3376399/troops-saudi-arabia-outreach-iran-pakistans-calculated-risks",
+        "timestamp": "12:25 UTC"
+    },
+    {
+        "id": 50,
+        "title": "India’s Gandhi warns of ‘death of democracy’ over Modi’s parliament expansion",
+        "summary": "India’s government introduced legislation on Monday to expand parliament by 50 per cent, redraw electoral boundaries and reserve s...",
+        "category": "SCIENCE",
+        "source": "SCMP Tech",
+        "url": "https://www.scmp.com/news/asia/south-asia/article/3376267/indias-gandhi-warns-death-democracy-over-modis-parliament-expansion",
+        "timestamp": "12:25 UTC"
+    },
+    {
+        "id": 51,
+        "title": "Pakistan police hunt gunmen after 11 miners killed in Balochistan amid rising militancy",
+        "summary": "Gunmen in Pakistan’s southwest abducted and killed 11 coal miners on Sunday, a police official said, during a wave of militancy in...",
+        "category": "SCIENCE",
+        "source": "SCMP Tech",
+        "url": "https://www.scmp.com/news/asia/south-asia/article/3376259/pakistan-police-hunt-gunmen-after-11-miners-killed-balochistan-amid-rising-militancy",
+        "timestamp": "12:25 UTC"
+    },
+    {
+        "id": 52,
         "title": "2 dead in Bangladesh unrest after Hasina announces she will end exile",
         "summary": "Bangladeshi ruling party supporters have clashed with the supporters of a deposed former prime minister, leaving two people dead a...",
         "category": "SCIENCE",
         "source": "SCMP Tech",
         "url": "https://www.scmp.com/news/asia/south-asia/article/3376204/2-dead-bangladesh-unrest-after-hasina-announces-she-will-end-exile",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
-        "id": 48,
+        "id": 53,
         "title": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
         "summary": "Pakistan’s military announced on Sunday that it will send troops to help strengthen Saudi Arabia’s defences following attacks by Y...",
         "category": "SCIENCE",
         "source": "SCMP Tech",
         "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
-        "id": 49,
+        "id": 54,
         "title": "India finds unsafe Bisleri sample due to bacteria amid bottled water crackdown",
         "summary": "Indian authorities have found a sample of Bisleri-branded water to be unsafe due to coliform bacteria, a regulatory document shows...",
         "category": "SCIENCE",
         "source": "SCMP Tech",
         "url": "https://www.scmp.com/news/asia/south-asia/article/3376119/india-finds-unsafe-bisleri-sample-due-bacteria-amid-bottled-water-crackdown",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
-        "id": 50,
+        "id": 55,
         "title": "Indian police rescue 164 Malaysians and Indonesians from Delhi scam ring",
         "summary": "Indian police said they had rescued 164 foreign nationals allegedly trafficked into the country and forced to commit online fraud,...",
         "category": "SCIENCE",
         "source": "SCMP Tech",
         "url": "https://www.scmp.com/news/asia/south-asia/article/3376096/indian-police-rescue-164-malaysians-and-indonesians-delhi-scam-ring",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
-        "id": 51,
+        "id": 56,
         "title": "EU seeks bigger Indian Ocean security role without rattling India",
         "summary": "The European Union’s push to strengthen its security role in the Indian Ocean could give smaller countries more options for defenc...",
         "category": "SCIENCE",
         "source": "SCMP Tech",
         "url": "https://www.scmp.com/week-asia/politics/article/3375969/eu-seeks-bigger-indian-ocean-security-role-without-rattling-india",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
-        "id": 52,
+        "id": 57,
         "title": "Modi questions corporate India on jobs and wages. Will business leaders do more?",
         "summary": "Prime Minister Narendra Modi’s observation that Indian companies were failing to create more jobs and raise wages despite governme...",
         "category": "SCIENCE",
         "source": "SCMP Tech",
         "url": "https://www.scmp.com/week-asia/economics/article/3375959/modi-questions-corporate-india-jobs-and-wages-will-business-leaders-do-more",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     },
     {
-        "id": 53,
+        "id": 58,
         "title": "India asks Netflix to keep Pakistani Urdu drama off local screens",
         "summary": "Prime Minister Narendra Modi’s government has asked ⁠global streaming ⁠giant Netflix not to air ⁠a Pakistani series in India, medi...",
         "category": "SCIENCE",
         "source": "SCMP Tech",
         "url": "https://www.scmp.com/news/asia/south-asia/article/3375924/modis-government-urges-netflix-keep-pakistani-urdu-drama-indian-screens",
-        "timestamp": "04:34 UTC"
-    },
-    {
-        "id": 54,
-        "title": "Nepal starts legal process to declare 4,000 dead 3 months after fatal floods",
-        "summary": "Nepal had begun a process to legally declare dead thousands of people still missing after its catastrophic summer floods, authorit...",
-        "category": "SCIENCE",
-        "source": "SCMP Tech",
-        "url": "https://www.scmp.com/news/asia/south-asia/article/3375910/nepal-starts-legal-process-declare-4000-dead-3-months-after-fatal-floods",
-        "timestamp": "04:34 UTC"
-    },
-    {
-        "id": 55,
-        "title": "Bangladesh garment workers win 36% minimum wage rise after protests",
-        "summary": "Bangladesh’s garment workers won a 36 per cent minimum wage increase on Wednesday, officials said, after weeks of sometimes violen...",
-        "category": "SCIENCE",
-        "source": "SCMP Tech",
-        "url": "https://www.scmp.com/news/asia/south-asia/article/3375787/bangladesh-garment-workers-win-36-minimum-wage-rise-after-protests",
-        "timestamp": "04:34 UTC"
-    },
-    {
-        "id": 56,
-        "title": "Nepal hedges between ‘2 Asian giants’ as ties with India thaw",
-        "summary": "Nepalese Prime Minister Balendra Shah’s rapprochement with India highlights what analysts call the Himalayan nation’s delicate bal...",
-        "category": "SCIENCE",
-        "source": "SCMP Tech",
-        "url": "https://www.scmp.com/week-asia/politics/article/3375772/nepal-hedges-between-two-asian-giants-ties-india-thaw",
-        "timestamp": "04:34 UTC"
-    },
-    {
-        "id": 57,
-        "title": "Meta officials meet India’s Congress party to calm social media takedown row",
-        "summary": "Meta Platforms’ top executives in India held closed-door talks ⁠with the country’s opposition Congress party as the two sides try ...",
-        "category": "SCIENCE",
-        "source": "SCMP Tech",
-        "url": "https://www.scmp.com/news/asia/south-asia/article/3375747/meta-officials-meet-indias-congress-party-calm-social-media-takedown-row",
-        "timestamp": "04:34 UTC"
-    },
-    {
-        "id": 58,
-        "title": "Why Japan is taking its missile drills to Indian soil",
-        "summary": "India’s decision to allow Japanese forces to conduct live-fire missile drills at its firing ranges signals a new level of cooperat...",
-        "category": "SCIENCE",
-        "source": "SCMP Tech",
-        "url": "https://www.scmp.com/week-asia/politics/article/3375590/why-japan-taking-its-missile-drills-indian-soil",
-        "timestamp": "04:34 UTC"
+        "timestamp": "12:25 UTC"
     }
 ]

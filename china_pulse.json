@@ -1,16 +1,16 @@
 {
     "social_pulse": [
-        "CRACKDOWN",
-        "HUANG",
-        "CAPITAL",
         "INDIA",
-        "PAKISTAN",
-        "TAIWAN"
+        "CAPITAL",
+        "CRACKDOWN",
+        "CORRUPTION",
+        "RELATIONS",
+        "HUANG"
     ],
     "daily_figurements": {
         "weibo_activity": "SURGING",
         "market_sentiment": "OPTIMISTIC",
         "data_nodes": "58"
     },
-    "last_updated": "18:38 UTC"
+    "last_updated": "22:22 UTC"
 }

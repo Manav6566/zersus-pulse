@@ -1,16 +1,16 @@
 {
     "social_pulse": [
-        "INDIA",
-        "CAPITAL",
-        "CRACKDOWN",
-        "TRUMP",
         "PARTY",
-        "RELATIONS"
+        "INDIA",
+        "PAKISTAN",
+        "CHIEF",
+        "SECURITY",
+        "KILLED"
     ],
     "daily_figurements": {
         "weibo_activity": "SURGING",
         "market_sentiment": "OPTIMISTIC",
         "data_nodes": "58"
     },
-    "last_updated": "04:43 UTC"
+    "last_updated": "08:42 UTC"
 }

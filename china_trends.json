@@ -1,111 +1,111 @@
 [
     {
         "id": 1,
+        "title": "A rare sight: China’s Peng Liyuan makes public appearance in military uniform",
+        "summary": "Peng Liyuan, the wife of China’s president, has made a rare public appearance in military uniform at a major domestic political ga...",
+        "category": "DIPLOMACY",
+        "source": "SCMP Diplomacy",
+        "url": "https://www.scmp.com/news/china/politics/article/3377522/chinas-peng-liyuan-makes-rare-public-appearance-military-uniform",
+        "timestamp": "11:37 UTC"
+    },
+    {
+        "id": 2,
+        "title": "Stabilise, reset, deliver: what Zhang Guoqing’s Shanghai mission looks like",
+        "summary": "As Vice-Premier Zhang Guoqing steps in to lead China’s financial hub following the shock ousting of Politburo member Chen Jining, ...",
+        "category": "DIPLOMACY",
+        "source": "SCMP Diplomacy",
+        "url": "https://www.scmp.com/news/china/politics/article/3377434/stabilise-reset-deliver-what-zhang-guoqings-shanghai-mission-looks",
+        "timestamp": "11:37 UTC"
+    },
+    {
+        "id": 3,
+        "title": "China executes former Nanjing official in rare death penalty case over US$330m bribery",
+        "summary": "Beijing on Wednesday executed a former municipal economic official convicted of massive bribery in a rare capital punishment case ...",
+        "category": "DIPLOMACY",
+        "source": "SCMP Diplomacy",
+        "url": "https://www.scmp.com/news/china/politics/article/3377468/china-executes-former-nanjing-official-rare-death-penalty-case-over-us330m-bribery",
+        "timestamp": "11:37 UTC"
+    },
+    {
+        "id": 4,
+        "title": "Western ‘double standards’ hinder China’s anti-corruption push, Beijing official warns",
+        "summary": "Western “political prejudices” and “double standards” are complicating China’s push for international anti-corruption cooperation,...",
+        "category": "DIPLOMACY",
+        "source": "SCMP Diplomacy",
+        "url": "https://www.scmp.com/news/china/politics/article/3377448/western-double-standards-hinder-chinas-anti-corruption-push-beijing-official-warns",
+        "timestamp": "11:37 UTC"
+    },
+    {
+        "id": 5,
+        "title": "Taiwan bars 2 Shanghai officials from Taipei forum, clears vice-mayor",
+        "summary": "Taiwan has cleared Shanghai’s vice-mayor to attend the annual Twin-City Forum in Taipei next Wednesday – the first major cross-str...",
+        "category": "DIPLOMACY",
+        "source": "SCMP Diplomacy",
+        "url": "https://www.scmp.com/news/china/politics/article/3377407/taiwan-bars-two-shanghai-officials-taipei-forum-clears-vice-mayor",
+        "timestamp": "11:37 UTC"
+    },
+    {
+        "id": 6,
         "title": "PLA targets ‘pernicious influence’ of disgraced officials in China-wide campaign",
         "summary": "Military officers across China have renewed their commitment to eradicating the “lingering pernicious influence” of disgraced offi...",
         "category": "DIPLOMACY",
         "source": "SCMP Diplomacy",
         "url": "https://www.scmp.com/news/china/politics/article/3377289/pla-targets-pernicious-influence-disgraced-officials-china-wide-campaign",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
-        "id": 2,
+        "id": 7,
         "title": "China’s subsidies fuel global industrial policy arms race, report finds",
         "summary": "China spends more on subsidies and other forms of industrial policy than any country in the world, although other nations, includi...",
         "category": "DIPLOMACY",
         "source": "SCMP Diplomacy",
         "url": "https://www.scmp.com/news/china/article/3377200/chinas-subsidies-fuel-global-industrial-policy-arms-race-report-finds",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
-        "id": 3,
+        "id": 8,
         "title": "December Politburo meeting readout",
         "summary": "This is the official English translation of the original Chinese document released by Xinhua.",
         "category": "DIPLOMACY",
         "source": "SCMP Diplomacy",
         "url": "https://www.scmp.com/plus/economy/china-economy/article/3377269/december-politburo-meeting-readout",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
-        "id": 4,
+        "id": 9,
         "title": "How Chinese Vice-Premier Zhang Guoqing’s dual Shanghai role buys Beijing time before 2027",
         "summary": "Mirroring a 2012 crisis-management playbook, Beijing’s decision to send veteran “firefighter” Vice-Premier Zhang Guoqing to lead S...",
         "category": "DIPLOMACY",
         "source": "SCMP Diplomacy",
         "url": "https://www.scmp.com/news/china/politics/article/3377262/how-chinese-vice-premier-zhang-guoqings-dual-shanghai-role-buys-beijing-time-2027",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
-        "id": 5,
+        "id": 10,
         "title": "Vice-Premier Zhang Guoqing replaces ousted Shanghai party chief",
         "summary": "Zhang Guoqing has been appointed as Communist Party secretary of Shanghai, replacing Chen Jining, who has been placed under invest...",
         "category": "DIPLOMACY",
         "source": "SCMP Diplomacy",
         "url": "https://www.scmp.com/news/china/politics/article/3377155/vice-premier-zhang-guoqing-replace-ousted-shanghai-party-chief",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
-        "id": 6,
+        "id": 11,
         "title": "What ‘unwritten rules’ are eroding China’s government and corrupting the party?",
         "summary": "“Unwritten rules” are eroding at the Communist Party through backroom deals and must be eradicated by a sustained anti-corruption ...",
         "category": "DIPLOMACY",
         "source": "SCMP Diplomacy",
         "url": "https://www.scmp.com/news/china/politics/article/3377105/what-unwritten-rules-are-eroding-chinas-government-and-corrupting-party",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
-        "id": 7,
+        "id": 12,
         "title": "Ex-public security official Meng Qingfeng, who led Operation Fox Hunt, under investigation",
         "summary": "Meng Qingfeng, a former vice-minister of public security who oversaw Beijing’s campaign to track down fugitive officials, is under...",
         "category": "DIPLOMACY",
         "source": "SCMP Diplomacy",
         "url": "https://www.scmp.com/news/china/politics/article/3377050/ex-public-security-official-meng-qingfeng-who-led-operation-fox-hunt-under-investigation",
-        "timestamp": "08:02 UTC"
-    },
-    {
-        "id": 8,
-        "title": "KMT chair Cheng’s post-election checklist: cross-strait policy divide, party leadership",
-        "summary": "The chairwoman of Taiwan’s main opposition Kuomintang (KMT) faces an urgent task to address structural weaknesses following the pa...",
-        "category": "DIPLOMACY",
-        "source": "SCMP Diplomacy",
-        "url": "https://www.scmp.com/news/china/politics/article/3376978/kmt-chair-chengs-post-election-checklist-cross-strait-policy-divide-party-leadership",
-        "timestamp": "08:02 UTC"
-    },
-    {
-        "id": 9,
-        "title": "26 killed in smoke-filled tunnel after truck catches fire in China’s Fujian province",
-        "summary": "Twenty-six people were killed after a truck caught fire inside a tunnel in China’s southeastern Fujian province around midnight, s...",
-        "category": "DIPLOMACY",
-        "source": "SCMP Diplomacy",
-        "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
-        "timestamp": "08:02 UTC"
-    },
-    {
-        "id": 10,
-        "title": "New chief of outlying Taiwanese island Quemoy wastes no time in reaching out to Beijing",
-        "summary": "A Taiwanese lawmaker travelled to Beijing just two days after she was elected as head of a small island near the Chinese mainland ...",
-        "category": "DIPLOMACY",
-        "source": "SCMP Diplomacy",
-        "url": "https://www.scmp.com/news/china/politics/article/3376909/new-chief-outlying-taiwanese-island-quemoy-wastes-no-time-reaching-out-beijing",
-        "timestamp": "08:02 UTC"
-    },
-    {
-        "id": 11,
-        "title": "China pursues ethnic unity despite ‘multiple risks’ such as foreign interference: official",
-        "summary": "China’s top ethnic affairs official has warned that mounting foreign pushback over so-called ethnic issues is complicating Beijing...",
-        "category": "DIPLOMACY",
-        "source": "SCMP Diplomacy",
-        "url": "https://www.scmp.com/news/china/politics/article/3376896/china-pursues-ethnic-unity-despite-headwinds-such-foreign-interference-official",
-        "timestamp": "08:02 UTC"
-    },
-    {
-        "id": 12,
-        "title": "China state media outlet criticises ‘simplistic’ denial of Harbin bathhouse rumour",
-        "summary": "An official Chinese media outlet has questioned the effectiveness of authorities’ extremely brief response when dismissing a widel...",
-        "category": "DIPLOMACY",
-        "source": "SCMP Diplomacy",
-        "url": "https://www.scmp.com/news/china/politics/article/3376720/china-state-media-outlet-criticises-simplistic-denial-harbin-bathhouse-rumour",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 13,
@@ -114,7 +114,7 @@
         "category": "DEFENCE",
         "source": "Defense News Asia",
         "url": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 14,
@@ -123,7 +123,7 @@
         "category": "DEFENCE",
         "source": "Defense News Asia",
         "url": "https://www.defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 15,
@@ -132,7 +132,7 @@
         "category": "DEFENCE",
         "source": "Defense News Asia",
         "url": "https://www.defensenews.com/global/asia-pacific/2026/12/07/the-long-reach-of-the-us-armys-multi-domain-task-forces-explained/",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 16,
@@ -141,7 +141,7 @@
         "category": "DEFENCE",
         "source": "Defense News Asia",
         "url": "https://www.defensenews.com/global/asia-pacific/2026/12/04/the-pla-super-sizes-its-weapons-displays-it-at-chinas-biennial-air-show/",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 17,
@@ -150,7 +150,7 @@
         "category": "DEFENCE",
         "source": "Defense News Asia",
         "url": "https://www.defensenews.com/global/asia-pacific/2026/12/03/how-deepening-ties-between-russian-chinese-submarines-could-impact-the-us-military/",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 18,
@@ -159,7 +159,7 @@
         "category": "DEFENCE",
         "source": "Defense News Asia",
         "url": "https://www.defensenews.com/global/asia-pacific/2026/11/25/japan-to-use-indian-ranges-for-long-range-missile-training-under-new-pact/",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 19,
@@ -168,7 +168,7 @@
         "category": "DEFENCE",
         "source": "Defense News Asia",
         "url": "https://www.defensenews.com/global/asia-pacific/2026/11/24/from-horsepower-to-firepower-japan-draws-auto-suppliers-into-major-arms-buildup/",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 20,
@@ -177,7 +177,7 @@
         "category": "DEFENCE",
         "source": "Defense News Asia",
         "url": "https://www.defensenews.com/global/asia-pacific/2026/11/23/chinas-fourth-aircraft-carrier-bigger-than-others-and-nuclear-powered-nears-completion/",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 21,
@@ -186,7 +186,7 @@
         "category": "DEFENCE",
         "source": "Defense News Asia",
         "url": "https://www.defensenews.com/global/asia-pacific/2026/11/20/trump-xi-agreed-that-military-ai-decisions-should-involve-humans-bessent-says/",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 22,
@@ -195,7 +195,7 @@
         "category": "DEFENCE",
         "source": "Defense News Asia",
         "url": "https://www.defensenews.com/opinion/2026/11/19/japanese-nuclear-submarines-are-a-bad-idea-for-east-china-sea-security-for-now/",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 23,
@@ -204,7 +204,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/opinion/china-opinion/article/3373304/midterm-swing-wont-change-trajectory-us-china-rivalry",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 24,
@@ -213,7 +213,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/news/china/money-wealth/article/3372235/icbc-makes-history-record-us19-billion-ipo-dual-listing-2006-scmp-archive",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 25,
@@ -222,7 +222,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/news/china/money-wealth/article/3372032/leading-chinese-economic-commentator-ren-zepings-social-media-account-restricted",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 26,
@@ -231,7 +231,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/opinion/china-opinion/article/3371259/chinas-offshore-tax-crackdown-could-inadvertently-fuel-digital-dollar-boom",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 27,
@@ -240,7 +240,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/opinion/china-opinion/article/3368293/chinas-industrial-strengths-must-also-benefit-its-trading-partners",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 28,
@@ -249,7 +249,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/opinion/china-opinion/article/3368285/chinas-top-priority-should-be-wages-not-ai",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 29,
@@ -258,7 +258,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/business/china-business/article/3364770/chinese-regulators-slap-us78m-penalty-guotai-haitong-arm-amid-capital-flow-crackdown",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 30,
@@ -267,7 +267,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/news/us/economy-trade-business/article/3359912/chinas-biggest-daily-us-soybean-order-confirmation-xi-trump-summit-pact",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 31,
@@ -276,7 +276,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/opinion/china-opinion/article/3358927/when-and-how-will-china-ease-capital-controls",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 32,
@@ -285,7 +285,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/news/china/money-wealth/article/3357971/european-central-banks-president-lagarde-urges-talks-yuan-undervaluation",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 33,
@@ -294,7 +294,7 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3355567/hong-kong-emerging-leading-capital-hub-multipolar-era",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 34,
@@ -303,222 +303,222 @@
         "category": "MARKETS",
         "source": "SCMP Economy",
         "url": "https://www.scmp.com/business/banking-finance/article/3355729/chinas-tiger-brokers-reports-strong-results-no-mention-trading-crackdown",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 35,
+        "title": "China’s success isn’t what you think it is",
+        "summary": "An interview with MIT Sloan professor Yasheng Huang",
+        "category": "MARKETS",
+        "source": "Financial Times China",
+        "url": "https://www.ft.com/content/d7c9715e-609a-4c27-8d60-2814237a1d58?syn-25a6b1a6=1",
+        "timestamp": "11:37 UTC"
+    },
+    {
+        "id": 36,
+        "title": "Critical chemicals are the next hidden vulnerability",
+        "summary": "There needs to be more visibility on industry data to identify risks and build resilience",
+        "category": "MARKETS",
+        "source": "Financial Times China",
+        "url": "https://www.ft.com/content/781fbd2c-836e-41c0-aad1-be78a4606ff0",
+        "timestamp": "11:37 UTC"
+    },
+    {
+        "id": 37,
+        "title": "China’s luxury boom is over",
+        "summary": "Western brands are rethinking their approach to a market that was once a growth engine",
+        "category": "MARKETS",
+        "source": "Financial Times China",
+        "url": "https://www.ft.com/content/d05dbea5-4583-4b3a-bc20-eba953e4e20d?syn-25a6b1a6=1",
+        "timestamp": "11:37 UTC"
+    },
+    {
+        "id": 38,
+        "title": "EU tools up for prolonged trade conflict with China",
+        "summary": "European trade commissioner Maroš Šefčovič says 27-country bloc is ‘preparing and equipping ourselves’",
+        "category": "MARKETS",
+        "source": "Financial Times China",
+        "url": "https://www.ft.com/content/4bf4a322-cf56-4454-bdbf-5ec3df25e8e5?syn-25a6b1a6=1",
+        "timestamp": "11:37 UTC"
+    },
+    {
+        "id": 39,
+        "title": "Hong Kong passes ‘game-changing’ tax cuts for asset managers",
+        "summary": "Exemptions will make city’s levy for fund managers one of lowest globally",
+        "category": "MARKETS",
+        "source": "Financial Times China",
+        "url": "https://www.ft.com/content/dc396c66-984d-45df-a325-ece36195aad9?syn-25a6b1a6=1",
+        "timestamp": "11:37 UTC"
+    },
+    {
+        "id": 40,
         "title": "Brussels to unveil ‘kill switch’ and other tools to curb Chinese exports",
         "summary": "Also in this newsletter: talks stall over the EU’s latest cars deal",
         "category": "MARKETS",
         "source": "Financial Times China",
         "url": "https://www.ft.com/content/018c21f7-3e9e-473c-8da3-2aea1488c505?syn-25a6b1a6=1",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
-        "id": 36,
+        "id": 41,
         "title": "China shock 2.0 is shaking global trade",
         "summary": "The dominance of western producers is at an end",
         "category": "MARKETS",
         "source": "Financial Times China",
         "url": "https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5?syn-25a6b1a6=1",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
-        "id": 37,
-        "title": "Beijing’s bid to control the South China Sea",
-        "summary": "The country is stepping up maritime patrols and land reclamation in one of the Pacific’s most strategic waterways",
+        "id": 42,
+        "title": "China’s maritime land grab",
+        "summary": "Beijing is seeking control of a strategic waterway — reef by reef",
         "category": "MARKETS",
         "source": "Financial Times China",
         "url": "https://ig.ft.com/south-china-sea/?syn-25a6b1a6=1",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
-        "id": 38,
+        "id": 43,
         "title": "Chinese premier to visit UK as Burnham seeks to rebuild ties",
         "summary": "Li Qiang’s trip will be the most significant by a Chinese politician since President Xi Jinping’s 2015 state visit",
         "category": "MARKETS",
         "source": "Financial Times China",
         "url": "https://www.ft.com/content/fae95acd-2764-4342-b5bb-32ee9afa26ea?syn-25a6b1a6=1",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
-        "id": 39,
+        "id": 44,
         "title": "Australia arrests man over alleged spying for China",
         "summary": "Federal police say accountant will be charged with providing information to Ministry of State Security",
         "category": "MARKETS",
         "source": "Financial Times China",
         "url": "https://www.ft.com/content/a13fc887-7967-4f2e-811c-d799fdd78d6e?syn-25a6b1a6=1",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
-        "id": 40,
+        "id": 45,
         "title": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
         "summary": "Industry group Euratex claims high US tariffs have diverted cheap China-made products from America to Europe",
         "category": "MARKETS",
         "source": "Financial Times China",
         "url": "https://www.ft.com/content/6375f95a-718e-429b-a18d-7a5ad1667231?syn-25a6b1a6=1",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
-        "id": 41,
+        "id": 46,
         "title": "Chinese smugglers reroute AI chips through Europe",
         "summary": "US crackdown on illegal trading through south-east Asia has left Beijing’s technology sector racing to shore up AI computing power",
         "category": "MARKETS",
         "source": "Financial Times China",
         "url": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1",
-        "timestamp": "08:02 UTC"
-    },
-    {
-        "id": 42,
-        "title": "China’s exports jump by a third despite pushback from EU and US",
-        "summary": "Latest data comes as report shows Donald Trump’s new tariffs will hit Beijing harder than other trading partners",
-        "category": "MARKETS",
-        "source": "Financial Times China",
-        "url": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1",
-        "timestamp": "08:02 UTC"
-    },
-    {
-        "id": 43,
-        "title": "China signals loose fiscal policy for 2027",
-        "summary": "Politburo calls for policymakers to prioritise lagging domestic demand to boost economy",
-        "category": "MARKETS",
-        "source": "Financial Times China",
-        "url": "https://www.ft.com/content/d444a055-9470-40ce-9c34-270a86f2efe4?syn-25a6b1a6=1",
-        "timestamp": "08:02 UTC"
-    },
-    {
-        "id": 44,
-        "title": "China touts stealth fighters and humanoid robots at Zhuhai air show",
-        "summary": "Beijing’s biennial showcase of military tech aims to demonstrate military ambitions and deter rivals",
-        "category": "MARKETS",
-        "source": "Financial Times China",
-        "url": "https://www.ft.com/content/a0fe7fae-3a7a-45b3-ac22-cae3a2c074e6?syn-25a6b1a6=1",
-        "timestamp": "08:02 UTC"
-    },
-    {
-        "id": 45,
-        "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
-        "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitiv...",
-        "category": "MARKETS",
-        "source": "Financial Times China",
-        "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
-        "timestamp": "08:02 UTC"
-    },
-    {
-        "id": 46,
-        "title": "China steps up to avoid UN climate science body running out of funding",
-        "summary": "‘We won a battle but we have not won the war,’ diplomat warns over IPCC fight",
-        "category": "MARKETS",
-        "source": "Financial Times China",
-        "url": "https://www.ft.com/content/3f4cd809-8f46-44d5-88a7-4cbb188db03d?syn-25a6b1a6=1",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
         "id": 47,
+        "title": "Pakistan seeks Western help after deadly breach at US$9 billion mine",
+        "summary": "Pakistan is seeking counterterrorism help from the United States and its Five Eyes intelligence allies to prevent separatist milit...",
+        "category": "SCIENCE",
+        "source": "SCMP Tech",
+        "url": "https://www.scmp.com/week-asia/politics/article/3377598/pakistan-seeks-western-help-after-deadly-breach-us9-billion-mine",
+        "timestamp": "11:37 UTC"
+    },
+    {
+        "id": 48,
+        "title": "Sheikh Hasina’s ‘sabotage’ claim points to Bangladesh return she may never make",
+        "summary": "Ousted Bangladeshi leader Sheikh Hasina may be using uncertainty over her promised return from exile to rally supporters and desta...",
+        "category": "SCIENCE",
+        "source": "SCMP Tech",
+        "url": "https://www.scmp.com/week-asia/politics/article/3377577/sheikh-hasinas-sabotage-claim-points-bangladesh-return-she-may-never-make",
+        "timestamp": "11:37 UTC"
+    },
+    {
+        "id": 49,
+        "title": "India’s Myanmar trade route solves strategic headache but faces commercial test",
+        "summary": "India could open a long-delayed trade route through war-torn Myanmar as early as 2027, reducing its northeastern states’ reliance ...",
+        "category": "SCIENCE",
+        "source": "SCMP Tech",
+        "url": "https://www.scmp.com/week-asia/economics/article/3377466/indias-myanmar-trade-route-solves-strategic-headache-faces-commercial-test",
+        "timestamp": "11:37 UTC"
+    },
+    {
+        "id": 50,
         "title": "Afghanistan says it hit targets in Pakistan’s Balochistan, as row over mine attack deepens",
         "summary": "Afghanistan’s defence ministry said on Wednesday its forces carried out air strikes in Pakistan’s Balochistan province in retaliat...",
         "category": "SCIENCE",
         "source": "SCMP Tech",
         "url": "https://www.scmp.com/news/asia/south-asia/article/3377356/afghanistan-says-it-hit-targets-pakistans-balochistan-row-over-mine-attack-deepens",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
-        "id": 48,
+        "id": 51,
         "title": "India says birds, not drones, flew into Bangladesh airspace amid border row",
         "summary": "India denied on Tuesday that it sent a fleet of nine drones into Bangladesh’s airspace, calling the accusation “erroneous” and say...",
         "category": "SCIENCE",
         "source": "SCMP Tech",
         "url": "https://www.scmp.com/news/asia/south-asia/article/3377334/india-says-birds-not-drones-flew-bangladesh-airspace-amid-border-row",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
-        "id": 49,
+        "id": 52,
         "title": "Ganges water deadlock adds to India-Bangladesh friction over Hasina",
         "summary": "India and Bangladesh risk further strains in their relations as a landmark bilateral water-sharing treaty nears expiry, threatenin...",
         "category": "SCIENCE",
         "source": "SCMP Tech",
         "url": "https://www.scmp.com/week-asia/politics/article/3377310/ganges-water-deadlock-adds-india-bangladesh-friction-over-hasina",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
-        "id": 50,
+        "id": 53,
         "title": "Pakistan confirms air strike in Afghanistan, says ‘more than three dozen’ killed",
         "summary": "Pakistan confirmed on Tuesday that it had carried out an overnight strike on a site in Afghanistan’s southwest border province of ...",
         "category": "SCIENCE",
         "source": "SCMP Tech",
         "url": "https://www.scmp.com/news/asia/south-asia/article/3377270/pakistani-air-strike-afghanistan-kills-3-security-personnel-officials-say",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
-        "id": 51,
+        "id": 54,
         "title": "Bodies of foreigners killed in Pakistan mining camp attack flown to Karachi",
         "summary": "The bodies of three foreigners killed in the attack on Barrick Mining’s Reko Diq copper-gold mine project in Pakistan have been fl...",
         "category": "SCIENCE",
         "source": "SCMP Tech",
         "url": "https://www.scmp.com/news/asia/south-asia/article/3377184/bodies-foreigners-killed-pakistan-mining-camp-attack-flown-karachi",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
-        "id": 52,
+        "id": 55,
         "title": "Anger grows in Nepal over sluggish flood rebuilding aid: ‘we don’t need bags of rice’",
         "summary": "One hundred days since devastating flooding killed thousands of people in Nepal, survivors were still waiting to rebuild their hom...",
         "category": "SCIENCE",
         "source": "SCMP Tech",
         "url": "https://www.scmp.com/news/asia/south-asia/article/3377048/anger-grows-nepal-over-sluggish-flood-rebuilding-aid-we-dont-need-bags-rice",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
-        "id": 53,
+        "id": 56,
         "title": "Auditors of India’s Spicejet raise doubts over airline’s survival",
         "summary": "Auditors of India’s SpiceJet said they were unable to give an opinion on its financial statements or determine whether it was appr...",
         "category": "SCIENCE",
         "source": "SCMP Tech",
         "url": "https://www.scmp.com/news/asia/south-asia/article/3377018/auditors-indias-spicejet-raise-doubts-over-airlines-survival",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
-        "id": 54,
+        "id": 57,
         "title": "India’s drone makers race to build a home-grown attack fleet",
         "summary": "India’s security forces have been closely watching the lighter, faster and cheaper drones changing modern warfare, from the Strait...",
         "category": "SCIENCE",
         "source": "SCMP Tech",
         "url": "https://www.scmp.com/week-asia/politics/article/3376898/indias-drone-makers-race-build-home-grown-attack-fleet",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     },
     {
-        "id": 55,
+        "id": 58,
         "title": "Pakistan says all terrorists killed after 8 hostages die in mining camp attack",
         "summary": "An Australian and two South Africans were among eight hostages killed in an attack by militants on a copper and gold mining camp i...",
         "category": "SCIENCE",
         "source": "SCMP Tech",
         "url": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
-        "timestamp": "08:02 UTC"
-    },
-    {
-        "id": 56,
-        "title": "Pakistan app SheDrives offers women, transgender community safer rides",
-        "summary": "Motorbikes, tuk-tuks and minibuses zipped down a tree-lined thoroughfare in northwest Lahore as transgender driver Fari Ayaz recei...",
-        "category": "SCIENCE",
-        "source": "SCMP Tech",
-        "url": "https://www.scmp.com/news/asia/south-asia/article/3376950/pakistan-app-shedrives-offers-women-transgender-community-safer-rides",
-        "timestamp": "08:02 UTC"
-    },
-    {
-        "id": 57,
-        "title": "8 dead in Pakistan, 14 injured as militants seize hostages at mining camp",
-        "summary": "Four civilians, a member of the security forces and three militants were killed after gunmen attacked a camp at a copper and gold ...",
-        "category": "SCIENCE",
-        "source": "SCMP Tech",
-        "url": "https://www.scmp.com/news/asia/south-asia/article/3376945/militants-take-hostages-pakistan-mining-camp-raid-including-foreigners",
-        "timestamp": "08:02 UTC"
-    },
-    {
-        "id": 58,
-        "title": "Why Trump’s tariff ‘pressure tactic’ offers India slim gains at steep political cost",
-        "summary": "India is facing fresh pressure from US President Donald Trump to conclude a long-pending trade deal, but analysts say giving more ...",
-        "category": "SCIENCE",
-        "source": "SCMP Tech",
-        "url": "https://www.scmp.com/week-asia/economics/article/3376888/why-trumps-tariff-pressure-tactic-offers-india-slim-gains-steep-political-cost",
-        "timestamp": "08:02 UTC"
+        "timestamp": "11:37 UTC"
     }
 ]

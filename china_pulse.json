@@ -2,15 +2,15 @@
     "social_pulse": [
         "PAKISTAN",
         "INDIA",
-        "KILLED",
+        "SHANGHAI",
         "ATTACK",
-        "POLICY",
-        "PREMIER"
+        "MILITARY",
+        "ZHANG"
     ],
     "daily_figurements": {
         "weibo_activity": "SURGING",
-        "market_sentiment": "OPTIMISTIC",
+        "market_sentiment": "CAUTIOUS",
         "data_nodes": "58"
     },
-    "last_updated": "08:02 UTC"
+    "last_updated": "11:37 UTC"
 }

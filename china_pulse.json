@@ -1,16 +1,16 @@
 {
     "social_pulse": [
-        "PAKISTAN",
         "INDIA",
         "SHANGHAI",
-        "ATTACK",
-        "MILITARY",
-        "ZHANG"
+        "TRUMP",
+        "TRADE",
+        "PAKISTAN",
+        "MILITARY"
     ],
     "daily_figurements": {
         "weibo_activity": "SURGING",
         "market_sentiment": "CAUTIOUS",
         "data_nodes": "58"
     },
-    "last_updated": "11:37 UTC"
+    "last_updated": "12:22 UTC"
 }

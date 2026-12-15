@@ -1,16 +1,16 @@
 {
     "social_pulse": [
-        "INDIA",
         "TRUMP",
-        "TRADE",
-        "WARNS",
+        "INDIA",
+        "TALKS",
+        "WORLD",
         "MILITARY",
-        "WEAPONS"
+        "CRACKDOWN"
     ],
     "daily_figurements": {
         "weibo_activity": "SURGING",
         "market_sentiment": "CAUTIOUS",
         "data_nodes": "58"
     },
-    "last_updated": "11:05 UTC"
+    "last_updated": "17:06 UTC"
 }

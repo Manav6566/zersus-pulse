@@ -1,3 +1,6 @@
+Added a theme toggle button in the top-right navbar (`Light` / `Dark`) with `localStorage` persistence (`zersus_theme_mode`) and a smooth `350ms` cross-fade transition across backgrounds, borders, text, cards, and inputs, plus a custom CSS dark-mode layer so all Tailwind utility classes and the TradingView ticker widget transition cleanly between white (`#FFFFFF`) and black (`#090A0D`).
+
+```html
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
@@ -15,6 +18,7 @@
     
     <script>
         tailwind.config = {
+            darkMode: 'class',
             theme: {
                 extend: {
                     fontFamily: {
@@ -78,16 +82,70 @@
     </script>
 
     <style>
+        :root {
+            --bg-main: #FFFFFF;
+            --bg-surface: #F8F9FA;
+            --text-main: #212529;
+            --text-muted: #6C757D;
+            --border-subtle: rgba(229, 231, 235, 0.9);
+            --dot-color: #DEE2E6;
+            --brush-yellow: #FDE68A;
+            --brush-teal: #CCFBF1;
+        }
+
+        html.dark {
+            --bg-main: #090A0D;
+            --bg-surface: #12141A;
+            --text-main: #F3F4F6;
+            --text-muted: #9CA3AF;
+            --border-subtle: rgba(255, 255, 255, 0.11);
+            --dot-color: rgba(255, 255, 255, 0.12);
+            --brush-yellow: rgba(251, 191, 36, 0.28);
+            --brush-teal: rgba(45, 212, 191, 0.22);
+        }
+
         body {
-            background-color: #FFFFFF;
-            color: #212529;
+            background-color: var(--bg-main);
+            color: var(--text-main);
             overflow-x: hidden;
+            transition: background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1), color 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .theme-transition,
+        .theme-transition * {
+            transition-property: background-color, border-color, color, fill, stroke, box-shadow;
+            transition-duration: 0.35s;
+            transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        html.theme-wiping .theme-transition,
+        html.theme-wiping .theme-transition * {
+            transition: none !important;
+        }
+
+        ::view-transition-old(root) {
+            animation: none;
+        }
+
+        ::view-transition-new(root) {
+            animation: diagonal-theme-wipe 850ms cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+
+        @keyframes diagonal-theme-wipe {
+            0% { clip-path: polygon(0 0, 0 0, 0 0, 0 0); }
+            50% { clip-path: polygon(0 0, 100% 0, 0 100%, 0 100%); }
+            100% { clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            ::view-transition-new(root) { animation-duration: 1ms; }
         }
 
         /* Clean Minimal Scrollbar */
         ::-webkit-scrollbar { width: 8px; }
-        ::-webkit-scrollbar-track { background: #F8F9FA; }
+        ::-webkit-scrollbar-track { background: var(--bg-surface); }
         ::-webkit-scrollbar-thumb { background: #CED4DA; border-radius: 4px; }
+        html.dark ::-webkit-scrollbar-thumb { background: #2D313D; }
         ::-webkit-scrollbar-thumb:hover { background: #714B67; }
 
         /* Hand-drawn brush highlight underline */
@@ -103,25 +161,67 @@
             right: -4px;
             bottom: 4px;
             height: 14px;
-            background-color: #FDE68A;
+            background-color: var(--brush-yellow);
             z-index: -1;
             border-radius: 6px;
             transform: rotate(-1deg);
+            transition: background-color 0.35s ease;
         }
 
         .brush-underline-teal::after {
-            background-color: #CCFBF1;
+            background-color: var(--brush-teal);
             transform: rotate(0.8deg);
         }
 
         /* Subtle organic dot grid */
         .bg-dots {
-            background-image: radial-gradient(#DEE2E6 1.25px, transparent 1.25px);
+            background-image: radial-gradient(var(--dot-color) 1.25px, transparent 1.25px);
             background-size: 24px 24px;
         }
+
+        /* Smooth Dark Theme Overrides for Tailwind Utilities */
+        html.dark .bg-white { background-color: #090A0D !important; }
+        html.dark .bg-white\/95 { background-color: rgba(9, 10, 13, 0.92) !important; }
+        html.dark .bg-surface { background-color: #12141A !important; }
+        html.dark .text-ink { color: #F9FAFB !important; }
+        html.dark .text-muted { color: #9CA3AF !important; }
+        html.dark .text-gray-400 { color: #9CA3AF !important; }
+        html.dark .border-gray-200,
+        html.dark .border-gray-200\/80,
+        html.dark .border-gray-200\/90 { border-color: rgba(255, 255, 255, 0.11) !important; }
+        html.dark .border-gray-100 { border-color: rgba(255, 255, 255, 0.07) !important; }
+        html.dark .border-gray-300 { border-color: rgba(255, 255, 255, 0.16) !important; }
+        html.dark .bg-gray-100 { background-color: #1B1E26 !important; }
+        html.dark .hover\:bg-gray-200\/70:hover { background-color: #222631 !important; }
+        html.dark .hover\:bg-surface:hover { background-color: #1A1D26 !important; }
+        html.dark .bg-plum-light { background-color: rgba(113, 75, 103, 0.24) !important; }
+        html.dark .border-plum-border { border-color: rgba(196, 154, 185, 0.35) !important; }
+        html.dark .bg-teal-light { background-color: rgba(1, 126, 132, 0.24) !important; }
+        html.dark .text-teal { color: #2DD4BF !important; }
+        html.dark .shadow-soft { box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.55) !important; }
+        html.dark .hover\:shadow-card-hover:hover { box-shadow: 0 16px 34px -6px rgba(0, 0, 0, 0.75) !important; }
+        html.dark .bg-purple-100 { background-color: rgba(168, 85, 247, 0.18) !important; color: #D8B4FE !important; }
+        html.dark .bg-amber-100 { background-color: rgba(245, 158, 11, 0.18) !important; color: #FCD34D !important; }
+        html.dark .bg-rose-100 { background-color: rgba(244, 63, 94, 0.18) !important; color: #FDA4AF !important; }
+        html.dark .bg-emerald-100 { background-color: rgba(16, 185, 129, 0.18) !important; color: #6EE7B7 !important; }
+        html.dark .hover\:bg-rose-50:hover { background-color: rgba(244, 63, 94, 0.14) !important; }
+        html.dark .text-rose-700 { color: #FDA4AF !important; }
+        html.dark .border-rose-300 { border-color: rgba(244, 63, 94, 0.4) !important; }
     </style>
+
+    <!-- Prevent Flash of Wrong Theme on Load -->
+    <script>
+        (function () {
+            try {
+                const savedTheme = localStorage.getItem('zersus_theme_mode');
+                if (savedTheme === 'dark') {
+                    document.documentElement.classList.add('dark');
+                }
+            } catch (_) {}
+        })();
+    </script>
 </head>
-<body class="antialiased selection:bg-plum selection:text-white">
+<body class="antialiased selection:bg-plum selection:text-white theme-transition">
 
     <!-- Top Navigation Bar -->
     <nav class="fixed w-full z-50 top-0 bg-white/95 backdrop-blur-md border-b border-gray-200/80">
@@ -134,8 +234,7 @@
                         <span class="text-2xl font-extrabold tracking-tight text-ink flex items-center">
                             <span class="text-plum">z</span>ersus
                         </span>
-                        <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-plum-light text-plum border border-plum-border inline-flex items-center gap-1.5">
-                            <span class="w-1.5 h-1.5 rounded-full bg-plum animate-pulse" aria-hidden="true"></span>
+                        <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-plum-light text-plum border border-plum-border">
                             Pulse 24h
                         </span>
                     </a>
@@ -155,16 +254,36 @@
                     </div>
                 </div>
 
-                <!-- Right Actions -->
-                <div class="flex items-center gap-3">
-                    <a href="#connect" class="hidden sm:inline-flex items-center text-sm font-semibold text-muted hover:text-plum px-3 py-2 transition-colors">
+                <!-- Right Actions (Top Right Theme Toggle + Sync) -->
+                <div class="flex items-center gap-2.5 sm:gap-3">
+                    <a href="#connect" class="hidden sm:inline-flex items-center text-sm font-semibold text-muted hover:text-plum px-2.5 py-2 transition-colors">
                         Contact
                     </a>
+
+                    <!-- Smooth Light / Dark Theme Switch Button -->
+                    <button
+                        id="theme-toggle-btn"
+                        type="button"
+                        aria-label="Toggle color theme"
+                        aria-pressed="false"
+                        class="inline-flex items-center gap-2 bg-surface hover:bg-gray-200/70 text-ink border border-gray-300 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold shadow-sm active:scale-[0.97]"
+                    >
+                        <!-- Sun Icon (shown in Dark mode to switch back to White/Light) -->
+                        <svg id="theme-icon-sun" class="w-4 h-4 text-amber-500 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                        </svg>
+                        <!-- Moon Icon (shown in Light mode to switch to Black/Dark) -->
+                        <svg id="theme-icon-moon" class="w-4 h-4 text-plum" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+                        </svg>
+                        <span id="theme-toggle-label">Dark</span>
+                    </button>
+
                     <button id="manual-refresh-btn" type="button" class="inline-flex items-center gap-2 bg-plum hover:bg-plum-hover text-white px-4 py-2 rounded-lg text-sm font-semibold transition-all shadow-sm active:scale-[0.98]">
                         <svg id="refresh-icon" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
                         </svg>
-                        <span>Sync Feed</span>
+                        <span class="hidden sm:inline">Sync Feed</span>
                     </button>
                 </div>
 
@@ -172,29 +291,9 @@
         </div>
     </nav>
 
-    <!-- Clean Light Market Ticker Bar -->
-    <div class="fixed w-full z-40 top-20 bg-surface border-b border-gray-200/80 overflow-hidden">
-        <div class="tradingview-widget-container">
-            <div class="tradingview-widget-container__widget"></div>
-            <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
-            {
-            "symbols": [
-                { "proName": "BINANCE:BTCUSDT", "title": "Bitcoin" },
-                { "proName": "BINANCE:ETHUSDT", "title": "Ethereum" },
-                { "proName": "BINANCE:SOLUSDT", "title": "Solana" },
-                { "proName": "BINANCE:BNBUSDT", "title": "BNB" },
-                { "proName": "BINANCE:XRPUSDT", "title": "XRP" },
-                { "proName": "BINANCE:DOGEUSDT", "title": "Dogecoin" },
-                { "proName": "BINANCE:ADAUSDT", "title": "Cardano" }
-            ],
-            "showSymbolLogo": true,
-            "isTransparent": true,
-            "displayMode": "regular",
-            "colorTheme": "light",
-            "locale": "en"
-            }
-            </script>
-        </div>
+    <!-- Market Ticker Bar -->
+    <div id="ticker-bar" class="fixed w-full z-40 top-20 bg-surface border-b border-gray-200/80 overflow-hidden">
+        <div id="ticker-slot" class="tradingview-widget-container"></div>
     </div>
 
     <!-- Main Content -->
@@ -306,7 +405,7 @@
             </div>
         </section>
 
-        <!-- Intelligence Feed Section (Soft Warm Gray Background like Odoo App Grid) -->
+        <!-- Intelligence Feed Section -->
         <section id="feed-section" class="bg-surface py-16 border-b border-gray-200/80">
             <div class="max-w-7xl mx-auto px-6 lg:px-8">
                 
@@ -444,6 +543,85 @@
 
     <!-- Functional JavaScript -->
     <script>
+        // --- 0. Smooth Theme Switcher (White <-> Black) ---
+        const themeToggleBtn = document.getElementById('theme-toggle-btn');
+        const themeToggleLabel = document.getElementById('theme-toggle-label');
+        const themeIconSun = document.getElementById('theme-icon-sun');
+        const themeIconMoon = document.getElementById('theme-icon-moon');
+
+        function renderTradingViewTicker(isDark) {
+            const slot = document.getElementById('ticker-slot');
+            if (!slot) return;
+
+            slot.innerHTML = '<div class="tradingview-widget-container__widget"></div>';
+            const script = document.createElement('script');
+            script.type = 'text/javascript';
+            script.src = 'https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js';
+            script.async = true;
+            script.textContent = JSON.stringify({
+                symbols: [
+                    { proName: 'BINANCE:BTCUSDT', title: 'Bitcoin' },
+                    { proName: 'BINANCE:ETHUSDT', title: 'Ethereum' },
+                    { proName: 'BINANCE:SOLUSDT', title: 'Solana' },
+                    { proName: 'BINANCE:BNBUSDT', title: 'BNB' },
+                    { proName: 'BINANCE:XRPUSDT', title: 'XRP' },
+                    { proName: 'BINANCE:DOGEUSDT', title: 'Dogecoin' },
+                    { proName: 'BINANCE:ADAUSDT', title: 'Cardano' }
+                ],
+                showSymbolLogo: true,
+                isTransparent: true,
+                displayMode: 'regular',
+                colorTheme: isDark ? 'dark' : 'light',
+                locale: 'en'
+            });
+            slot.appendChild(script);
+        }
+
+        function applyTheme(mode, reloadTicker = false) {
+            const isDark = mode === 'dark';
+            document.documentElement.classList.toggle('dark', isDark);
+
+            if (themeToggleBtn) {
+                themeToggleBtn.setAttribute('aria-pressed', String(isDark));
+            }
+            if (themeToggleLabel) {
+                themeToggleLabel.textContent = isDark ? 'Light' : 'Dark';
+            }
+            if (themeIconSun && themeIconMoon) {
+                themeIconSun.classList.toggle('hidden', !isDark);
+                themeIconMoon.classList.toggle('hidden', isDark);
+            }
+
+            try {
+                localStorage.setItem('zersus_theme_mode', isDark ? 'dark' : 'light');
+            } catch (_) {}
+
+            if (reloadTicker) {
+                renderTradingViewTicker(isDark);
+            }
+        }
+
+        if (themeToggleBtn) {
+            themeToggleBtn.addEventListener('click', () => {
+                const currentlyDark = document.documentElement.classList.contains('dark');
+                const nextTheme = currentlyDark ? 'light' : 'dark';
+
+                if (document.startViewTransition) {
+                    const transition = document.startViewTransition(() => {
+                        document.documentElement.classList.add('theme-wiping');
+                        applyTheme(nextTheme, true);
+                    });
+                    const cleanup = () => document.documentElement.classList.remove('theme-wiping');
+                    transition.finished.then(cleanup, cleanup);
+                } else {
+                    applyTheme(nextTheme, true);
+                }
+            });
+        }
+
+        const initialIsDark = document.documentElement.classList.contains('dark');
+        applyTheme(initialIsDark ? 'dark' : 'light', true);
+
         // --- 1. 24-Hour Purge Countdown ---
         function updatePurgeCountdown() {
             const now = new Date();
@@ -880,3 +1058,5 @@
     </script>
 </body>
 </html>
+
+```

@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Zersus Pulse — 24H Real-Time Intelligence</title>
     
     <!-- Google Fonts: Plus Jakarta Sans (Clean Geometric) + Caveat (Expressive Accent) + JetBrains Mono -->
@@ -504,6 +505,12 @@
                                 </div>
                                 <input type="number" id="c_captcha" required class="w-24 bg-white border border-gray-300 rounded-xl px-4 py-2.5 text-ink text-sm font-mono focus:outline-none focus:border-plum focus:ring-2 focus:ring-plum/15 transition-all text-center" placeholder="?">
                             </div>
+                        </div>
+
+                        <!-- Honeypot Trap for Basic Form Bots (keep empty for real users) -->
+                        <div style="position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden;" aria-hidden="true">
+                            <label for="c_website">Website</label>
+                            <input type="text" id="c_website" name="_gotcha" tabindex="-1" autocomplete="off">
                         </div>
 
                         <!-- Submit Button -->
@@ -1055,5 +1062,3 @@
     </script>
 </body>
 </html>
-
-```

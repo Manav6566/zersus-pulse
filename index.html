@@ -3,53 +3,58 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ZERSUS PULSE // 24H Real-Time Intelligence</title>
+    <title>Zersus Pulse — 24H Real-Time Intelligence</title>
     
-    <!-- Three.js for Particle Field -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    
-    <!-- Google Fonts -->
+    <!-- Google Fonts: Plus Jakarta Sans (Clean Geometric) + Caveat (Expressive Accent) + JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     
     <script>
         tailwind.config = {
-            darkMode: 'class',
             theme: {
                 extend: {
                     fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        tech: ['Space Grotesk', 'sans-serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        script: ['Caveat', 'cursive'],
                         mono: ['JetBrains Mono', 'monospace'],
                     },
                     colors: {
-                        brand: {
-                            DEFAULT: '#39FF14', // OpenClaw Cyber Neon
-                            glow: 'rgba(57, 255, 20, 0.4)',
-                            dark: '#05070a',
-                            surface: '#0a0d14',
-                            card: '#0e121c',
-                            border: '#1b2234'
-                        }
+                        plum: {
+                            DEFAULT: '#714B67',
+                            hover: '#5D3D54',
+                            light: '#F3EDF2',
+                            border: '#E2D5DF'
+                        },
+                        teal: {
+                            DEFAULT: '#017E84',
+                            light: '#E6F4F4'
+                        },
+                        sun: {
+                            DEFAULT: '#FBBF24',
+                            soft: '#FEF3C7'
+                        },
+                        canvas: '#FFFFFF',
+                        surface: '#F8F9FA',
+                        ink: '#212529',
+                        muted: '#6C757D'
                     },
                     boxShadow: {
-                        'neon': '0 0 15px rgba(57, 255, 20, 0.25), 0 0 30px rgba(57, 255, 20, 0.1)',
-                        'neon-strong': '0 0 20px rgba(57, 255, 20, 0.5), 0 0 40px rgba(57, 255, 20, 0.25)',
+                        'soft': '0 4px 20px -2px rgba(17, 24, 39, 0.05)',
+                        'card-hover': '0 14px 30px -6px rgba(113, 75, 103, 0.12)',
                     },
                     animation: {
-                        'fade-in-up': 'fadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards',
-                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-                        'marquee': 'marquee 35s linear infinite',
-                        'reaction-like': 'reactionPop 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275)',
-                        'reaction-dislike': 'reactionDrop 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275)',
+                        'fade-in-up': 'fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+                        'marquee': 'marquee 38s linear infinite',
+                        'reaction-like': 'reactionPop 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275)',
+                        'reaction-dislike': 'reactionDrop 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275)',
                     },
                     keyframes: {
                         fadeInUp: {
-                            '0%': { opacity: '0', transform: 'translateY(16px)' },
+                            '0%': { opacity: '0', transform: 'translateY(14px)' },
                             '100%': { opacity: '1', transform: 'translateY(0)' },
                         },
                         marquee: {
@@ -58,12 +63,12 @@
                         },
                         reactionPop: {
                             '0%': { transform: 'scale(1)' },
-                            '50%': { transform: 'scale(1.4) rotate(-15deg)' },
+                            '50%': { transform: 'scale(1.35) rotate(-12deg)' },
                             '100%': { transform: 'scale(1) rotate(0)' },
                         },
                         reactionDrop: {
                             '0%': { transform: 'scale(1)' },
-                            '50%': { transform: 'scale(1.4) rotate(15deg)' },
+                            '50%': { transform: 'scale(1.35) rotate(12deg)' },
                             '100%': { transform: 'scale(1) rotate(0)' },
                         }
                     }
@@ -74,74 +79,92 @@
 
     <style>
         body {
-            background-color: #05070a;
-            color: #f3f4f6;
+            background-color: #FFFFFF;
+            color: #212529;
             overflow-x: hidden;
         }
 
-        /* Scrollbar */
-        ::-webkit-scrollbar { width: 6px; }
-        ::-webkit-scrollbar-track { background: #05070a; }
-        ::-webkit-scrollbar-thumb { background: #1b2234; border-radius: 3px; }
-        ::-webkit-scrollbar-thumb:hover { background: #39FF14; }
+        /* Clean Minimal Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #F8F9FA; }
+        ::-webkit-scrollbar-thumb { background: #CED4DA; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #714B67; }
 
-        /* Grid Background Pattern */
-        .bg-grid {
-            background-size: 40px 40px;
-            background-image: 
-                linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
-            mask-image: radial-gradient(circle at center, black 60%, transparent 95%);
-            -webkit-mask-image: radial-gradient(circle at center, black 60%, transparent 95%);
+        /* Hand-drawn brush highlight underline */
+        .brush-underline {
+            position: relative;
+            display: inline-block;
+            z-index: 1;
+        }
+        .brush-underline::after {
+            content: '';
+            position: absolute;
+            left: -4px;
+            right: -4px;
+            bottom: 4px;
+            height: 14px;
+            background-color: #FDE68A;
+            z-index: -1;
+            border-radius: 6px;
+            transform: rotate(-1deg);
         }
 
-        .glow-text {
-            text-shadow: 0 0 12px rgba(57, 255, 20, 0.45);
+        .brush-underline-teal::after {
+            background-color: #CCFBF1;
+            transform: rotate(0.8deg);
+        }
+
+        /* Subtle organic dot grid */
+        .bg-dots {
+            background-image: radial-gradient(#DEE2E6 1.25px, transparent 1.25px);
+            background-size: 24px 24px;
         }
     </style>
 </head>
-<body class="antialiased selection:bg-brand selection:text-black">
+<body class="antialiased selection:bg-plum selection:text-white">
 
-    <!-- Three.js Background Particle Net -->
-    <div id="canvas-container" class="fixed inset-0 pointer-events-none z-0 opacity-40"></div>
-
-    <!-- Navigation Bar -->
-    <nav class="fixed w-full z-50 top-0 bg-[#05070a]/80 backdrop-blur-xl border-b border-brand-border">
+    <!-- Top Navigation Bar -->
+    <nav class="fixed w-full z-50 top-0 bg-white/95 backdrop-blur-md border-b border-gray-200/80">
         <div class="max-w-7xl mx-auto px-6 lg:px-8">
-            <div class="flex items-center justify-between h-20">
+            <div class="flex items-center justify-between h-20 py-3.5">
                 
-                <!-- Logo -->
+                <!-- Brand Wordmark -->
                 <div class="flex items-center gap-3">
-                    <div class="w-3 h-3 rounded-full bg-brand shadow-neon animate-pulse"></div>
-                    <a href="#" class="font-tech text-2xl font-bold tracking-tight text-white flex items-center gap-1.5">
-                        ZERSUS <span class="text-brand text-xs font-mono px-2 py-0.5 rounded bg-brand/10 border border-brand/20">PULSE // 24H</span>
+                    <a href="#" class="flex items-center gap-2 group">
+                        <span class="text-2xl font-extrabold tracking-tight text-ink flex items-center">
+                            <span class="text-plum">z</span>ersus
+                        </span>
+                        <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-plum-light text-plum border border-plum-border inline-flex items-center gap-1.5">
+                            <span class="w-1.5 h-1.5 rounded-full bg-plum animate-pulse" aria-hidden="true"></span>
+                            Pulse 24h
+                        </span>
                     </a>
                 </div>
 
-                <!-- Live TTL Monitor -->
-                <div class="hidden md:flex items-center gap-6 text-xs font-mono">
-                    <div class="flex items-center gap-2 bg-[#0e121c] px-4 py-2 rounded-full border border-brand-border">
-                        <span class="w-2 h-2 rounded-full bg-brand animate-ping"></span>
-                        <span class="text-gray-400">NEXT PURGE CYCLE:</span>
-                        <span id="purge-timer" class="text-brand font-bold">--:--:--</span>
+                <!-- Center Live TTL Pill -->
+                <div class="hidden md:flex items-center gap-5 text-xs">
+                    <div class="flex items-center gap-2.5 bg-surface px-4 py-2 rounded-full border border-gray-200 text-ink font-medium">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                        <span class="text-muted">Next Daily Purge:</span>
+                        <span id="purge-timer" class="font-mono font-semibold text-plum">--h --m --s</span>
                     </div>
 
-                    <div class="flex items-center gap-2 text-gray-400">
-                        <span class="text-gray-600">|</span>
-                        <span>STATUS: <span class="text-brand font-semibold">FEED ONLINE</span></span>
+                    <div class="flex items-center gap-1.5 text-muted font-medium">
+                        <span>Stream:</span>
+                        <span class="text-teal font-semibold">Live & Unfiltered</span>
                     </div>
                 </div>
 
-                <!-- Refresh Trigger -->
+                <!-- Right Actions -->
                 <div class="flex items-center gap-3">
-                    <a href="#connect" class="hidden md:flex items-center gap-2 border border-brand/40 text-brand hover:bg-brand hover:text-black px-4 py-2 rounded-lg text-xs font-mono font-bold transition-all shadow-neon hover:shadow-neon-strong mr-2">
-                        CONTACT
+                    <a href="#connect" class="hidden sm:inline-flex items-center text-sm font-semibold text-muted hover:text-plum px-3 py-2 transition-colors">
+                        Contact
                     </a>
-                    <button id="manual-refresh-btn" class="flex items-center gap-2 border border-brand/40 text-brand hover:bg-brand hover:text-black px-4 py-2 rounded-lg text-xs font-mono font-bold transition-all shadow-neon hover:shadow-neon-strong">
-                        <svg id="refresh-icon" class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+                    <button id="manual-refresh-btn" type="button" class="inline-flex items-center gap-2 bg-plum hover:bg-plum-hover text-white px-4 py-2 rounded-lg text-sm font-semibold transition-all shadow-sm active:scale-[0.98]">
+                        <svg id="refresh-icon" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
                         </svg>
-                        <span>POLL_NOW</span>
+                        <span>Sync Feed</span>
                     </button>
                 </div>
 
@@ -149,299 +172,279 @@
         </div>
     </nav>
 
-    <!-- Live Crypto Ticker Tape -->
-    <div class="fixed w-full z-40 top-20 bg-[#05070a]/90 backdrop-blur-xl border-b border-brand-border overflow-hidden">
+    <!-- Clean Light Market Ticker Bar -->
+    <div class="fixed w-full z-40 top-20 bg-surface border-b border-gray-200/80 overflow-hidden">
         <div class="tradingview-widget-container">
             <div class="tradingview-widget-container__widget"></div>
             <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
             {
             "symbols": [
-                { "proName": "BINANCE:BTCUSDT", "title": "BITCOIN" },
-                { "proName": "BINANCE:ETHUSDT", "title": "ETHEREUM" },
-                { "proName": "BINANCE:SOLUSDT", "title": "SOLANA" },
+                { "proName": "BINANCE:BTCUSDT", "title": "Bitcoin" },
+                { "proName": "BINANCE:ETHUSDT", "title": "Ethereum" },
+                { "proName": "BINANCE:SOLUSDT", "title": "Solana" },
                 { "proName": "BINANCE:BNBUSDT", "title": "BNB" },
                 { "proName": "BINANCE:XRPUSDT", "title": "XRP" },
-                { "proName": "BINANCE:DOGEUSDT", "title": "DOGECOIN" },
-                { "proName": "BINANCE:ADAUSDT", "title": "CARDANO" }
+                { "proName": "BINANCE:DOGEUSDT", "title": "Dogecoin" },
+                { "proName": "BINANCE:ADAUSDT", "title": "Cardano" }
             ],
             "showSymbolLogo": true,
             "isTransparent": true,
             "displayMode": "regular",
-            "colorTheme": "dark",
+            "colorTheme": "light",
             "locale": "en"
             }
             </script>
         </div>
     </div>
 
-    <!-- Main Content Pushed Down for Ticker (pt-40) -->
-    <main class="relative z-10 pt-40 pb-10">
+    <!-- Main Content -->
+    <main class="pt-36">
         
-        <!-- Hero & Telemetry Section -->
-        <section class="max-w-7xl mx-auto px-6 lg:px-8 pt-8 pb-12">
-            <div class="absolute inset-0 bg-grid -z-10 h-[500px]"></div>
+        <!-- Editorial Hero Section -->
+        <section class="relative overflow-hidden bg-white pt-10 pb-16">
+            <div class="absolute inset-0 bg-dots opacity-40 pointer-events-none"></div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
-                
-                <!-- Left: Headline & Concept Intro -->
-                <div class="lg:col-span-2 flex flex-col justify-center">
-                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand/10 border border-brand/20 text-brand text-xs font-mono font-semibold uppercase tracking-wider mb-5 w-max">
-                        <span class="w-1.5 h-1.5 rounded-full bg-brand animate-ping"></span>
-                        Ephemeral Zero-Cost Intelligence Stream
-                    </div>
+            <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                     
-                    <h1 class="font-tech text-4xl sm:text-6xl font-bold tracking-tight text-white mb-4 leading-tight">
-                        Today's Signals. <br/>
-                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-gray-200 to-brand glow-text">Gone in 24 Hours.</span>
-                    </h1>
-                    
-                    <p class="text-gray-400 font-sans text-base sm:text-lg max-w-xl font-light mb-6">
-                        No archive, zero database clutter. Raw trends and breakthroughs fetched at dawn and scrubbed daily to give you laser focus without the noise.
-                    </p>
-
-                    <!-- Fast Stat Pills -->
-                    <div class="flex flex-wrap gap-4 font-mono text-xs">
-                        <div class="bg-brand-surface border border-brand-border px-3 py-2 rounded-lg">
-                            <span class="text-gray-500">INGEST_PROTOCOL:</span> <span class="text-white">RSS/REST (Free Tier)</span>
-                        </div>
-                        <div class="bg-brand-surface border border-brand-border px-3 py-2 rounded-lg">
-                            <span class="text-gray-500">PAYLOAD_SIZE:</span> <span class="text-brand">~12 KB (Static JSON)</span>
-                        </div>
-                        <div class="bg-brand-surface border border-brand-border px-3 py-2 rounded-lg">
-                            <span class="text-gray-500">RETENTION:</span> <span class="text-white">24-Hour TTL</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Right: Cyber Telemetry Terminal -->
-                <div class="bg-brand-surface/90 border border-brand-border rounded-2xl p-6 backdrop-blur-xl shadow-2xl flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between border-b border-brand-border pb-3 mb-4">
-                            <div class="flex items-center gap-2">
-                                <div class="w-2.5 h-2.5 rounded-full bg-red-500/70"></div>
-                                <div class="w-2.5 h-2.5 rounded-full bg-yellow-500/70"></div>
-                                <div class="w-2.5 h-2.5 rounded-full bg-brand/70"></div>
-                                <span class="text-xs font-mono text-gray-400 ml-2">daemon.status</span>
-                            </div>
-                            <span class="text-[10px] font-mono text-brand bg-brand/10 border border-brand/30 px-2 py-0.5 rounded">TTL: LIVE</span>
+                    <!-- Left Column: Big Expressive Headline -->
+                    <div class="lg:col-span-7 text-left">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-light text-teal text-xs font-bold mb-6">
+                            <span class="w-2 h-2 rounded-full bg-teal"></span>
+                            Ephemeral Zero-Clutter Intelligence
                         </div>
                         
-                        <div id="telemetry-terminal" class="space-y-2 text-xs font-mono min-h-[120px]">
-                            <!-- Terminal text injected dynamically via JS -->
-                        </div>
-                    </div>
+                        <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-ink leading-[1.12] mb-6">
+                            All today's signals, <br/>
+                            <span class="brush-underline">gone in 24 hours.</span>
+                        </h1>
+                        
+                        <p class="text-lg sm:text-xl text-muted max-w-2xl leading-relaxed mb-8 font-normal">
+                            No endless archives or stale noise. Global breakthroughs, markets, and tech trends fetched at dawn and automatically wiped every midnight.
+                        </p>
 
-                    <div class="mt-6 pt-4 border-t border-brand-border/60">
-                        <div class="flex justify-between text-[11px] font-mono text-gray-400 mb-2">
-                            <span>CYCLE INGESTION COMPLETION</span>
-                            <span id="cycle-progress-percent" class="text-brand">100%</span>
+                        <!-- Action & Metric Pills -->
+                        <div class="flex flex-wrap items-center gap-4 mb-8">
+                            <a href="#feed-section" class="bg-plum hover:bg-plum-hover text-white font-semibold px-6 py-3.5 rounded-lg text-sm transition-all shadow-sm">
+                                Explore Today's Wire
+                            </a>
+                            <a href="china.html" class="bg-surface hover:bg-gray-200/70 text-ink border border-gray-300 font-semibold px-5 py-3.5 rounded-lg text-sm transition-all inline-flex items-center gap-2">
+                                <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+                                China News Desk
+                                <span aria-hidden="true">&rarr;</span>
+                            </a>
                         </div>
-                        <div class="h-1.5 w-full bg-gray-800 rounded-full overflow-hidden">
-                            <div class="h-full bg-brand w-full relative">
-                                <div class="absolute inset-0 bg-white/30 animate-[marquee_2s_linear_infinite] w-[200%]"></div>
+
+                        <!-- Friendly Micro Specs -->
+                        <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-medium text-muted">
+                            <div class="flex items-center gap-1.5">
+                                <svg class="w-4 h-4 text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span>Static JSON (~12 KB)</span>
+                            </div>
+                            <div class="flex items-center gap-1.5">
+                                <svg class="w-4 h-4 text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span>Strict 24-Hour Retention</span>
+                            </div>
+                            <div class="flex items-center gap-1.5">
+                                <svg class="w-4 h-4 text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span>Zero Tracking Cookies</span>
                             </div>
                         </div>
                     </div>
-                </div>
 
+                    <!-- Right Column: Clean SaaS Status Window + Handwritten Annotation -->
+                    <div class="lg:col-span-5 relative">
+                        <!-- Handwritten script callout -->
+                        <div class="hidden sm:flex items-center justify-end gap-2 mb-2 pr-4 text-plum font-script text-2xl -rotate-2">
+                            <span>Auto-purges every 24h!</span>
+                            <svg class="w-6 h-6 text-plum translate-y-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+                            </svg>
+                        </div>
+
+                        <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow-soft">
+                            <div class="flex items-center justify-between border-b border-gray-100 pb-4 mb-4">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-3 h-3 rounded-full bg-rose-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-emerald-400"></span>
+                                    <span class="text-xs font-mono font-medium text-muted ml-2">pipeline.status</span>
+                                </div>
+                                <span class="text-xs font-semibold text-teal bg-teal-light px-2.5 py-0.5 rounded-full">
+                                    Active Cycle
+                                </span>
+                            </div>
+                            
+                            <div id="telemetry-terminal" class="space-y-2.5 text-xs font-mono min-h-[128px] bg-surface p-4 rounded-xl border border-gray-100">
+                                <!-- Injected dynamically via JS -->
+                            </div>
+
+                            <div class="mt-5 pt-4 border-t border-gray-100">
+                                <div class="flex justify-between text-xs font-semibold text-muted mb-2">
+                                    <span>Daily Ingestion Status</span>
+                                    <span id="cycle-progress-percent" class="text-plum">100% Complete</span>
+                                </div>
+                                <div class="h-2 w-full bg-gray-100 rounded-full overflow-hidden">
+                                    <div class="h-full bg-gradient-to-r from-plum to-teal w-full rounded-full"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
             </div>
         </section>
 
-        <!-- Live Wire Marquee Ticker -->
-        <section class="py-3 border-y border-brand-border bg-[#05070a]/90 relative overflow-hidden my-6">
-            <div class="absolute left-0 top-0 bottom-0 w-20 bg-gradient-to-r from-[#05070a] to-transparent z-10 pointer-events-none"></div>
-            <div class="absolute right-0 top-0 bottom-0 w-20 bg-gradient-to-l from-[#05070a] to-transparent z-10 pointer-events-none"></div>
-
+        <!-- Soft Marquee Wire Strip -->
+        <section class="py-3.5 border-y border-gray-200 bg-surface overflow-hidden">
             <div class="flex overflow-hidden group">
-                <div id="marquee-stream" class="flex items-center gap-12 pr-12 w-max animate-marquee group-hover:[animation-play-state:paused] font-mono text-xs text-gray-400 uppercase tracking-wider">
-                    <!-- Dynamic headlines ticker injected here -->
-                    <span>✦ SYSTEM READY: MONITORING TODAY'S SIGNALS</span>
-                    <span>✦ AUTOMATIC PURGE PROTOCOL ARMED (24H LIFECYCLE)</span>
-                    <span>✦ SOURCES: RT NEWS, WASHINGTON POST, TIMES OF INDIA, BREAKING DEFENSE</span>
+                <div id="marquee-stream" class="flex items-center gap-10 pr-10 w-max animate-marquee group-hover:[animation-play-state:paused] text-xs font-semibold text-muted tracking-wide">
+                    <span>• System Ready: Monitoring Today's Signals</span>
+                    <span>• Automatic Purge Protocol Armed (24h Lifecycle)</span>
+                    <span>• Verified Feeds: Global, India Domestic, Defense, Markets & AI</span>
                 </div>
             </div>
         </section>
 
-        <!-- Dashboard Filter & Search Bar with China News Action -->
-        <section class="max-w-7xl mx-auto px-6 lg:px-8 mt-12 mb-8">
-            <div class="flex flex-col lg:flex-row gap-4 items-center justify-between">
+        <!-- Intelligence Feed Section (Soft Warm Gray Background like Odoo App Grid) -->
+        <section id="feed-section" class="bg-surface py-16 border-b border-gray-200/80">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
                 
-                <!-- Category Buttons -->
-                <div class="flex flex-wrap gap-2 w-full lg:w-auto" id="category-filters">
-                    <button class="filter-btn active bg-brand text-black font-mono text-xs font-bold px-4 py-2 rounded-lg border border-brand transition-all" data-category="ALL">ALL SIGNALS</button>
-                    <button class="filter-btn bg-brand-surface text-gray-400 hover:text-white font-mono text-xs px-4 py-2 rounded-lg border border-brand-border hover:border-brand/50 transition-all" data-category="GLOBAL">GLOBAL NEWS</button>
-                    <button class="filter-btn bg-brand-surface text-gray-400 hover:text-white font-mono text-xs px-4 py-2 rounded-lg border border-brand-border hover:border-brand/50 transition-all" data-category="INDIA">INDIA DOMESTIC</button>
-                    <button class="filter-btn bg-brand-surface text-gray-400 hover:text-white font-mono text-xs px-4 py-2 rounded-lg border border-brand-border hover:border-brand/50 transition-all" data-category="DEFENSE">DEFENSE & MIL</button>
-                    <button class="filter-btn bg-brand-surface text-gray-400 hover:text-white font-mono text-xs px-4 py-2 rounded-lg border border-brand-border hover:border-brand/50 transition-all" data-category="MARKETS">MARKETS</button>
-                    <button class="filter-btn bg-brand-surface text-gray-400 hover:text-white font-mono text-xs px-4 py-2 rounded-lg border border-brand-border hover:border-brand/50 transition-all" data-category="TECH">TECH & AI</button>
+                <!-- Section Title -->
+                <div class="text-center max-w-2xl mx-auto mb-10">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-ink tracking-tight mb-3">
+                        Curated <span class="brush-underline brush-underline-teal">live signals</span>
+                    </h2>
+                    <p class="text-muted text-base">
+                        Filter across global sectors or search keywords in real time.
+                    </p>
                 </div>
 
-                <!-- Right Action Cluster: China News Button + Search Input -->
-                <div class="flex flex-wrap items-center gap-3 w-full lg:w-auto justify-between lg:justify-end">
-                    <!-- China News Station Link -->
-                    <a href="china.html" class="flex items-center gap-2 border border-brand/40 text-brand hover:bg-brand hover:text-black px-4 py-2 rounded-lg text-xs font-mono font-bold transition-all shadow-neon hover:shadow-neon-strong whitespace-nowrap">
-                        <span class="w-1.5 h-1.5 rounded-full bg-brand animate-ping"></span>
-                        <span>CHINA NEWS ➔</span>
-                    </a>
+                <!-- Filter Pills & Search Toolbar -->
+                <div class="bg-white p-3 rounded-2xl border border-gray-200 shadow-soft mb-8 flex flex-col lg:flex-row gap-4 items-center justify-between">
+                    
+                    <!-- Category Tabs -->
+                    <div class="flex flex-wrap gap-1.5 w-full lg:w-auto" id="category-filters">
+                        <button type="button" class="filter-btn active bg-plum text-white text-xs font-semibold px-4 py-2 rounded-xl transition-all" data-category="ALL">All Signals</button>
+                        <button type="button" class="filter-btn bg-transparent text-muted hover:bg-surface hover:text-ink text-xs font-semibold px-4 py-2 rounded-xl transition-all" data-category="GLOBAL">Global News</button>
+                        <button type="button" class="filter-btn bg-transparent text-muted hover:bg-surface hover:text-ink text-xs font-semibold px-4 py-2 rounded-xl transition-all" data-category="INDIA">India Domestic</button>
+                        <button type="button" class="filter-btn bg-transparent text-muted hover:bg-surface hover:text-ink text-xs font-semibold px-4 py-2 rounded-xl transition-all" data-category="DEFENSE">Defense & Mil</button>
+                        <button type="button" class="filter-btn bg-transparent text-muted hover:bg-surface hover:text-ink text-xs font-semibold px-4 py-2 rounded-xl transition-all" data-category="MARKETS">Markets</button>
+                        <button type="button" class="filter-btn bg-transparent text-muted hover:bg-surface hover:text-ink text-xs font-semibold px-4 py-2 rounded-xl transition-all" data-category="TECH">Tech & AI</button>
+                    </div>
 
-                    <!-- Instant Search Input -->
-                    <div class="relative w-full sm:w-64">
-                        <input type="text" id="feed-search" placeholder="Search today's stream..." 
-                            class="w-full bg-brand-surface border border-brand-border rounded-lg pl-10 pr-4 py-2 text-xs font-mono text-white placeholder-gray-500 focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition-all">
-                        <svg class="w-4 h-4 text-gray-500 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <!-- Search Input -->
+                    <div class="relative w-full lg:w-72">
+                        <input type="text" id="feed-search" placeholder="Search headlines or topics..." 
+                            class="w-full bg-surface border border-gray-200 rounded-xl pl-10 pr-4 py-2 text-sm text-ink placeholder-muted focus:outline-none focus:bg-white focus:border-plum focus:ring-2 focus:ring-plum/15 transition-all">
+                        <svg class="w-4 h-4 text-muted absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
                         </svg>
                     </div>
                 </div>
 
+                <!-- Modular Cards Grid -->
+                <div id="trends-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Cards injected via JS -->
+                </div>
+
+                <!-- Empty State -->
+                <div id="empty-state" class="hidden text-center py-16 bg-white rounded-2xl border border-gray-200">
+                    <div class="w-12 h-12 rounded-2xl bg-plum-light text-plum flex items-center justify-center mx-auto mb-3 font-bold text-lg">0</div>
+                    <h3 class="text-lg text-ink font-bold mb-1">No matching signals found</h3>
+                    <p class="text-muted text-sm">Try clearing your search term or switching categories.</p>
+                </div>
+
             </div>
         </section>
 
-        <!-- Main Trend Feed Grid -->
-        <section class="max-w-7xl mx-auto px-6 lg:px-8">
-            <div id="trends-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Injected via JavaScript from trends.json / fallback data -->
-            </div>
+        <!-- Clean Contact Section -->
+        <section id="connect" class="bg-white py-20">
+            <div class="max-w-3xl mx-auto px-6 lg:px-8">
+                <div class="text-center mb-10">
+                    <span class="font-script text-3xl text-teal block mb-1">Got a tip or feedback?</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-ink tracking-tight mb-3">
+                        Connect with <span class="text-plum">Zersus</span>
+                    </h2>
+                    <p class="text-muted text-base max-w-lg mx-auto">
+                        Send a direct dispatch to the terminal. All submissions are routed securely.
+                    </p>
+                </div>
 
-            <!-- Empty State -->
-            <div id="empty-state" class="hidden text-center py-20">
-                <div class="w-12 h-12 rounded-full border border-brand/30 flex items-center justify-center mx-auto mb-4 text-brand font-mono">0</div>
-                <h3 class="font-tech text-lg text-white font-semibold mb-2">No Matching Signals Found</h3>
-                <p class="text-gray-500 text-xs font-mono">Try adjusting your query or category filter.</p>
-            </div>
-        </section>
-
-        <!-- Connect To Zersus Form Section -->
-        <section id="connect" class="max-w-7xl mx-auto px-6 lg:px-8 mt-24 mb-10">
-            <div class="mb-10 text-center">
-                <h2 class="font-tech text-3xl md:text-4xl font-bold mb-4">Connect To <span class="text-brand">Zersus</span></h2>
-                <p class="text-gray-400 font-mono text-sm max-w-xl mx-auto">Establish a secure link to transmit your message directly to the admin terminal.</p>
-            </div>
-
-            <div class="bg-brand-surface/90 border border-brand-border p-8 rounded-2xl shadow-2xl relative group backdrop-blur-xl max-w-3xl mx-auto">
-                <form id="zersusContactForm" class="space-y-6 relative z-10">
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <!-- Name Field -->
-                        <div class="space-y-2">
-                            <label for="c_name" class="block text-xs font-mono text-gray-400 uppercase tracking-wider">Full Name</label>
-                            <input type="text" id="c_name" name="name" required class="w-full bg-[#0a0d14] border border-brand-border rounded-lg px-4 py-3 text-white text-sm font-mono focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition-colors placeholder-gray-600" placeholder="John Doe">
-                        </div>
-
-                        <!-- Age Field -->
-                        <div class="space-y-2">
-                            <label for="c_age" class="block text-xs font-mono text-gray-400 uppercase tracking-wider">Age</label>
-                            <input type="number" id="c_age" name="age" required min="1" class="w-full bg-[#0a0d14] border border-brand-border rounded-lg px-4 py-3 text-white text-sm font-mono focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition-colors placeholder-gray-600" placeholder="25">
-                        </div>
-                    </div>
-
-                    <!-- Email Field -->
-                    <div class="space-y-2">
-                        <label for="c_email" class="block text-xs font-mono text-gray-400 uppercase tracking-wider">Email Address</label>
-                        <input type="email" id="c_email" name="email" required class="w-full bg-[#0a0d14] border border-brand-border rounded-lg px-4 py-3 text-white text-sm font-mono focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition-colors placeholder-gray-600" placeholder="john@example.com">
-                    </div>
-
-                    <!-- Message Field -->
-                    <div class="space-y-2">
-                        <label for="c_message" class="block text-xs font-mono text-gray-400 uppercase tracking-wider">Message</label>
-                        <textarea id="c_message" name="message" rows="4" required class="w-full bg-[#0a0d14] border border-brand-border rounded-lg px-4 py-3 text-white text-sm font-mono focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition-colors placeholder-gray-600 resize-y" placeholder="Enter your transmission here..."></textarea>
-                    </div>
-
-                    <!-- Captcha Verification -->
-                    <div class="space-y-2 border-t border-brand-border/60 pt-4">
-                        <label class="block text-xs font-mono text-gray-400 uppercase tracking-wider">Security Verification</label>
-                        <div class="flex items-center gap-4">
-                            <div id="captcha-question" class="bg-brand/10 border border-brand/30 text-brand px-4 py-3 rounded-lg font-mono text-sm font-bold tracking-widest select-none">
-                                X + Y = ?
+                <div class="bg-surface border border-gray-200 p-8 sm:p-10 rounded-3xl shadow-soft">
+                    <form id="zersusContactForm" class="space-y-5">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                            <!-- Name Field -->
+                            <div>
+                                <label for="c_name" class="block text-xs font-bold text-ink uppercase tracking-wide mb-2">Full Name</label>
+                                <input type="text" id="c_name" name="name" required class="w-full bg-white border border-gray-300 rounded-xl px-4 py-3 text-ink text-sm focus:outline-none focus:border-plum focus:ring-2 focus:ring-plum/15 transition-all placeholder-gray-400" placeholder="Jane Doe">
                             </div>
-                            <input type="number" id="c_captcha" required class="w-24 bg-[#0a0d14] border border-brand-border rounded-lg px-4 py-3 text-white text-sm font-mono focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition-colors text-center" placeholder="?">
-                        </div>
-                    </div>
 
-                    <!-- Submit Button -->
-                    <button type="submit" id="c_submitBtn" class="w-full bg-transparent border border-brand text-brand font-mono font-bold tracking-widest uppercase px-6 py-4 rounded-lg hover:bg-brand hover:text-black transition-all duration-300 shadow-neon hover:shadow-neon-strong group relative overflow-hidden flex justify-center items-center gap-2 mt-4">
-                        <span id="c_btnText">Transmit</span>
-                        <svg id="c_btnIcon" xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 relative z-10 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                        </svg>
-                        <svg id="c_loadingIcon" class="animate-spin -ml-1 mr-3 h-4 w-4 text-current hidden absolute" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-                            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
-                            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
-                        </svg>
-                    </button>
-                </form>
+                            <!-- Age Field -->
+                            <div>
+                                <label for="c_age" class="block text-xs font-bold text-ink uppercase tracking-wide mb-2">Age</label>
+                                <input type="number" id="c_age" name="age" required min="1" class="w-full bg-white border border-gray-300 rounded-xl px-4 py-3 text-ink text-sm focus:outline-none focus:border-plum focus:ring-2 focus:ring-plum/15 transition-all placeholder-gray-400" placeholder="24">
+                            </div>
+                        </div>
+
+                        <!-- Email Field -->
+                        <div>
+                            <label for="c_email" class="block text-xs font-bold text-ink uppercase tracking-wide mb-2">Email Address</label>
+                            <input type="email" id="c_email" name="email" required class="w-full bg-white border border-gray-300 rounded-xl px-4 py-3 text-ink text-sm focus:outline-none focus:border-plum focus:ring-2 focus:ring-plum/15 transition-all placeholder-gray-400" placeholder="jane@company.com">
+                        </div>
+
+                        <!-- Message Field -->
+                        <div>
+                            <label for="c_message" class="block text-xs font-bold text-ink uppercase tracking-wide mb-2">Message</label>
+                            <textarea id="c_message" name="message" rows="4" required class="w-full bg-white border border-gray-300 rounded-xl px-4 py-3 text-ink text-sm focus:outline-none focus:border-plum focus:ring-2 focus:ring-plum/15 transition-all placeholder-gray-400 resize-y" placeholder="Write your message or signal tip here..."></textarea>
+                        </div>
+
+                        <!-- Captcha Verification -->
+                        <div class="pt-2">
+                            <label class="block text-xs font-bold text-ink uppercase tracking-wide mb-2">Quick Verification</label>
+                            <div class="flex items-center gap-3">
+                                <div id="captcha-question" class="bg-plum-light border border-plum-border text-plum px-4 py-2.5 rounded-xl font-mono text-sm font-bold select-none">
+                                    X + Y = ?
+                                </div>
+                                <input type="number" id="c_captcha" required class="w-24 bg-white border border-gray-300 rounded-xl px-4 py-2.5 text-ink text-sm font-mono focus:outline-none focus:border-plum focus:ring-2 focus:ring-plum/15 transition-all text-center" placeholder="?">
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" id="c_submitBtn" class="w-full bg-plum hover:bg-plum-hover text-white font-semibold px-6 py-3.5 rounded-xl transition-all duration-200 shadow-sm flex justify-center items-center gap-2 mt-2">
+                            <span id="c_btnText">Send Message</span>
+                            <svg id="c_btnIcon" xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                            </svg>
+                            <svg id="c_loadingIcon" class="animate-spin h-4 w-4 text-white hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
             </div>
         </section>
 
     </main>
 
-    <!-- Minimalist Footer -->
-    <footer class="bg-[#05070a] py-10 border-t border-brand-border relative z-10">
-        <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4">
-            <div class="flex items-center gap-3">
-                <div class="w-2 h-2 rounded-full bg-brand"></div>
-                <span class="font-tech font-bold text-lg tracking-tight text-white">ZERSUS PULSE</span>
-                <span class="text-xs font-mono text-gray-600">| AUTOMATED EPHEMERAL WIRE</span>
+    <!-- Clean Editorial Footer -->
+    <footer class="bg-surface py-10 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-2.5">
+                <span class="font-extrabold text-xl tracking-tight text-ink"><span class="text-plum">z</span>ersus</span>
+                <span class="text-xs font-medium text-muted">• Automated 24H Ephemeral Wire</span>
             </div>
-            <p class="text-gray-500 text-xs font-mono">© 2026 Manav Vaghela. All data wiped 24 hours post-deployment.</p>
+            <p class="text-muted text-xs">© 2026 Manav Vaghela. All signals automatically purged 24 hours post-ingestion.</p>
         </div>
     </footer>
 
-    <!-- Toast Notification Element -->
+    <!-- Toast Notification Container -->
     <div id="toastContainer" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2"></div>
 
-    <!-- Script Logic -->
+    <!-- Functional JavaScript -->
     <script>
-        // --- 1. Three.js Background Particle Cloud ---
-        const container = document.getElementById('canvas-container');
-        const scene = new THREE.Scene();
-        const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
-        camera.position.z = 120;
-
-        const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
-        renderer.setSize(window.innerWidth, window.innerHeight);
-        renderer.setPixelRatio(window.devicePixelRatio);
-        container.appendChild(renderer.domElement);
-
-        let particles;
-        function initNetwork() {
-            if (particles) scene.remove(particles);
-            const geometry = new THREE.BufferGeometry();
-            const vertices = [];
-            for (let i = 0; i < 350; i++) {
-                vertices.push(
-                    THREE.MathUtils.randFloatSpread(500),
-                    THREE.MathUtils.randFloatSpread(500),
-                    THREE.MathUtils.randFloatSpread(500)
-                );
-            }
-            geometry.setAttribute('position', new THREE.Float32BufferAttribute(vertices, 3));
-            const material = new THREE.PointsMaterial({
-                color: 0x39FF14,
-                size: 1.5,
-                transparent: true,
-                opacity: 0.35
-            });
-            particles = new THREE.Points(geometry, material);
-            scene.add(particles);
-            camera.aspect = window.innerWidth / window.innerHeight;
-            camera.updateProjectionMatrix();
-            renderer.setSize(window.innerWidth, window.innerHeight);
-        }
-
-        function drawNetwork() {
-            requestAnimationFrame(drawNetwork);
-            if (particles) {
-                particles.rotation.x += 0.0002;
-                particles.rotation.y += 0.0004;
-            }
-            renderer.render(scene, camera);
-        }
-
-        window.addEventListener('resize', initNetwork);
-        initNetwork();
-        drawNetwork();
-
-        // --- 2. 24-Hour Purge Countdown ---
+        // --- 1. 24-Hour Purge Countdown ---
         function updatePurgeCountdown() {
             const now = new Date();
             const tomorrow = new Date();
@@ -453,33 +456,38 @@
             const seconds = Math.floor((diff / 1000) % 60);
 
             const pad = (n) => n.toString().padStart(2, '0');
-            document.getElementById('purge-timer').innerText = `${pad(hours)}h ${pad(minutes)}m ${pad(seconds)}s`;
+            const timerEl = document.getElementById('purge-timer');
+            if (timerEl) {
+                timerEl.innerText = `${pad(hours)}h ${pad(minutes)}m ${pad(seconds)}s`;
+            }
         }
         setInterval(updatePurgeCountdown, 1000);
         updatePurgeCountdown();
 
-        // --- 3. Telemetry Terminal Feed ---
+        // --- 2. Pipeline Status Feed ---
         async function runTelemetryTerminal() {
             const term = document.getElementById('telemetry-terminal');
+            if (!term) return;
+
             const logs = [
-                { text: '> [DAEMON]: Initializing daily stream...', color: 'text-gray-400' },
-                { text: '> [CACHE]: Whiteboard JSON parsed (200 OK)', color: 'text-gray-400' },
-                { text: '> [TTL_ENGINE]: 24-hour expiration active', color: 'text-brand' },
-                { text: '> [STATUS]: Ready for user interaction', color: 'text-gray-300' }
+                { text: '✓ Daily stream initialized', color: 'text-muted' },
+                { text: '✓ Static JSON cache verified (200 OK)', color: 'text-muted' },
+                { text: '● 24-hour TTL auto-purge armed', color: 'text-teal font-semibold' },
+                { text: '● Ready for real-time filtering', color: 'text-ink font-medium' }
             ];
 
             term.innerHTML = '';
-            for (let item of logs) {
+            for (const item of logs) {
                 const line = document.createElement('div');
                 line.className = item.color;
                 line.innerText = item.text;
                 term.appendChild(line);
-                await new Promise(r => setTimeout(r, 450));
+                await new Promise(r => setTimeout(r, 350));
             }
         }
         runTelemetryTerminal();
 
-        // --- 4. Curated Fallback Data ---
+        // --- 3. Curated Fallback Data ---
         const DEFAULT_TRENDS = [
             {
                 id: 1,
@@ -528,96 +536,134 @@
             }
         ];
 
+        // Category Badge Color Map
+        const CATEGORY_BADGES = {
+            GLOBAL: 'bg-purple-100 text-purple-800',
+            INDIA: 'bg-amber-100 text-amber-800',
+            DEFENSE: 'bg-rose-100 text-rose-800',
+            MARKETS: 'bg-emerald-100 text-emerald-800',
+            TECH: 'bg-teal-light text-teal',
+            DEFAULT: 'bg-gray-100 text-gray-800'
+        };
+
         let activeTrends = [];
         let currentFilter = 'ALL';
         let searchQuery = '';
 
-        // --- 5. Data Fetching Logic ---
-        async function fetchTrendData() {
+        function sanitizeUrl(url) {
+            if (!url || typeof url !== 'string') return '#';
+            const trimmed = url.trim();
+            if (trimmed === '#' || /^https?:\/\//i.test(trimmed)) {
+                return trimmed;
+            }
+            return '#';
+        }
+
+        // --- 4. Data Fetching Logic ---
+        async function fetchTrendData(isManual = false) {
             const refreshIcon = document.getElementById('refresh-icon');
-            refreshIcon.classList.add('animate-spin');
+            if (refreshIcon) refreshIcon.classList.add('animate-spin');
 
             try {
                 const response = await fetch('trends.json', { cache: 'no-store' });
-                if (response.ok) {
-                    const data = await response.json();
-                    activeTrends = Array.isArray(data) ? data : (data.trends || DEFAULT_TRENDS);
-                    showToast('Latest 24h signals loaded from trends.json', 'success');
-                } else {
-                    throw new Error('trends.json not found, using cached stream');
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status} loading trends.json`);
+                }
+                const data = await response.json();
+                const parsed = Array.isArray(data) ? data : (Array.isArray(data?.trends) ? data.trends : null);
+                if (!parsed || parsed.length === 0) {
+                    throw new Error('trends.json contained no valid trend array');
+                }
+                activeTrends = parsed;
+                if (isManual) {
+                    showToast('Latest 24h signals synced from trends.json', 'success');
                 }
             } catch (err) {
-                console.log('Serving offline / initial template signals:', err.message);
                 activeTrends = DEFAULT_TRENDS;
+                if (isManual) {
+                    showToast('Using built-in signal stream (trends.json unavailable)', 'error');
+                }
             } finally {
-                refreshIcon.classList.remove('animate-spin');
+                if (refreshIcon) refreshIcon.classList.remove('animate-spin');
                 renderTrends();
                 updateMarquee();
             }
         }
 
-        // --- 6. Render Trend Cards ---
+        // --- 5. Render Modular Signal Cards ---
         function renderTrends() {
             const grid = document.getElementById('trends-grid');
             const emptyState = document.getElementById('empty-state');
+            if (!grid || !emptyState) return;
+
             grid.innerHTML = '';
+            const normalizedSearch = searchQuery.toLowerCase();
 
             const filtered = activeTrends.filter(item => {
-                const matchesCategory = (currentFilter === 'ALL') || (item.category.toUpperCase() === currentFilter);
-                const matchesSearch = item.title.toLowerCase().includes(searchQuery.toLowerCase()) || 
-                                      item.summary.toLowerCase().includes(searchQuery.toLowerCase());
+                if (!item || typeof item !== 'object') return false;
+                const cat = String(item.category || '').toUpperCase();
+                const title = String(item.title || '');
+                const summary = String(item.summary || '');
+
+                const matchesCategory = (currentFilter === 'ALL') || (cat === currentFilter);
+                const matchesSearch = !normalizedSearch ||
+                    title.toLowerCase().includes(normalizedSearch) ||
+                    summary.toLowerCase().includes(normalizedSearch);
                 return matchesCategory && matchesSearch;
             });
 
             if (filtered.length === 0) {
                 emptyState.classList.remove('hidden');
                 return;
-            } else {
-                emptyState.classList.add('hidden');
             }
+            emptyState.classList.add('hidden');
 
             filtered.forEach((item, index) => {
-                const delay = (index * 0.05).toFixed(2);
-                const card = document.createElement('div');
-                card.className = "bg-[#0e121c] border border-brand-border rounded-xl p-6 hover:border-brand/60 transition-all duration-300 hover:-translate-y-1 hover:shadow-neon group flex flex-col justify-between opacity-0 animate-fade-in-up";
+                const delay = Math.min(index * 0.05, 0.4).toFixed(2);
+                const catRaw = String(item.category || 'GENERAL').toUpperCase();
+                const badgeStyle = CATEGORY_BADGES[catRaw] || CATEGORY_BADGES.DEFAULT;
+                const safeId = item.id ?? index;
+                const safeUrl = sanitizeUrl(item.url);
+
+                const card = document.createElement('article');
+                card.className = "bg-white border border-gray-200/90 rounded-2xl p-6 shadow-soft hover:shadow-card-hover hover:border-plum/30 transition-all duration-300 hover:-translate-y-1 group flex flex-col justify-between opacity-0 animate-fade-in-up";
                 card.style.animationDelay = `${delay}s`;
 
                 card.innerHTML = `
                     <div>
                         <div class="flex items-center justify-between mb-4">
-                            <span class="text-[10px] font-mono font-bold tracking-wider px-2.5 py-1 rounded bg-brand/10 border border-brand/20 text-brand uppercase">
-                                ${item.category}
+                            <span class="text-[11px] font-bold tracking-wide px-3 py-1 rounded-full ${badgeStyle} uppercase">
+                                ${catRaw}
                             </span>
-                            <div class="flex items-center gap-2 text-gray-500 font-mono text-[11px]">
-                                <span class="w-1.5 h-1.5 rounded-full bg-brand/60"></span>
-                                <span>${item.timestamp}</span>
-                            </div>
+                            <span class="text-xs font-medium text-muted">
+                                ${String(item.timestamp || 'Today')}
+                            </span>
                         </div>
 
-                        <h3 class="font-tech text-lg font-bold text-white group-hover:text-brand transition-colors mb-2 leading-snug">
-                            <a href="${item.url}" target="_blank" rel="noopener noreferrer">${item.title}</a>
+                        <h3 class="text-lg font-bold text-ink group-hover:text-plum transition-colors mb-2.5 leading-snug">
+                            <a href="${safeUrl}" target="_blank" rel="noopener noreferrer">${String(item.title || 'Untitled Signal')}</a>
                         </h3>
 
-                        <p class="text-gray-400 text-xs font-sans font-light leading-relaxed mb-6">
-                            ${item.summary}
+                        <p class="text-muted text-sm leading-relaxed mb-6">
+                            ${String(item.summary || '')}
                         </p>
                     </div>
 
-                    <div class="pt-4 border-t border-brand-border/60 flex items-center justify-between text-xs font-mono">
-                        <span class="text-gray-500 truncate w-1/3">${item.source}</span>
+                    <div class="pt-4 border-t border-gray-100 flex items-center justify-between text-xs">
+                        <span class="font-semibold text-muted truncate w-1/3">${String(item.source || 'Wire')}</span>
                         
-                        <div class="flex items-center gap-3 justify-center w-1/3">
-                            <button onclick="toggleReaction(${item.id}, 'like')" id="btn-like-${item.id}" class="relative p-2 rounded-full hover:bg-brand/10 transition-colors duration-300 flex items-center justify-center focus:outline-none group">
-                                <svg id="icon-like-${item.id}" class="w-4 h-4 text-gray-500 group-hover:text-brand transition-all duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5"></path></svg>
+                        <div class="flex items-center gap-2 justify-center w-1/3">
+                            <button type="button" onclick="toggleReaction('${safeId}', 'like')" id="btn-like-${safeId}" title="Helpful signal" class="p-2 rounded-full hover:bg-teal-light transition-colors flex items-center justify-center focus:outline-none group/btn">
+                                <svg id="icon-like-${safeId}" class="w-4 h-4 text-gray-400 group-hover/btn:text-teal transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5"></path></svg>
                             </button>
-                            <button onclick="toggleReaction(${item.id}, 'dislike')" id="btn-dislike-${item.id}" class="relative p-2 rounded-full hover:bg-red-500/10 transition-colors duration-300 flex items-center justify-center focus:outline-none group">
-                                <svg id="icon-dislike-${item.id}" class="w-4 h-4 text-gray-500 group-hover:text-red-500 transition-all duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 14H5.236a2 2 0 01-1.789-2.894l3.5-7A2 2 0 018.736 3h4.018a2 2 0 01.485.06l3.76.94m-7 10v5a2 2 0 002 2h.096c.5 0 .905-.405.905-.904 0-.715.211-1.413.608-2.008L17 13V4m-7 10h2m5-10h2a2 2 0 012 2v6a2 2 0 01-2 2h-2.5"></path></svg>
+                            <button type="button" onclick="toggleReaction('${safeId}', 'dislike')" id="btn-dislike-${safeId}" title="Not relevant" class="p-2 rounded-full hover:bg-rose-50 transition-colors flex items-center justify-center focus:outline-none group/btn">
+                                <svg id="icon-dislike-${safeId}" class="w-4 h-4 text-gray-400 group-hover/btn:text-rose-500 transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 14H5.236a2 2 0 01-1.789-2.894l3.5-7A2 2 0 018.736 3h4.018a2 2 0 01.485.06l3.76.94m-7 10v5a2 2 0 002 2h.096c.5 0 .905-.405.905-.904 0-.715.211-1.413.608-2.008L17 13V4m-7 10h2m5-10h2a2 2 0 012 2v6a2 2 0 01-2 2h-2.5"></path></svg>
                             </button>
                         </div>
 
                         <div class="w-1/3 flex justify-end">
-                            <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="text-brand inline-flex items-center gap-1 hover:underline">
-                                Read Wire 
+                            <a href="${safeUrl}" target="_blank" rel="noopener noreferrer" class="text-plum font-bold inline-flex items-center gap-1 hover:underline">
+                                Read
                                 <svg class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
                                 </svg>
@@ -631,24 +677,28 @@
             applySavedReactions();
         }
 
-        // --- 7. Dynamic Marquee Update ---
+        // --- 6. Dynamic Marquee Update ---
         function updateMarquee() {
             const marquee = document.getElementById('marquee-stream');
-            if (!activeTrends || activeTrends.length === 0) return;
-            const tickerItems = activeTrends.slice(0, 6).map(t => `<span>✦ [${t.category}] ${t.title}</span>`).join(' ');
+            if (!marquee || !Array.isArray(activeTrends) || activeTrends.length === 0) return;
+            const tickerItems = activeTrends.slice(0, 6).map(t => {
+                const cat = String(t?.category || 'SIGNAL').toUpperCase();
+                const title = String(t?.title || '');
+                return `<span>• <strong class="text-plum">[${cat}]</strong> ${title}</span>`;
+            }).join(' ');
             marquee.innerHTML = tickerItems + tickerItems;
         }
 
-        // --- 8. Filter and Search Handlers ---
+        // --- 7. Filter and Search Handlers ---
         document.querySelectorAll('.filter-btn').forEach(btn => {
-            btn.addEventListener('click', (e) => {
+            btn.addEventListener('click', () => {
                 document.querySelectorAll('.filter-btn').forEach(b => {
-                    b.classList.remove('active', 'bg-brand', 'text-black', 'font-bold');
-                    b.classList.add('bg-brand-surface', 'text-gray-400');
+                    b.classList.remove('active', 'bg-plum', 'text-white');
+                    b.classList.add('bg-transparent', 'text-muted');
                 });
-                btn.classList.add('active', 'bg-brand', 'text-black', 'font-bold');
-                btn.classList.remove('bg-brand-surface', 'text-gray-400');
-                currentFilter = btn.dataset.category;
+                btn.classList.add('active', 'bg-plum', 'text-white');
+                btn.classList.remove('bg-transparent', 'text-muted');
+                currentFilter = btn.dataset.category || 'ALL';
                 renderTrends();
             });
         });
@@ -659,10 +709,10 @@
         });
 
         document.getElementById('manual-refresh-btn').addEventListener('click', () => {
-            fetchTrendData();
+            fetchTrendData(true);
         });
 
-        // --- 9. Secure Formspree Contact Logic ---
+        // --- 8. Secure Formspree Contact Logic ---
         const contactForm = document.getElementById('zersusContactForm');
         const captchaQuestion = document.getElementById('captcha-question');
         const captchaInput = document.getElementById('c_captcha');
@@ -672,8 +722,8 @@
             const num1 = Math.floor(Math.random() * 10) + 1;
             const num2 = Math.floor(Math.random() * 10) + 1;
             expectedCaptchaAnswer = num1 + num2;
-            captchaQuestion.innerText = `${num1} + ${num2} = ?`;
-            captchaInput.value = '';
+            if (captchaQuestion) captchaQuestion.innerText = `${num1} + ${num2} = ?`;
+            if (captchaInput) captchaInput.value = '';
         }
         
         generateCaptcha();
@@ -683,8 +733,8 @@
             
             const userAnswer = parseInt(captchaInput.value, 10);
 
-            if (userAnswer !== expectedCaptchaAnswer) {
-                showToast('Security verification failed. Try again.', 'error');
+            if (Number.isNaN(userAnswer) || userAnswer !== expectedCaptchaAnswer) {
+                showToast('Verification answer is incorrect. Please try again.', 'error');
                 generateCaptcha();
                 return;
             }
@@ -695,13 +745,10 @@
             const loadingIcon = document.getElementById('c_loadingIcon');
 
             submitBtn.disabled = true;
-            btnText.textContent = 'Transmitting...';
+            btnText.textContent = 'Sending...';
             btnIcon.classList.add('hidden');
             loadingIcon.classList.remove('hidden');
 
-            // ==========================================
-            // INSERT YOUR FORMSPREE ENDPOINT URL BELOW
-            // ==========================================
             const secureEndpoint = 'https://formspree.io/f/xzezvewv'; 
 
             try {
@@ -714,30 +761,36 @@
                 });
 
                 if (response.ok) {
-                    showToast('Transmission successful. Channel closed.', 'success');
+                    showToast('Message sent! Thank you for reaching out.', 'success');
                     contactForm.reset();
                     generateCaptcha();
                 } else {
-                    showToast('Transmission failed. Endpoint error.', 'error');
+                    showToast('Submission failed. Please check endpoint configuration.', 'error');
                 }
             } catch (error) {
-                showToast('Transmission failed. Network error.', 'error');
+                showToast('Submission failed due to a network error.', 'error');
             } finally {
                 submitBtn.disabled = false;
-                btnText.textContent = 'Transmit';
+                btnText.textContent = 'Send Message';
                 btnIcon.classList.remove('hidden');
                 loadingIcon.classList.add('hidden');
             }
         });
 
-        // --- 10. Toast Notification Helper ---
+        // --- 9. Clean Toast Notification Helper ---
         function showToast(message, type = 'success') {
             const container = document.getElementById('toastContainer');
+            if (!container) return;
+
             const toast = document.createElement('div');
-            toast.className = `min-w-[280px] px-4 py-3 rounded-lg shadow-2xl transition-all duration-300 transform translate-y-10 opacity-0 flex items-center gap-2.5 font-mono text-xs border ${
-                type === 'success' ? 'bg-[#0a0d14] border-brand text-white' : 'bg-[#0a0d14] border-red-500 text-white'
+            toast.className = `min-w-[280px] px-4 py-3.5 rounded-xl shadow-lg transition-all duration-300 transform translate-y-10 opacity-0 flex items-center gap-3 text-xs font-semibold border bg-white ${
+                type === 'success' ? 'border-teal/40 text-ink' : 'border-rose-300 text-rose-700'
             }`;
-            toast.innerHTML = `<span class="w-2 h-2 rounded-full ${type === 'success' ? 'bg-brand' : 'bg-red-500'}"></span> <span>${message}</span>`;
+            const dot = document.createElement('span');
+            dot.className = `w-2.5 h-2.5 rounded-full ${type === 'success' ? 'bg-teal' : 'bg-rose-500'}`;
+            const text = document.createElement('span');
+            text.textContent = message;
+            toast.append(dot, text);
             
             container.appendChild(toast);
             requestAnimationFrame(() => toast.classList.remove('translate-y-10', 'opacity-0'));
@@ -747,28 +800,41 @@
             }, 3500);
         }
 
-        // --- 11. Dynamic Personal Reaction Engine (Local Memory with 24H Reset) ---
+        // --- 10. Dynamic Personal Reaction Engine (Local Memory with 24H Reset) ---
         function getReactionsMemory() {
-            let memory = JSON.parse(localStorage.getItem('zersus_personal_reactions'));
             const today = new Date().toISOString().split('T')[0];
-            
-            if (!memory || memory.date !== today) {
+            try {
+                const raw = localStorage.getItem('zersus_personal_reactions');
+                const memory = raw ? JSON.parse(raw) : null;
+                if (!memory || typeof memory !== 'object' || memory.date !== today || typeof memory.data !== 'object') {
+                    return { date: today, data: {} };
+                }
+                return memory;
+            } catch (_) {
                 return { date: today, data: {} };
             }
-            return memory;
+        }
+
+        function saveReactionsMemory(memory) {
+            try {
+                localStorage.setItem('zersus_personal_reactions', JSON.stringify(memory));
+            } catch (_) {
+                // Ignore storage quota / privacy mode errors
+            }
         }
 
         function toggleReaction(articleId, type) {
-            let memory = getReactionsMemory();
+            const memory = getReactionsMemory();
+            const key = String(articleId);
             
-            if (memory.data[articleId] === type) {
-                delete memory.data[articleId];
+            if (memory.data[key] === type) {
+                delete memory.data[key];
             } else {
-                memory.data[articleId] = type;
+                memory.data[key] = type;
             }
 
-            localStorage.setItem('zersus_personal_reactions', JSON.stringify(memory));
-            updateReactionUI(articleId, memory.data[articleId], true);
+            saveReactionsMemory(memory);
+            updateReactionUI(key, memory.data[key], true);
         }
 
         function updateReactionUI(articleId, state, isUserClick = false) {
@@ -777,22 +843,22 @@
             
             if (!likeIcon || !dislikeIcon) return;
 
-            likeIcon.classList.remove('text-brand', 'fill-brand/40', 'drop-shadow-[0_0_8px_rgba(57,255,20,0.8)]', 'animate-reaction-like');
-            likeIcon.classList.add('text-gray-500');
+            likeIcon.classList.remove('text-teal', 'fill-teal/20', 'animate-reaction-like');
+            likeIcon.classList.add('text-gray-400');
             
-            dislikeIcon.classList.remove('text-red-500', 'fill-red-500/40', 'drop-shadow-[0_0_8px_rgba(239,68,68,0.8)]', 'animate-reaction-dislike');
-            dislikeIcon.classList.add('text-gray-500');
+            dislikeIcon.classList.remove('text-rose-500', 'fill-rose-500/20', 'animate-reaction-dislike');
+            dislikeIcon.classList.add('text-gray-400');
             
             if (state === 'like') {
-                likeIcon.classList.remove('text-gray-500');
-                likeIcon.classList.add('text-brand', 'fill-brand/40', 'drop-shadow-[0_0_8px_rgba(57,255,20,0.8)]');
+                likeIcon.classList.remove('text-gray-400');
+                likeIcon.classList.add('text-teal', 'fill-teal/20');
                 if (isUserClick) {
                     void likeIcon.offsetWidth; 
                     likeIcon.classList.add('animate-reaction-like');
                 }
             } else if (state === 'dislike') {
-                dislikeIcon.classList.remove('text-gray-500');
-                dislikeIcon.classList.add('text-red-500', 'fill-red-500/40', 'drop-shadow-[0_0_8px_rgba(239,68,68,0.8)]');
+                dislikeIcon.classList.remove('text-gray-400');
+                dislikeIcon.classList.add('text-rose-500', 'fill-rose-500/20');
                 if (isUserClick) {
                     void dislikeIcon.offsetWidth; 
                     dislikeIcon.classList.add('animate-reaction-dislike');
@@ -801,8 +867,8 @@
         }
 
         function applySavedReactions() {
-            let memory = getReactionsMemory();
-            localStorage.setItem('zersus_personal_reactions', JSON.stringify(memory));
+            const memory = getReactionsMemory();
+            saveReactionsMemory(memory);
 
             Object.keys(memory.data).forEach(articleId => {
                 updateReactionUI(articleId, memory.data[articleId], false);
@@ -810,7 +876,7 @@
         }
 
         // Initialize dashboard feed
-        fetchTrendData();
+        fetchTrendData(false);
     </script>
 </body>
 </html>

@@ -1,16 +1,16 @@
 {
     "social_pulse": [
         "TRUMP",
+        "WORLD",
         "INDIA",
         "NVIDIA",
-        "WORLD",
-        "CRACKDOWN",
-        "SHOULD"
+        "SOUTH",
+        "CRACKDOWN"
     ],
     "daily_figurements": {
         "weibo_activity": "SURGING",
         "market_sentiment": "OPTIMISTIC",
         "data_nodes": "58"
     },
-    "last_updated": "02:49 UTC"
+    "last_updated": "02:46 UTC"
 }

@@ -1,10 +1,10 @@
 {
     "social_pulse": [
-        "TRUMP",
         "INDIA",
         "TAIWAN",
+        "TRUMP",
+        "SHOULD",
         "SECURITY",
-        "NVIDIA",
         "SOUTH"
     ],
     "daily_figurements": {
@@ -12,5 +12,5 @@
         "market_sentiment": "OPTIMISTIC",
         "data_nodes": "58"
     },
-    "last_updated": "02:46 UTC"
+    "last_updated": "04:26 UTC"
 }

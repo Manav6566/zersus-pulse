@@ -171,16 +171,128 @@
             transform: rotate(0.8deg);
         }
 
-        /* Subtle organic dot grid */
+        /* Subtle organic dot grid (Light theme fallback; hidden in dark when canvas runs) */
         .bg-dots {
             background-image: radial-gradient(var(--dot-color) 1.25px, transparent 1.25px);
             background-size: 24px 24px;
         }
+        html.dark .bg-dots {
+            opacity: 0 !important;
+        }
+
+        /* =========================================================
+           1. LIGHT THEME: Dynamic Cursor & Ambient Glow
+           ========================================================= */
+        @media (hover: hover) and (pointer: fine) {
+            html:not(.dark) body.custom-cursor-active,
+            html:not(.dark) body.custom-cursor-active a,
+            html:not(.dark) body.custom-cursor-active button,
+            html:not(.dark) body.custom-cursor-active input,
+            html:not(.dark) body.custom-cursor-active textarea {
+                cursor: none;
+            }
+        }
+
+        #light-cursor-glow {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 340px;
+            height: 340px;
+            border-radius: 9999px;
+            pointer-events: none;
+            z-index: 1;
+            transform: translate3d(-999px, -999px, 0);
+            background: radial-gradient(circle, rgba(113, 75, 103, 0.10) 0%, rgba(1, 126, 132, 0.06) 40%, rgba(255, 255, 255, 0) 72%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            will-change: transform;
+        }
+
+        #light-cursor-dot,
+        #light-cursor-ring {
+            position: fixed;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: 9999;
+            border-radius: 9999px;
+            opacity: 0;
+            transform: translate3d(-100px, -100px, 0);
+            transition: opacity 0.25s ease, width 0.22s cubic-bezier(0.22, 1, 0.36, 1), height 0.22s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, border-color 0.2s ease;
+            will-change: transform, width, height;
+        }
+
+        #light-cursor-dot {
+            width: 8px;
+            height: 8px;
+            background-color: #714B67;
+            margin-left: -4px;
+            margin-top: -4px;
+        }
+
+        #light-cursor-ring {
+            width: 34px;
+            height: 34px;
+            border: 1.5px solid rgba(113, 75, 103, 0.55);
+            background-color: rgba(113, 75, 103, 0.04);
+            margin-left: -17px;
+            margin-top: -17px;
+        }
+
+        #light-cursor-ring.is-hovering {
+            width: 54px;
+            height: 54px;
+            margin-left: -27px;
+            margin-top: -27px;
+            border-color: #017E84;
+            background-color: rgba(1, 126, 132, 0.10);
+        }
+
+        #light-cursor-dot.is-hovering {
+            background-color: #017E84;
+        }
+
+        #light-cursor-ring.is-clicking {
+            width: 24px;
+            height: 24px;
+            margin-left: -12px;
+            margin-top: -12px;
+            background-color: rgba(113, 75, 103, 0.18);
+        }
+
+        /* Hide Light Theme cursor elements completely in Dark Mode */
+        html.dark #light-cursor-dot,
+        html.dark #light-cursor-ring,
+        html.dark #light-cursor-glow {
+            display: none !important;
+        }
+
+        /* =========================================================
+           2. DARK THEME: Interactive Magnetic Dot Matrix Canvas
+           ========================================================= */
+        #dark-dots-canvas {
+            position: fixed;
+            inset: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0;
+            transition: opacity 0.45s ease;
+        }
+
+        html.dark #dark-dots-canvas {
+            opacity: 1;
+        }
 
         /* Smooth Dark Theme Overrides for Tailwind Utilities */
         html.dark .bg-white { background-color: #090A0D !important; }
-        html.dark .bg-white\/95 { background-color: rgba(9, 10, 13, 0.92) !important; }
-        html.dark .bg-surface { background-color: #12141A !important; }
+        html.dark .bg-white\/95 { background-color: rgba(9, 10, 13, 0.90) !important; }
+        html.dark section.bg-white,
+        html.dark section.bg-surface { background-color: transparent !important; }
+        html.dark main { position: relative; z-index: 1; }
+        html.dark .bg-surface { background-color: rgba(18, 20, 26, 0.85) !important; }
         html.dark .text-ink { color: #F9FAFB !important; }
         html.dark .text-muted { color: #9CA3AF !important; }
         html.dark .text-gray-400 { color: #9CA3AF !important; }
@@ -205,6 +317,12 @@
         html.dark .hover\:bg-rose-50:hover { background-color: rgba(244, 63, 94, 0.14) !important; }
         html.dark .text-rose-700 { color: #FDA4AF !important; }
         html.dark .border-rose-300 { border-color: rgba(244, 63, 94, 0.4) !important; }
+        html.dark article.bg-white,
+        html.dark #connect .bg-surface,
+        html.dark .shadow-soft.bg-white {
+            background-color: rgba(12, 14, 19, 0.88) !important;
+            backdrop-filter: blur(8px);
+        }
     </style>
 
     <!-- Prevent Flash of Wrong Theme on Load -->
@@ -220,6 +338,14 @@
     </script>
 </head>
 <body class="antialiased selection:bg-plum selection:text-white theme-transition">
+
+    <!-- Dark Theme: Magnetic Interactive Dot Background -->
+    <canvas id="dark-dots-canvas" aria-hidden="true"></canvas>
+
+    <!-- Light Theme: Dynamic Cursor & Ambient Glow -->
+    <div id="light-cursor-glow" aria-hidden="true"></div>
+    <div id="light-cursor-ring" aria-hidden="true"></div>
+    <div id="light-cursor-dot" aria-hidden="true"></div>
 
     <!-- Top Navigation Bar -->
     <nav class="fixed w-full z-50 top-0 bg-white/95 backdrop-blur-md border-b border-gray-200/80">
@@ -625,6 +751,171 @@
 
         const initialIsDark = document.documentElement.classList.contains('dark');
         applyTheme(initialIsDark ? 'dark' : 'light', true);
+
+        // --- 0.5 Interactive Effects (Light Cursor + Dark Magnetic Dots) ---
+        (function initInteractiveAtmosphere() {
+            const isFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+            const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (!isFinePointer || prefersReducedMotion) return;
+
+            document.body.classList.add('custom-cursor-active');
+
+            const dot = document.getElementById('light-cursor-dot');
+            const ring = document.getElementById('light-cursor-ring');
+            const glow = document.getElementById('light-cursor-glow');
+            const canvas = document.getElementById('dark-dots-canvas');
+            const ctx = canvas ? canvas.getContext('2d') : null;
+
+            let mouseX = -999;
+            let mouseY = -999;
+            let ringX = -999;
+            let ringY = -999;
+            let glowX = -999;
+            let glowY = -999;
+            let pointerVisible = false;
+
+            const interactiveSelector = 'a, button, input, textarea, select, [role="button"], article';
+
+            window.addEventListener('mousemove', (e) => {
+                mouseX = e.clientX;
+                mouseY = e.clientY;
+                if (!pointerVisible) {
+                    pointerVisible = true;
+                    ringX = mouseX;
+                    ringY = mouseY;
+                    glowX = mouseX;
+                    glowY = mouseY;
+                }
+                if (dot && ring && glow) {
+                    dot.style.opacity = '1';
+                    ring.style.opacity = '1';
+                    glow.style.opacity = '1';
+                }
+            }, { passive: true });
+
+            document.addEventListener('mouseleave', () => {
+                pointerVisible = false;
+                mouseX = -999;
+                mouseY = -999;
+                if (dot && ring && glow) {
+                    dot.style.opacity = '0';
+                    ring.style.opacity = '0';
+                    glow.style.opacity = '0';
+                }
+            });
+
+            document.addEventListener('mouseover', (e) => {
+                if (e.target.closest(interactiveSelector)) {
+                    ring?.classList.add('is-hovering');
+                    dot?.classList.add('is-hovering');
+                }
+            });
+
+            document.addEventListener('mouseout', (e) => {
+                if (e.target.closest(interactiveSelector)) {
+                    ring?.classList.remove('is-hovering');
+                    dot?.classList.remove('is-hovering');
+                }
+            });
+
+            window.addEventListener('mousedown', () => ring?.classList.add('is-clicking'));
+            window.addEventListener('mouseup', () => ring?.classList.remove('is-clicking'));
+
+            // Dark Mode Magnetic Dot Grid Setup
+            let dots = [];
+            const spacing = 28;
+            const influenceRadius = 175;
+            const attractStrength = 0.24;
+
+            function resizeCanvas() {
+                if (!canvas || !ctx) return;
+                const dpr = Math.min(window.devicePixelRatio || 1, 2);
+                const w = window.innerWidth;
+                const h = window.innerHeight;
+                canvas.width = w * dpr;
+                canvas.height = h * dpr;
+                canvas.style.width = `${w}px`;
+                canvas.style.height = `${h}px`;
+                ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+                dots = [];
+                for (let y = spacing / 2; y < h + spacing; y += spacing) {
+                    for (let x = spacing / 2; x < w + spacing; x += spacing) {
+                        dots.push({
+                            baseX: x,
+                            baseY: y,
+                            x,
+                            y
+                        });
+                    }
+                }
+            }
+
+            window.addEventListener('resize', resizeCanvas, { passive: true });
+            resizeCanvas();
+
+            function animate() {
+                const isDark = document.documentElement.classList.contains('dark');
+
+                if (!isDark) {
+                    // Light Theme: Smooth dynamic cursor & ambient glow
+                    if (dot && ring && glow && pointerVisible) {
+                        ringX += (mouseX - ringX) * 0.16;
+                        ringY += (mouseY - ringY) * 0.16;
+                        glowX += (mouseX - glowX) * 0.08;
+                        glowY += (mouseY - glowY) * 0.08;
+
+                        dot.style.transform = `translate3d(${mouseX}px, ${mouseY}px, 0)`;
+                        ring.style.transform = `translate3d(${ringX}px, ${ringY}px, 0)`;
+                        glow.style.transform = `translate3d(${glowX - 170}px, ${glowY - 170}px, 0)`;
+                    }
+                } else if (ctx && canvas) {
+                    // Dark Theme: Magnetic brightening dot matrix
+                    const w = window.innerWidth;
+                    const h = window.innerHeight;
+                    ctx.clearRect(0, 0, w, h);
+
+                    for (let i = 0; i < dots.length; i++) {
+                        const d = dots[i];
+                        const dx = mouseX - d.baseX;
+                        const dy = mouseY - d.baseY;
+                        const dist = Math.hypot(dx, dy);
+
+                        let targetX = d.baseX;
+                        let targetY = d.baseY;
+                        let radius = 1.25;
+                        let r = 255, g = 255, b = 255, alpha = 0.12;
+
+                        if (pointerVisible && dist < influenceRadius) {
+                            const force = Math.pow(1 - dist / influenceRadius, 1.45);
+                            targetX = d.baseX + dx * force * attractStrength;
+                            targetY = d.baseY + dy * force * attractStrength;
+                            radius = 1.25 + force * 2.15;
+
+                            // Smoothly blend from subtle white -> teal/plum glow near cursor
+                            const mix = force;
+                            r = Math.round(255 - mix * 210); // toward #2DD4BF teal
+                            g = Math.round(255 - mix * 43);
+                            b = Math.round(255 - mix * 64);
+                            alpha = 0.12 + force * 0.78;
+                        }
+
+                        // Elastic spring easing
+                        d.x += (targetX - d.x) * 0.14;
+                        d.y += (targetY - d.y) * 0.14;
+
+                        ctx.beginPath();
+                        ctx.arc(d.x, d.y, radius, 0, Math.PI * 2);
+                        ctx.fillStyle = `rgba(${r}, ${g}, ${b}, ${alpha})`;
+                        ctx.fill();
+                    }
+                }
+
+                requestAnimationFrame(animate);
+            }
+
+            requestAnimationFrame(animate);
+        })();
 
         // --- 1. 24-Hour Purge Countdown ---
         function updatePurgeCountdown() {

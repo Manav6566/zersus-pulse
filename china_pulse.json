@@ -3,14 +3,14 @@
         "INDIA",
         "CONTROLS",
         "TAIWAN",
-        "TRUMP",
         "SECURITY",
-        "SPACE"
+        "SOUTH",
+        "WORLD"
     ],
     "daily_figurements": {
         "weibo_activity": "SURGING",
         "market_sentiment": "OPTIMISTIC",
         "data_nodes": "58"
     },
-    "last_updated": "19:37 UTC"
+    "last_updated": "03:42 UTC"
 }

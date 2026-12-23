@@ -2,15 +2,15 @@
     "social_pulse": [
         "INDIA",
         "CONTROLS",
-        "TAIWAN",
-        "SECURITY",
         "SOUTH",
-        "WORLD"
+        "WORLD",
+        "CRACKDOWN",
+        "CAPITAL"
     ],
     "daily_figurements": {
         "weibo_activity": "SURGING",
         "market_sentiment": "OPTIMISTIC",
         "data_nodes": "58"
     },
-    "last_updated": "03:42 UTC"
+    "last_updated": "10:27 UTC"
 }

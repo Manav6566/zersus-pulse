@@ -2,15 +2,15 @@
     "social_pulse": [
         "INDIA",
         "CONTROLS",
-        "SOUTH",
         "WORLD",
         "CRACKDOWN",
-        "CAPITAL"
+        "CAPITAL",
+        "HASINA"
     ],
     "daily_figurements": {
         "weibo_activity": "SURGING",
         "market_sentiment": "OPTIMISTIC",
         "data_nodes": "58"
     },
-    "last_updated": "10:27 UTC"
+    "last_updated": "03:46 UTC"
 }

@@ -439,21 +439,12 @@
 
         .pipeline-rgb-string {
             position: absolute;
-            inset: -12px;
-            width: calc(100% + 24px);
-            height: calc(100% + 24px);
+            inset: 0;
+            width: 100%;
+            height: 100%;
             pointer-events: none;
             z-index: 22;
             overflow: visible;
-        }
-        .rgb-wire-path {
-            fill: none;
-            stroke: rgba(148, 163, 184, 0.55);
-            stroke-width: 1.25;
-            stroke-dasharray: 4 3;
-        }
-        html.dark .rgb-wire-path {
-            stroke: rgba(226, 232, 240, 0.42);
         }
         .rgb-chase-beam {
             fill: none;
@@ -745,38 +736,52 @@
                                         <stop offset="82%" stop-color="#f43f5e" />
                                         <stop offset="100%" stop-color="#22d3ee" />
                                     </linearGradient>
+
+                                    <!-- Cutout mask: white = visible, black = hidden under the Santa cap -->
+                                    <mask id="santa-cap-cutout" maskUnits="userSpaceOnUse" mask-type="luminance" x="-20" y="-40" width="460" height="340">
+                                        <rect x="-20" y="-40" width="460" height="340" fill="#ffffff" />
+                                        <g transform="translate(368, -25) rotate(14) scale(0.84)">
+                                            <path d="M22 52C26 24 46 11 72 19C65 30 66 42 74 52H22Z"
+                                                  fill="#000000" stroke="#000000" stroke-width="12" stroke-linejoin="round" />
+                                            <rect x="16" y="48" width="64" height="15" rx="7.5"
+                                                  fill="#000000" stroke="#000000" stroke-width="10" />
+                                            <circle cx="75" cy="20" r="15" fill="#000000" />
+                                        </g>
+                                    </mask>
                                 </defs>
-                                <!-- Wire loop around the card -->
-                                <rect class="rgb-wire-path" x="10" y="10" width="400" height="270" rx="22" />
-                                <rect class="rgb-chase-beam" x="10" y="10" width="400" height="270" rx="22" />
 
-                                <!-- Top row bulbs -->
-                                <circle class="rgb-bulb c-green p1" cx="48" cy="10" r="3.8" />
-                                <circle class="rgb-bulb c-gold p2" cx="102" cy="10" r="3.8" />
-                                <circle class="rgb-bulb c-violet p3" cx="156" cy="10" r="3.8" />
-                                <circle class="rgb-bulb c-pink p4" cx="210" cy="10" r="3.8" />
-                                <circle class="rgb-bulb c-cyan p5" cx="264" cy="10" r="3.8" />
-                                <circle class="rgb-bulb c-gold p1" cx="318" cy="10" r="3.8" />
-                                <circle class="rgb-bulb c-green p2" cx="372" cy="10" r="3.8" />
+                                <g mask="url(#santa-cap-cutout)">
+                                    <!-- Animated light follows the status card border -->
+                                    <rect class="rgb-chase-beam" x="0" y="0" width="420" height="290" rx="14" ry="15.5" />
 
-                                <!-- Bottom row bulbs -->
-                                <circle class="rgb-bulb c-cyan p3" cx="48" cy="280" r="3.8" />
-                                <circle class="rgb-bulb c-pink p4" cx="102" cy="280" r="3.8" />
-                                <circle class="rgb-bulb c-violet p5" cx="156" cy="280" r="3.8" />
-                                <circle class="rgb-bulb c-gold p1" cx="210" cy="280" r="3.8" />
-                                <circle class="rgb-bulb c-green p2" cx="264" cy="280" r="3.8" />
-                                <circle class="rgb-bulb c-cyan p3" cx="318" cy="280" r="3.8" />
-                                <circle class="rgb-bulb c-pink p4" cx="372" cy="280" r="3.8" />
+                                    <!-- Top row bulbs -->
+                                    <circle class="rgb-bulb c-green p1" cx="48" cy="0" r="3.8" />
+                                    <circle class="rgb-bulb c-gold p2" cx="102" cy="0" r="3.8" />
+                                    <circle class="rgb-bulb c-violet p3" cx="156" cy="0" r="3.8" />
+                                    <circle class="rgb-bulb c-pink p4" cx="210" cy="0" r="3.8" />
+                                    <circle class="rgb-bulb c-cyan p5" cx="264" cy="0" r="3.8" />
+                                    <circle class="rgb-bulb c-gold p1" cx="318" cy="0" r="3.8" />
+                                    <circle class="rgb-bulb c-green p2" cx="372" cy="0" r="3.8" />
 
-                                <!-- Left edge bulbs -->
-                                <circle class="rgb-bulb c-violet p2" cx="10" cy="68" r="3.8" />
-                                <circle class="rgb-bulb c-cyan p4" cx="10" cy="145" r="3.8" />
-                                <circle class="rgb-bulb c-gold p1" cx="10" cy="222" r="3.8" />
+                                    <!-- Bottom row bulbs -->
+                                    <circle class="rgb-bulb c-cyan p3" cx="48" cy="290" r="3.8" />
+                                    <circle class="rgb-bulb c-pink p4" cx="102" cy="290" r="3.8" />
+                                    <circle class="rgb-bulb c-violet p5" cx="156" cy="290" r="3.8" />
+                                    <circle class="rgb-bulb c-gold p1" cx="210" cy="290" r="3.8" />
+                                    <circle class="rgb-bulb c-green p2" cx="264" cy="290" r="3.8" />
+                                    <circle class="rgb-bulb c-cyan p3" cx="318" cy="290" r="3.8" />
+                                    <circle class="rgb-bulb c-pink p4" cx="372" cy="290" r="3.8" />
 
-                                <!-- Right edge bulbs -->
-                                <circle class="rgb-bulb c-pink p5" cx="410" cy="68" r="3.8" />
-                                <circle class="rgb-bulb c-green p3" cx="410" cy="145" r="3.8" />
-                                <circle class="rgb-bulb c-violet p1" cx="410" cy="222" r="3.8" />
+                                    <!-- Left edge bulbs -->
+                                    <circle class="rgb-bulb c-violet p2" cx="0" cy="68" r="3.8" />
+                                    <circle class="rgb-bulb c-cyan p4" cx="0" cy="145" r="3.8" />
+                                    <circle class="rgb-bulb c-gold p1" cx="0" cy="222" r="3.8" />
+
+                                    <!-- Right edge bulbs -->
+                                    <circle class="rgb-bulb c-pink p5" cx="420" cy="68" r="3.8" />
+                                    <circle class="rgb-bulb c-green p3" cx="420" cy="145" r="3.8" />
+                                    <circle class="rgb-bulb c-violet p1" cx="420" cy="222" r="3.8" />
+                                </g>
                             </svg>
                             <!-- === WINTER THEME END === -->
 
@@ -986,6 +991,27 @@
 
     <!-- Functional JavaScript -->
     <script>
+        const pipelineLightSvg = document.querySelector('.pipeline-rgb-string');
+        const pipelineLightBeam = pipelineLightSvg?.querySelector('.rgb-chase-beam');
+        const pipelineStatusBox = pipelineLightSvg?.parentElement.querySelector('.relative');
+
+        if (pipelineLightSvg && pipelineLightBeam && pipelineStatusBox) {
+            const syncPipelineLightCorners = () => {
+                const { width, height } = pipelineLightSvg.getBoundingClientRect();
+                if (!width || !height) return;
+
+                const radius = parseFloat(getComputedStyle(pipelineStatusBox).borderTopLeftRadius);
+                const viewBox = pipelineLightSvg.viewBox.baseVal;
+                pipelineLightBeam.setAttribute('rx', String(radius * viewBox.width / width));
+                pipelineLightBeam.setAttribute('ry', String(radius * viewBox.height / height));
+            };
+
+            syncPipelineLightCorners();
+            if ('ResizeObserver' in window) {
+                new ResizeObserver(syncPipelineLightCorners).observe(pipelineLightSvg);
+            }
+        }
+
         // --- 0. Smooth Theme Switcher (White <-> Black) ---
         const themeToggleBtn = document.getElementById('theme-toggle-btn');
         const themeToggleLabel = document.getElementById('theme-toggle-label');

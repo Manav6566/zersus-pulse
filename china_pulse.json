@@ -2,15 +2,15 @@
     "social_pulse": [
         "INDIA",
         "CRACKDOWN",
-        "BANGLADESH",
-        "HASINA",
         "MEDIA",
-        "TALKS"
+        "TALKS",
+        "CAPITAL",
+        "CONTROLS"
     ],
     "daily_figurements": {
         "weibo_activity": "SURGING",
         "market_sentiment": "OPTIMISTIC",
         "data_nodes": "58"
     },
-    "last_updated": "02:56 UTC"
+    "last_updated": "10:01 UTC"
 }

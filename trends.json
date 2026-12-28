@@ -1,848 +1,857 @@
 [
     {
         "id": 1,
-        "title": "Serbia voting for Vucic’s successor",
+        "title": "US has ‘chance to free Cuba’ – Trump",
+        "summary": " President Donald Trump has said Washington has a chance to “free” Cuba amid a growing US military buildup and fears of an invasio...",
+        "category": "GLOBAL",
+        "source": "RT News",
+        "url": "https://rt-english.com/news/650636-us-has-chance-free-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+        "timestamp": "03:28 UTC"
+    },
+    {
+        "id": 2,
+        "title": "Student-backed Radomir Saicic set to become Serbia’s president",
+        "summary": " Student-backed chemistry professor Radomir Saicic is projected to win Serbia’s presidential election with more than 80% of the vo...",
+        "category": "GLOBAL",
+        "source": "RT News",
+        "url": "https://rt-english.com/news/650635-serbia-saicic-victory-landslide/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+        "timestamp": "03:28 UTC"
+    },
+    {
+        "id": 3,
+        "title": "Belgian defense minister wants US warplanes stripped for parts to help Ukraine",
+        "summary": " Belgian Defense Minister Theo Francken has called for stripping retired US warplanes for parts to help Kiev Read Full Article at ...",
+        "category": "GLOBAL",
+        "source": "RT News",
+        "url": "https://rt-english.com/news/650634-belgium-ukrainian-f16-salvage/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+        "timestamp": "03:28 UTC"
+    },
+    {
+        "id": 4,
+        "title": "AI-generated bills overwhelm US Congress – Axios",
+        "summary": " US Congress staffers are struggling to keep up with an avalanche of AI-generated bills, according to Axios Read Full Article at R...",
+        "category": "GLOBAL",
+        "source": "RT News",
+        "url": "https://rt-english.com/news/650632-ai-generated-bills-overwhelm-us-congress-axios/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+        "timestamp": "03:28 UTC"
+    },
+    {
+        "id": 5,
+        "title": "Houthi strike sparks fire at Saudi power plant (VIDEOS)",
+        "summary": " Yemen’s Houthis have struck a power plant in the Saudi city of Jeddah, setting the facility on fire Read Full Article at RT.com",
+        "category": "GLOBAL",
+        "source": "RT News",
+        "url": "https://rt-english.com/news/650633-houthis-saudi-power-plant/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+        "timestamp": "03:28 UTC"
+    },
+    {
+        "id": 6,
+        "title": "NATO 2026 and 2027: From proxy conflict to open war with Russia?",
+        "summary": " Burden-shifting, fear campaigns, and rearmament are pushing the alliance toward a more dangerous phase with far greater stakes fo...",
+        "category": "GLOBAL",
+        "source": "RT News",
+        "url": "https://rt-english.com/news/650618-nato-2026-2027-war-russia/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+        "timestamp": "03:28 UTC"
+    },
+    {
+        "id": 7,
+        "title": "Hezbollah suspends Beirut airport blockade after senior commander killed by Israel (RT VIDEOS)",
+        "summary": " Hezbollah has lifted its blockade on Beirut’s international airport, which has caused dozens of flight cancellations and a brief ...",
+        "category": "GLOBAL",
+        "source": "RT News",
+        "url": "https://rt-english.com/news/650625-hezbollah-beirut-airport-blockade/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+        "timestamp": "03:28 UTC"
+    },
+    {
+        "id": 8,
+        "title": "No Ukraine peace without talking to Putin – Finland’s president",
+        "summary": " Finnish President Alexander Stubb says direct talks with Vladimir Putin are essential to ending the Ukraine conflict Read Full Ar...",
+        "category": "GLOBAL",
+        "source": "RT News",
+        "url": "https://rt-english.com/news/650621-no-ukraine-peace-without-talking-putin/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+        "timestamp": "03:28 UTC"
+    },
+    {
+        "id": 9,
+        "title": "2026: A very good year for the arms industry",
+        "summary": " NATO’s European members stepped up rearmament in 2026, investing in missiles, tanks, drones, and warships amid uncertainty over U...",
+        "category": "GLOBAL",
+        "source": "RT News",
+        "url": "https://rt-english.com/news/650617-natos-european-military-buildup-2026/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+        "timestamp": "03:28 UTC"
+    },
+    {
+        "id": 10,
+        "title": "Serbia voting for Vucic’s successor (VIDEOS)",
         "summary": " Radomir Saicic, a Belgrade chemistry professor, is expected to win Serbia’s presidential election in a landslide Read Full Articl...",
         "category": "GLOBAL",
         "source": "RT News",
         "url": "https://rt-english.com/news/650613-serbia-votes-president-vucic-successor/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:28 UTC"
     },
     {
-        "id": 2,
+        "id": 11,
         "title": "US lawmakers warn Trump against attacking Cuba",
         "summary": " Republican and Democratic lawmakers have warned US President Donald Trump against attacking Cuba without congressional approval R...",
         "category": "GLOBAL",
         "source": "RT News",
         "url": "https://rt-english.com/news/650612-us-lawmakers-warn-trump-against/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:28 UTC"
     },
     {
-        "id": 3,
+        "id": 12,
         "title": "Maldives permanently bans Israeli passport holders",
         "summary": " Maldives President Mohamed Muizzu has signed a law permanently banning Israeli passport holders from entering the country Read Fu...",
         "category": "GLOBAL",
         "source": "RT News",
         "url": "https://rt-english.com/news/650603-maldives-permanently-bans-israeli-passport/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "timestamp": "10:01 UTC"
-    },
-    {
-        "id": 4,
-        "title": "Israel kills top Hezbollah commander (VIDEOS)",
-        "summary": " Israel has said it targeted Hezbollah Chief of Staff Bilal Abu Issa in an airstrike near the Lebanese capital Read Full Article a...",
-        "category": "GLOBAL",
-        "source": "RT News",
-        "url": "https://rt-english.com/news/650611-israel-claims-strike-hezbollah-commander/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "timestamp": "10:01 UTC"
-    },
-    {
-        "id": 5,
-        "title": "NATO ‘running’ toward war with Russia – retired US Army officer",
-        "summary": " Retired US Army Lieutenant Colonel Daniel Davis has warned that NATO’s rearmament drive risks triggering a war with Russia Read F...",
-        "category": "GLOBAL",
-        "source": "RT News",
-        "url": "https://rt-english.com/news/650609-nato-heading-toward-war-with-russia-retired-us-lt-col/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "timestamp": "10:01 UTC"
-    },
-    {
-        "id": 6,
-        "title": "Netanyahu supporters clash with mounted police in Tel Aviv (VIDEOS)",
-        "summary": " Supporters of former Israeli Prime Minister Benjamin Netanyahu have clashed with mounted police during anti-government protests i...",
-        "category": "GLOBAL",
-        "source": "RT News",
-        "url": "https://rt-english.com/news/650610-israel-clashes-tel-aviv/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "timestamp": "10:01 UTC"
-    },
-    {
-        "id": 7,
-        "title": "Claims of Russian sabotage in Serbia ‘irresponsible’ – presidential front-runner",
-        "summary": " Claims that Russia was behind the deadly blasts at a Serbian explosives plant are “irresponsible,” presidential favorite Radomir ...",
-        "category": "GLOBAL",
-        "source": "RT News",
-        "url": "https://rt-english.com/news/650607-claims-of-russian-sabotage-in-serbia-irresponsible-presidential-front-runner/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "timestamp": "10:01 UTC"
-    },
-    {
-        "id": 8,
-        "title": "Houthis tighten grip on Yemen’s third-largest city (VIDEOS)",
-        "summary": " Yemen’s Houthis have reported making new gains in the besieged city of Taiz, seizing a strategic mountain in its south Read Full ...",
-        "category": "GLOBAL",
-        "source": "RT News",
-        "url": "https://rt-english.com/news/650605-houthis-tighten-grip-on-yemens/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "timestamp": "10:01 UTC"
-    },
-    {
-        "id": 9,
-        "title": "EU won’t tolerate Serbia’s ‘excellent relations’ with Russia – official",
-        "summary": " EU won’t allow Serbia to join the bloc as long as it maintains close ties with Russia, commissioner Marta Kos has said Read Full ...",
-        "category": "GLOBAL",
-        "source": "RT News",
-        "url": "https://rt-english.com/news/650602-eu-wont-tolerate-serbia-relations-russia/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "timestamp": "10:01 UTC"
-    },
-    {
-        "id": 10,
-        "title": "US floating base filmed off Cuba as fears of attack mount (VIDEO)",
-        "summary": " The US Navy warship Hershel “Woody” Williams has been filmed off Cuba’s coast as fears of an American attack on the island mount ...",
-        "category": "GLOBAL",
-        "source": "RT News",
-        "url": "https://rt-english.com/news/650593-cuba-us-warship-trump/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "timestamp": "10:01 UTC"
-    },
-    {
-        "id": 11,
-        "title": "Zelensky rival parrots British ‘deep state’ warmongering – Putin envoy",
-        "summary": " Valery Zaluzhny is echoing the UK ‘deep state’ warmongering on Russia, Vladimir Putin’s envoy Kirill Dmitriev has said Read Full ...",
-        "category": "GLOBAL",
-        "source": "RT News",
-        "url": "https://rt-english.com/news/650599-zelensky-rival-british-warmongering/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "timestamp": "10:01 UTC"
-    },
-    {
-        "id": 12,
-        "title": "Tehran celebrates Christmas despite war and economic hardship (VIDEO)",
-        "summary": " Christmas festivities are bringing Iranians of different faiths together, as RT’s Saman Kojouri reports from Tehran Read Full Art...",
-        "category": "GLOBAL",
-        "source": "RT News",
-        "url": "https://rt-english.com/news/650581-tehran-celebrates-christmas-despite-war-economic-hardship/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:28 UTC"
     },
     {
         "id": 13,
-        "title": "Refusing to accept election defeat, Netanyahu stokes anti-Arab protests",
-        "summary": "Benjamin Netanyahu has vowed to topple Israel’s new government led by Gadi Eisenkot. Critics say the former prime minister risks p...",
+        "title": "Cuba’s president says any U.S. attack ‘would be unjustifiable’",
+        "summary": "President Miguel Díaz-Canel said his country is not a threat to the United States, amid speculation the Trump administration could...",
         "category": "GLOBAL",
         "source": "Washington Post",
-        "url": "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.washingtonpost.com/world/2026/12/27/cubas-president-says-any-us-attack-would-be-unjustifiable/",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 14,
+        "title": "Israel’s Eisenkot vows ‘firm hand’ after violent anti-government protests",
+        "summary": "In the third consecutive Saturday of protests against Prime Minister Gadi Eisenkot's new government, demonstrations gave way to va...",
+        "category": "GLOBAL",
+        "source": "Washington Post",
+        "url": "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
+        "timestamp": "03:29 UTC"
+    },
+    {
+        "id": 15,
+        "title": "Russia returns jailed beach soccer player to Brazil in exchange for Russian agent",
+        "summary": "Brazil extradited Russian spy Sergey Cherkasov to Moscow in exchange for Letícia Villar Pais's return, according to a Brazilian of...",
+        "category": "GLOBAL",
+        "source": "Washington Post",
+        "url": "https://www.washingtonpost.com/world/2026/12/27/russia-returns-beach-soccer-player-leticia-villar-pais-brazil-spy-sergey-cherkasov/",
+        "timestamp": "03:29 UTC"
+    },
+    {
+        "id": 16,
+        "title": "Fears of renewed fighting as Hezbollah military commander killed in Israeli strike",
+        "summary": "Hezbollah said Hajj Abu Issa, referred to by the Israeli military as Bilal Abu Issa, died in an attack in Mount Lebanon.",
+        "category": "GLOBAL",
+        "source": "Washington Post",
+        "url": "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
+        "timestamp": "03:29 UTC"
+    },
+    {
+        "id": 17,
+        "title": "Refusing to accept election defeat, Netanyahu stokes anti-Arab protests",
+        "summary": "Benjamin Netanyahu has pledged to topple Israel’s new government led by Gadi Eisenkot. Critics say the former prime minister risks...",
+        "category": "GLOBAL",
+        "source": "Washington Post",
+        "url": "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/",
+        "timestamp": "03:29 UTC"
+    },
+    {
+        "id": 18,
         "title": "Thousands answer Netanyahu’s call to protest Israel’s new government",
         "summary": "At least 13 police officers were injured in clashes with protesters.  Some officials have raised alarm about Netanyahu’s refusal t...",
         "category": "GLOBAL",
         "source": "Washington Post",
         "url": "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 15,
+        "id": 19,
         "title": "Israel targets senior Hezbollah commander in strike on Beirut suburb",
         "summary": "The Israel Defense Forces said in a statement the target was Bilal Abu Issa, whom it identified as Hezbollah’s military chief of s...",
         "category": "GLOBAL",
         "source": "Washington Post",
         "url": "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 16,
+        "id": 20,
         "title": "Apparent Russian missile was flying toward arms depot in Finland, military says",
         "summary": "The commander of the Finnish Air Force said F/A-18 Hornet fighter jets were scrambled to shoot down a missile as it approached a w...",
         "category": "GLOBAL",
         "source": "Washington Post",
         "url": "https://www.washingtonpost.com/world/2026/12/26/apparent-russian-missile-was-flying-toward-arms-depot-finland-military-says/",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 17,
+        "id": 21,
         "title": "Ukraine’s Christmas ceasefire ends with missiles and drones",
         "summary": "At least four people have been killed and 25 injured across Ukraine since the first of three holiday ceasefires ended, local autho...",
         "category": "GLOBAL",
         "source": "Washington Post",
         "url": "https://www.washingtonpost.com/world/2026/12/26/ukraines-christmas-ceasefire-ends-with-missiles-drones/",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 18,
+        "id": 22,
         "title": "A hobbyist says he has unlocked the mysteries of Russia’s ‘Doomsday Radio’",
         "summary": "For nearly 50 years, transmissions from frequency UVB-76 have fascinated radio enthusiasts. Now one hobbyist believes he has figur...",
         "category": "GLOBAL",
         "source": "Washington Post",
         "url": "https://www.washingtonpost.com/world/2026/12/26/hobbyist-says-he-has-unlocked-mysteries-russias-doomsday-radio/",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 19,
+        "id": 23,
         "title": "Finland says it downed a suspected Russian cruise missile carrying explosives",
         "summary": "President Alexander Stubb blamed “Russia’s war of aggression against Ukraine” for spilling over into his country but said there wa...",
         "category": "GLOBAL",
         "source": "Washington Post",
         "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
-        "timestamp": "10:01 UTC"
-    },
-    {
-        "id": 20,
-        "title": "King Charles warns technology must not overtake ‘light of humanity within us’",
-        "summary": "The king used his annual Christmas speech to express concern for the role of humans amid technological advances.",
-        "category": "GLOBAL",
-        "source": "Washington Post",
-        "url": "https://www.washingtonpost.com/world/2026/12/25/king-charles-delivers-monarchy-annual-christmas-message/",
-        "timestamp": "10:01 UTC"
-    },
-    {
-        "id": 21,
-        "title": "Pope Leo shares plea to remember suffering children in Christmas speech",
-        "summary": "The American pope, marking his second Christmas as head of the Roman Catholic church, calls on believers to remember the “joy of h...",
-        "category": "GLOBAL",
-        "source": "Washington Post",
-        "url": "https://www.washingtonpost.com/world/2026/12/25/pope-leo-xiv-asks-believers-remember-children-suffering-wars/",
-        "timestamp": "10:01 UTC"
-    },
-    {
-        "id": 22,
-        "title": "The Christmas truce: When the Western Front broke out in soccer",
-        "summary": "For a few hours, British and German soldiers sang carols, exchanged tobacco and chocolate and allegedly enjoyed a kickabout.",
-        "category": "GLOBAL",
-        "source": "Washington Post",
-        "url": "https://www.washingtonpost.com/nation/2026/12/25/christmas-truce-when-western-front-broke-out-soccer/",
-        "timestamp": "10:01 UTC"
-    },
-    {
-        "id": 23,
-        "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
-        "summary": "Yemeni forces, backed by the Saudi coalition, have claimed a series of attacks on the Houthis across Taiz and Lahij.",
-        "category": "GLOBAL",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 24,
-        "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-        "summary": "The killing of Bilal Abu Issa comes amid the group&#039;s widespread protests against the Lebanese government.",
+        "title": "Three explosions in Beirut’s southern suburbs",
+        "summary": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold.",
         "category": "GLOBAL",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 25,
-        "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
-        "summary": "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
+        "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+        "summary": "The world&#039;s second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism.",
         "category": "GLOBAL",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 26,
-        "title": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
-        "summary": "Italian goalkeeper&#039;s mistake against Newcastle is his sixth error to lead directly to a goal this season.",
+        "title": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
+        "summary": "Authorities say ousted PM, who faces death sentence, will be immediately arrested if she returns.",
         "category": "GLOBAL",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 27,
-        "title": "Las Vegas continues sporting transformation with NBA expansion franchise",
-        "summary": "NBA heading to Las Vegas in first league expansion for more than 20 years, as city set to complete Major League lineup.",
+        "title": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+        "summary": "Source of explosions in Hezbollah stronghold unclear as Lebanese and Israeli security sources offer conflicting reports.",
         "category": "GLOBAL",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 28,
-        "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
-        "summary": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
+        "title": "Third Christmas stampede in Nigeria kills 12",
+        "summary": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period.",
         "category": "GLOBAL",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 29,
-        "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
-        "summary": "UN migration agency says 5,000 people flee the town in a single day.",
+        "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+        "summary": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
         "category": "GLOBAL",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 30,
-        "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
-        "summary": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
+        "title": "Serbia’s Saicic set to win presidential vote",
+        "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
         "category": "GLOBAL",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 31,
-        "title": "Trump has not lost his power to shape US politics",
-        "summary": "Even as a lame-duck president, he has the capacity to determine the future of the GOP.",
+        "title": "After France, who will shape the Sahel?",
+        "summary": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
         "category": "GLOBAL",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 32,
-        "title": "One killed as two trains collide in northern Egypt",
-        "summary": "At least one person was killed and another injured after two trains collided in Egypt’s Dakahlia governorate on Saturday",
+        "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+        "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
         "category": "GLOBAL",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 33,
-        "title": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
-        "summary": "As Dr Abu Safia faces abuse in detention, Israel continues to devastate Gaza&#039;s healthcare.",
+        "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+        "summary": "The president accused the Export Controls Modernization Act of 2026 of harming the US&#039;s relationship with China.",
         "category": "GLOBAL",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 34,
-        "title": "Panic inside New Jersey shopping mall amid reports of active shooter",
-        "summary": "Boxing Day shoppers took cover after a gunman opened fire inside the American Dream Mall in New Jersey.",
+        "title": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
+        "summary": "The explosions come a day after Israeli forces assassinated a Hezbollah commander south of Beirut.",
         "category": "GLOBAL",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 35,
-        "title": "‘A small trailer’: Bishnoi gang behind shooting at Delhi's Aslam Chicken Restaurant",
-        "summary": "Police said gang claimed responsibility for Saturday's firing at Aslam Restaurant near Jama Masjid. Post linked firing to ignored ...",
-        "category": "INDIA",
-        "source": "Times of India",
-        "url": "https://timesofindia.indiatimes.com/india/a-small-trailer-bishnoi-gang-claims-responsibility-for-shooting-at-aslam-restaurant-in-delhi/articleshow/137059260.cms",
-        "timestamp": "10:01 UTC"
+        "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+        "summary": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
+        "category": "GLOBAL",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 36,
-        "title": "MP man's three children watch as he sets himself ablaze outside SP office",
-        "summary": "Mehar Singh Kushwaha set himself on fire outside Dewas police headquarters, with three children present. He alleged police acted a...",
-        "category": "INDIA",
-        "source": "Times of India",
-        "url": "https://timesofindia.indiatimes.com/city/bhopal/mp-man-booked-for-drunk-driving-sets-himself-ablaze-outside-sp-office-with-3-children-present-video-emerges/articleshow/137063097.cms",
-        "timestamp": "10:01 UTC"
-    },
-    {
-        "id": 37,
-        "title": "Coimbatore police recover missing head of woman techie murdered by her boyfriend",
-        "summary": "Police recovered the head of murdered techie Swathi from Valankulam lake in Coimbatore on Saturday. Investigators found it wrapped...",
-        "category": "INDIA",
-        "source": "Times of India",
-        "url": "https://timesofindia.indiatimes.com/city/coimbatore/coimbatore-police-recover-missing-head-of-woman-techie-murdered-by-her-boyfriend/articleshow/137060665.cms",
-        "timestamp": "10:01 UTC"
-    },
-    {
-        "id": 38,
-        "title": "From Ukraine to Iran: A year of force and faltering truces",
+        "title": "Awami League claims 1 protester dead after Bangladesh forces open fire",
         "summary": "No summary provided by source.",
         "category": "INDIA",
         "source": "Times of India",
-        "url": "https://timesofindia.indiatimes.com/india/from-ukraine-to-iran-a-year-of-force-and-faltering-truces/articleshow/137060108.cms",
-        "timestamp": "10:01 UTC"
+        "url": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-braces-for-hasinas-return-amid-political-unrest-dhaka-on-high-alert-top-developments/articleshow/137094895.cms",
+        "timestamp": "03:29 UTC"
+    },
+    {
+        "id": 37,
+        "title": "'Can start WW-3, Taiwan attack inevitable': Trump warns Republicans over chip bill",
+        "summary": "No summary provided by source.",
+        "category": "INDIA",
+        "source": "Times of India",
+        "url": "https://timesofindia.indiatimes.com/world/us/can-start-ww-3-taiwan-attack-inevitable-trump-warns-republicans-over-chip-bill/articleshow/137095036.cms",
+        "timestamp": "03:29 UTC"
+    },
+    {
+        "id": 38,
+        "title": "5.2 balls per six: The incredible T20 record that puts Vaibhav Sooryavanshi on top",
+        "summary": "The moment came after India captain Shreyas Iyer won the toss and decided to bat first at the Maharashtra Cricket Association Stad...",
+        "category": "INDIA",
+        "source": "Times of India",
+        "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/5-2-balls-per-six-the-incredible-t20-record-that-puts-vaibhav-sooryavanshi-on-top/articleshow/137095339.cms",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 39,
-        "title": "‘Not a big concern’: Tilak backs Shreyas to bounce back, says India’s wins matter more",
-        "summary": "Tilak Varma backed Shreyas Iyer to bounce back after the batter scored two and zero against Sri Lanka. With India already leading ...",
+        "title": "6 young cricketers killed, 10 injured as lorry rams Toofan vehicle in Andhra",
+        "summary": "Six members of a Nandikotkur cricket team died when their vehicle collided with a lorry near Aspari. The players were returning fr...",
         "category": "INDIA",
         "source": "Times of India",
-        "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/not-a-big-concern-tilak-varma-backs-shreyas-iyer-to-bounce-back-says-indias-wins-matter-more/articleshow/137061878.cms",
-        "timestamp": "10:01 UTC"
+        "url": "https://timesofindia.indiatimes.com/city/vijayawada/six-young-cricketers-killed-10-injured-as-lorry-rams-toofan-vehicle-in-andhra-pradesh/articleshow/137094765.cms",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 40,
-        "title": "Microsoft finds hackers ‘arguing’ with AI agents in chats from hundreds of open servers",
-        "summary": "Microsoft researchers recovered hackers’ conversations with AI agents from hundreds of publicly accessible servers controlled by c...",
+        "title": "Data centre protests spread in Massachusetts, report claims 'Chinese connection'",
+        "summary": "Residents opposing data centres encountered PSL activists at rallies in Sutton and Lowell, drawing scrutiny. An Atlantic report li...",
         "category": "INDIA",
         "source": "Times of India",
-        "url": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-caught-hackers-arguing-with-their-ai-agents-chats-pulled-from-hundreds-of-servers-that-hackers-left-open/articleshow/137057087.cms",
-        "timestamp": "10:01 UTC"
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/as-data-centre-protests-spread-in-massachusetts-report-claims-chinese-connection-meta-top-exec-andy-stone-agrees-says-those-fighting-data-centers-may-have-acquired-some-strange-bedfellows/articleshow/137094850.cms",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 41,
-        "title": "Planning New Year in Maldives? Island nation takes U-turn on celebrations",
-        "summary": "Maldives tourism ministry said resorts can continue Christmas and New Year celebrations without changing programmes. The ministry ...",
+        "title": "Ohio couple got $490k for Tennessee home; judge dismisses suit over demolition",
+        "summary": "An Ohio couple lost their federal lawsuit challenging Pigeon Forge's acquisition and demolition of their Tennessee home. Judge Cha...",
         "category": "INDIA",
         "source": "Times of India",
-        "url": "https://timesofindia.indiatimes.com/world/rest-of-world/planning-new-year-in-maldives-island-nation-takes-u-turn-on-christmas-ny-celebrations-all-you-need-to-know/articleshow/137060471.cms",
-        "timestamp": "10:01 UTC"
+        "url": "https://timesofindia.indiatimes.com/world/us/an-ohio-couple-bought-a-tennessee-house-nine-months-after-the-city-approved-a-road-through-it-they-received-490000-when-the-property-was-acquired-but-a-judge-has-now-dismissed-their-lawsuit-over-its-demolition/articleshow/137086407.cms",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 42,
-        "title": "Illinois landlord kept $2,746 of tenants' deposit; court upholds $17,803 award",
-        "summary": "An Illinois appellate court affirmed a $17,802.72 judgment against landlord Goran Gjeorgievski over tenant protection violations. ...",
+        "title": "'Starting from zero again': Ishan Kishan reveals his biggest priority",
+        "summary": "Ishan Kishan was named Player of the Series after India completed a 3-0 T20I sweep against Sri Lanka. He scored 138 runs across th...",
         "category": "INDIA",
         "source": "Times of India",
-        "url": "https://timesofindia.indiatimes.com/world/us/two-illinois-tenants-said-their-landlord-kept-2746-of-their-4200-deposit-for-plumbing-repainting-and-association-fees-appeals-judges-have-now-upheld-a-17802-72-judgment-against-him-over-broken-rental-rules/articleshow/137032223.cms",
-        "timestamp": "10:01 UTC"
+        "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/starting-from-zero-again-ishan-kishan-reveals-his-biggest-priority-after-record-breaking-year/articleshow/137094599.cms",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 43,
-        "title": "Train-wrecking offences to be brought under NIA Act through proposed Railways Bill",
-        "summary": "The Railways (Amendment) Bill, 2026, is set for introduction in Rajya Sabha and proposes safety measures. It would establish rules...",
+        "title": "Google ‘bans’ Gemini Carbon and Neon AI models from helping crack encryption",
+        "summary": "Google adds safeguards to Gemini Carbon and Neon to limit AI attacks on encryption systems. It will clarify its policy while prese...",
         "category": "INDIA",
         "source": "Times of India",
-        "url": "https://timesofindia.indiatimes.com/business/india-business/train-wrecking-offences-to-be-brought-under-nia-act-through-proposed-railways-bill/articleshow/137062802.cms",
-        "timestamp": "10:01 UTC"
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-bans-gemini-carbon-and-neon-ai-models-from-helping-crack-encryption-that-anthropics-al-found-weakness-in/articleshow/137095068.cms",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 44,
-        "title": "Elon Musk warns humans may lose control of AI by 2027",
-        "summary": "Elon Musk warned superintelligence could outperform nearly everyone across tasks by 2027, citing MIT physicist Max Tegmark. Tegmar...",
+        "title": "10 months of Middle East conflict: How much Brent Crude, WTI cost today",
+        "summary": "Oil prices fell Monday as easing Middle East supply concerns outweighed ongoing regional tensions. WTI declined 1.20% to $79.96, w...",
         "category": "INDIA",
         "source": "Times of India",
-        "url": "https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-has-an-ai-warning-for-everyone-shares-video-that-warns-the-year-2027-is-when-humans-will-lose-control-of-/articleshow/137056163.cms",
-        "timestamp": "10:01 UTC"
+        "url": "https://timesofindia.indiatimes.com/business/international-business/10-months-of-middle-east-conflict-how-much-brent-crude-wti-cost-today/articleshow/137094917.cms",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 45,
-        "title": "7 dead in J&amp;K in 24 hours; 1 girl missing after avalanche hits Bandipora village",
-        "summary": "An avalanche struck Angayikot village in Jammu and Kashmir’s Bandipora district early Saturday, killing three people. One person r...",
+        "title": "Rajasthan boy, 14, who saved five children from river wins Bal Puraskar",
+        "summary": "Saurabh rescued five children from the Parvati river in Dholpur after they entered deeper water. His sister Sonam and two other ch...",
         "category": "INDIA",
         "source": "Times of India",
-        "url": "https://timesofindia.indiatimes.com/city/jammu/3-dead-1-missing-after-avalanche-hits-angayikot-village-in-jammu/articleshow/137051994.cms",
-        "timestamp": "10:01 UTC"
+        "url": "https://timesofindia.indiatimes.com/life-style/people/in-april-2026-a-14-year-old-rajasthan-boy-rescued-five-children-from-the-parvati-river-but-could-not-save-his-own-sister-saurabh-kushwaha-has-now-been-selected-for-the-pradhan-mantri-rashtriya-bal-puraskar/articleshow/137077667.cms",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 46,
-        "title": "Kentucky man's 1955 Jackson Hole photos found by granddaughter, now in museum",
-        "summary": "A local history museum is bringing 1955 Jackson Hole into view through photographs by Orson Arvin. His granddaughter, Emma, uncove...",
+        "title": "Born with Down syndrome in 1946, John Rout celebrates 80th birthday with family",
+        "summary": "John Rout turned 80 in Red Deer, Alberta, with family and friends. Born in New Zealand in 1946, he was raised at home despite pres...",
         "category": "INDIA",
         "source": "Times of India",
-        "url": "https://timesofindia.indiatimes.com/world/us/in-1955-a-kentucky-man-photographed-wyomings-jackson-hole-while-working-on-its-roads-and-later-became-a-doctor-decades-later-his-granddaughter-found-the-slides-in-storage-and-they-are-now-in-a-museum/articleshow/137054449.cms",
-        "timestamp": "10:01 UTC"
+        "url": "https://timesofindia.indiatimes.com/world/canada/john-routs-parents-refused-to-send-him-to-an-institution-when-he-was-born-with-down-syndrome-in-1946-after-years-apart-from-his-family-he-has-celebrated-his-80th-birthday-with-loved-ones-in-alberta/articleshow/136994799.cms",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 47,
-        "title": "RTI Activist Shot Dead In Delhi's Dwarka, Assailants Fired Three Rounds",
-        "summary": "During the investigation, police recovered three empty cartridges from the crime scene.",
+        "title": "US agency confirms collapse at Anthropic data centre site, reviving Elon Musk’s warning",
+        "summary": "High winds collapsed steel framing at Nscale’s Monarch Compute Campus, West Virginia, on December 6. No workers were present, but ...",
         "category": "INDIA",
-        "source": "News18",
-        "url": "https://www.news18.com/india/rti-activist-shot-dead-in-delhi-dwarka-assailants-fired-three-rounds-10485016.html",
-        "timestamp": "10:01 UTC"
+        "source": "Times of India",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/us-state-agency-confirms-collapse-at-data-centre-site-nscale-is-building-for-anthropic-that-triggered-ai-funding-crisis-fears-including-warning-from-elon-musk/articleshow/137091186.cms",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 48,
-        "title": "‘99% Films Certified By Regional Committees, Not The Panel’: CBFC Chief On King Controversy",
-        "summary": "| Amid the controversy surrounding Shah Rukh Khan’s upcoming film ‘King’ and its reported Maa Durga Puja fight scene removal, CBFC...",
+        "title": "Criminal Cases Over Vande Mataram? Karnataka Minister Warns Against Singing Beyond 2 Stanzas At Official Events",
+        "summary": "The minister said state government's guidelines on singing Vande Mataram were binding on both organisers and participants at offic...",
         "category": "INDIA",
         "source": "News18",
-        "url": "https://www.news18.com/videos/breaking-news/99-films-certified-by-regional-committees-not-the-panel-cbfc-chief-on-king-controversy-10485008.html",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.news18.com/india/criminal-cases-over-vande-mataram-karnataka-minister-warns-against-singing-beyond-2-stanzas-at-official-events-ws-l-10485529.html",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 49,
-        "title": "'Would Have Provided Security': DK Shivakumar Says Virat Kohli Had Not Informed Govt Of His Visit",
-        "summary": "Karnataka Chief Minister DK Shivakumar has reacted to the incident in which cricket star Virat Kohli’s car was allegedly mobbed by...",
+        "title": "6 Young Cricketers Killed, 10 Injured As Lorry Rams Into Vehicle In Andhra Pradesh",
+        "summary": "The players were travelling in a Toofan vehicle when the lorry collided with it, leaving the vehicle severely damaged.",
         "category": "INDIA",
         "source": "News18",
-        "url": "https://www.news18.com/videos/india/would-have-provided-security-dk-shivakumar-says-virat-kohli-had-not-informed-govt-of-his-visit-10485000.html",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.news18.com/india/6-young-cricketers-killed-10-injured-as-lorry-rams-into-vehicle-in-andhra-pradesh-ws-l-10485520.html",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 50,
-        "title": "Cricketer Mohammed Shami Takes Political Plunge, Joins RLD In Presence Of Jayant Chaudhary Ahead Of UP Polls",
-        "summary": "Shami had also attended Prime Minister Narendra Modi's public meeting in Hapur on December 23. The cricketer welcomed the Prime Mi...",
+        "title": "Delhi Weather Update: Early Morning Rain Brings Chilly Winds, IMD Warns Of Dense Fog",
+        "summary": "Delhi received light rainfall, bringing a fresh winter chill as IMD forecasts falling temperatures, dense fog, and rain across sev...",
         "category": "INDIA",
         "source": "News18",
-        "url": "https://www.news18.com/india/cricketer-mohammed-shami-takes-political-plunge-joins-rld-in-presence-of-jayant-chaudhary-ahead-of-up-polls-10484961.html",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.news18.com/india/delhi-weather-update-early-morning-rain-brings-chilly-winds-imd-warns-of-dense-fog-ws-l-10485510.html",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 51,
-        "title": "IMD Issues Red Alert For Kashmir As Heavy Snowfall Disrupts Life, Damages Shikaras",
-        "summary": "Amid the weather disruption, CM Omar Abdullah on Sunday visited Dal Lake to meet families affected by a recent fire that damaged s...",
+        "title": "K Jayakumar, Travancore Devaswom Board President, Dies Of Cardiac Arrest At 75",
+        "summary": "According to news agency PTI, Jayakumar suffered the cardiac arrest while descending from the hill shrine to Pamba after the Manda...",
         "category": "INDIA",
         "source": "News18",
-        "url": "https://www.news18.com/india/imd-issues-red-alert-for-kashmir-as-heavy-snowfall-disrupts-life-damages-shikaras-ws-l-10484956.html",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.news18.com/india/k-jayakumar-travancore-devaswom-board-president-dies-of-cardiac-arrest-at-75-ws-l-10485441.html",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 52,
-        "title": "'Would Have Provided Security': DK Shivakumar Says Virat Kohli Had Not Informed Karnataka Govt Of His Visit",
-        "summary": "DK Shivakumar says Virat Kohli would have received adequate security during his Kabini visit had he informed the Karnataka governm...",
+        "title": "Modi Govt’s 2026 Report Card: The Big Promises, The Achievements And The Unfinished Agenda",
+        "summary": "The government’s political & economic vision has revolved around transforming India into a developed economy, strengthening nation...",
         "category": "INDIA",
         "source": "News18",
-        "url": "https://www.news18.com/india/virat-kohli-anushka-sharma-car-mobbed-kabini-dk-shivakumar-security-karnataka-ws-l-10484837.html",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.news18.com/india/modi-govts-2026-report-card-the-big-promises-the-achievements-and-the-unfinished-agenda-ws-l-10485276.html",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 53,
-        "title": "Shah Rukh Khan’s King Removes Maa Durga Puja Fight Scene After Objections, Legal Notice | News18",
-        "summary": "Shah Rukh Khan’s upcoming film ‘King’ has reportedly removed a fight sequence featuring a Maa Durga Puja backdrop following object...",
+        "title": "Who Is 'Lucifer Everylove'? US Presidential Candidate With Anti-Trump Past Now Jailed In India",
+        "summary": "Lucifer Avery Lever, the American national who has a history of anti-Donald Trump activism, is facing an alleged passport and visa...",
         "category": "INDIA",
         "source": "News18",
-        "url": "https://www.news18.com/videos/india/shah-rukh-khan-s-king-removes-maa-durga-puja-fight-scene-after-objections-legal-notice-news18-10484927.html",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.news18.com/india/who-is-lucifer-everylove-us-presidential-candidate-with-anti-trump-past-now-jailed-in-india-ws-l-10485429.html",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 54,
-        "title": "Mohammed Shami's Political Innings? Cricketer Meets Jayant Chaudhary As RLD Entry Buzz Grows | N18",
-        "summary": "Indian cricketer Mohammed Shami could be preparing for a new innings beyond the cricket field, with speculation growing over his p...",
+        "title": "'Attending Parliament Not An Emergency': High Court Quashes Amritpal Singh's Custody Parole",
+        "summary": "Justice Anoop Chitkara made it clear that an elected representative's position does not automatically entitle them to temporary re...",
         "category": "INDIA",
         "source": "News18",
-        "url": "https://www.news18.com/videos/breakingnews/mohammed-shami-s-political-innings-cricketer-meets-jayant-chaudhary-as-rld-entry-buzz-grows-n18-10484929.html",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.news18.com/india/attending-parliament-not-an-emergency-high-court-quashes-amritpal-singhs-custody-parole-ws-l-10485424.html",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 55,
-        "title": "Virat Kohli Speaks Out After Fans Crowd Family Car, Calls For Respect And Personal Space | News18",
-        "summary": "Virat Kohli has spoken out after a disturbing experience during a family holiday in Kabini, Karnataka, alleging that fans surround...",
+        "title": "BJP's Tribal MPs Vs Congress: Parliament Set For Major Showdown Over Tribal Rights On Monday",
+        "summary": "BJP floor managers have decided to field exclusively tribal MPs to highlight the PM Modi government's initiatives for Adivasi welf...",
         "category": "INDIA",
         "source": "News18",
-        "url": "https://www.news18.com/videos/breakingnews/virat-kohli-speaks-out-after-fans-crowd-family-car-calls-for-respect-and-personal-space-news18-10484871.html",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.news18.com/india/bjps-tribal-mps-vs-congress-parliament-set-for-major-showdown-over-tribal-rights-on-monday-ws-rt-10485395.html",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 56,
-        "title": "Weather Alert: Thunderstorms Likely In Punjab, Dense Fog Warning Across North India | News18",
-        "summary": "The India Meteorological Department (IMD) has issued a weather warning for parts of north India, forecasting thunderstorms in Punj...",
+        "title": "From Wider Markets To Diverse Products: PM Modi Sets 3 Priorities For States To Achieve $1 Trillion In Exports",
+        "summary": "Prime Minister Narendra Modi urged states to adopt proactive strategies to maximize FTA opportunities, boost exports to one trilli...",
         "category": "INDIA",
         "source": "News18",
-        "url": "https://www.news18.com/videos/breakingnews/weather-alert-thunderstorms-likely-in-punjab-dense-fog-warning-across-north-india-news18-10484861.html",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.news18.com/india/pm-modi-sets-3-priorities-for-states-to-achieve-1-trillion-in-exports-fta-free-trade-agreements-ws-l-10485346.html",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 57,
-        "title": "Nine Dead as Relentless Snowfall and Heavy Rains Batter Jammu Kashmir And Ladakh | News18",
-        "summary": "Heavy snowfall and rain have lashed Jammu and Kashmir as an active Western Disturbance brings severe weather conditions across the...",
+        "title": "BJP Issues Three-Line Whip To MPs As Lok Sabha Gears Up To Debate Tribal Rights On Monday",
+        "summary": "The discussion will be initiated by BJP MP Faggan Singh Kulaste and Congress MP Gaurav Gogoi.",
         "category": "INDIA",
         "source": "News18",
-        "url": "https://www.news18.com/videos/breaking-news/nine-dead-as-relentless-snowfall-and-heavy-rains-batter-jammu-kashmir-and-ladakh-news18-10484855.html",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.news18.com/india/bjp-issues-three-line-whip-to-mps-as-lok-sabha-gears-up-to-debate-tribal-rights-on-monday-10485320.html",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 58,
-        "title": "Chhattisgarh Local Body Polls: BJP Sweeps All Three Nagar Panchayats In South Bastar | News18",
-        "summary": "The Bharatiya Janata Party has scored a major victory in the Chhattisgarh local body elections, sweeping all three Nagar Panchayat...",
+        "title": "'Factually Incorrect': EC Rejects Akhilesh's Claim That BJP-Linked Firm Got UP CEO's Rs 1.47 Cr Contract",
+        "summary": "The poll body said the contract was awarded to Vermillion after a combined technical and financial evaluation under the Quality an...",
         "category": "INDIA",
         "source": "News18",
-        "url": "https://www.news18.com/videos/breakingnews/chhattisgarh-local-body-polls-bjp-sweeps-all-three-nagar-panchayats-in-south-bastar-news18-10484858.html",
-        "timestamp": "10:01 UTC"
+        "url": "https://www.news18.com/india/factually-incorrect-ec-rejects-akhileshs-claims-of-irregularities-in-up-ceos-1-47-crore-social-media-contract-ws-r-10485314.html",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 59,
+        "title": "Punjab Congress Leader's Son Shot Dead In Hoshiarpur, Body Found Near Isolated Stretch",
+        "summary": "According to police, the body was discovered along the Attowal-Marnaian Kalan road, a relatively isolated stretch, on Sunday after...",
+        "category": "INDIA",
+        "source": "News18",
+        "url": "https://www.news18.com/india/punjab-congress-leader-son-pratham-sharma-shot-dead-in-hoshiarpur-body-found-near-isolated-stretch-10485275.html",
+        "timestamp": "03:29 UTC"
+    },
+    {
+        "id": 60,
         "title": "Five videos, and video programs, of note: 2026 in review",
         "summary": "With almost 150 editorial videos produced in 2026, it&#8217;s hard to pick favorites. ",
         "category": "DEFENSE",
         "source": "Breaking Defense",
         "url": "https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review/",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 60,
+        "id": 61,
         "title": "Breaking Defense Europe’s 5 most-clicked stories: 2026 in review",
         "summary": "A look at the stories that caught the eyes of our European audience. ",
         "category": "DEFENSE",
         "source": "Breaking Defense",
         "url": "https://breakingdefense.com/2026/12/breaking-defense-europes-5-most-clicked-stories-2026-in-review/",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 61,
+        "id": 62,
         "title": "DoD cyber strategy seeks ‘new normal’ for integration of digital capabilities in campaign plans",
         "summary": "The new strategy, the first since 2023, seeks to end a &#8220;defensive-centric&#8221; posture in cyberspace, Assistant Secretary ...",
         "category": "DEFENSE",
         "source": "Breaking Defense",
         "url": "https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans/",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 62,
+        "id": 63,
         "title": "Breaking Defense’s 5 most-clicked stories: 2026 in review",
         "summary": "We don&#8217;t live and die by metrics, but it&#8217;s still fun to watch the numbers go up.",
         "category": "DEFENSE",
         "source": "Breaking Defense",
         "url": "https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review/",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 63,
+        "id": 64,
         "title": "SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations",
         "summary": "For the first time, SpaceX addressed issues surrounding alleged slowing of satellite capabilities in Ukraine in October.",
         "category": "DEFENSE",
         "source": "Breaking Defense",
         "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 64,
+        "id": 65,
         "title": "A major weapons buildup and a blue wave: 2026 in review",
         "summary": "A look at some of the biggest stories in 2026 from the defense industry to the halls of Congress.",
         "category": "DEFENSE",
         "source": "Breaking Defense",
         "url": "https://breakingdefense.com/2026/12/a-major-weapons-buildup-and-a-blue-wave-2026-in-review/",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 65,
+        "id": 66,
         "title": "A NATO ‘victory’ blueprint and the death of FCAS: 2026 in review",
         "summary": "Ultimately, an industrial dispute between Airbus and Dassault over leadership and workshare issues relating to the New Generation ...",
         "category": "DEFENSE",
         "source": "Breaking Defense",
         "url": "https://breakingdefense.com/2026/12/a-nato-victory-blueprint-and-the-death-of-fcas-2026-in-review/",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 66,
+        "id": 67,
         "title": "In space, riding the (solar) storm: 2026 in review",
         "summary": "It&#8217;s been pretty darn bumpy up there this year. ",
         "category": "DEFENSE",
         "source": "Breaking Defense",
         "url": "https://breakingdefense.com/2026/12/in-space-riding-the-solar-storm-2026-in-review/",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 67,
+        "id": 68,
         "title": "AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review",
         "summary": "Artificial intelligence systems have evolved in just a few years from niche experiments to omnipresence — and 2026 saw the US mili...",
         "category": "DEFENSE",
         "source": "Breaking Defense",
         "url": "https://breakingdefense.com/2026/12/ai-is-everywhere-from-iran-airstrikes-to-muddy-fields-2026-in-review/",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 68,
+        "id": 69,
         "title": "The changing landscape of military space",
         "summary": "As space becomes increasingly contested, this eBook examines the capabilities, strategies and priorities shaping the future of mil...",
         "category": "DEFENSE",
         "source": "Breaking Defense",
         "url": "https://breakingdefense.com/2026/12/the-changing-landscape-of-military-space/",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 69,
+        "id": 70,
         "title": "State clears potential arms sales for Saudi Arabia, Canada, UK",
         "summary": "Riyadh was approved to buy a $12 billion missile warning satellite constellation, while Ottawa was cleared to buy helicopters, and...",
         "category": "DEFENSE",
         "source": "Breaking Defense",
         "url": "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 70,
+        "id": 71,
         "title": "China’s shadow looms over the Indo-Pacific as regional defense spending surges: 2026 in review",
         "summary": "The region had an otherwise relatively quiet year against the backdrop of conflict in the Middle East.",
         "category": "DEFENSE",
         "source": "Breaking Defense",
         "url": "https://breakingdefense.com/2026/12/chinas-shadow-looms-over-the-indo-pacific-as-regional-defense-spending-surges-2026-in-review/",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 71,
+        "id": 72,
+        "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+        "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed...",
+        "category": "MARKETS",
+        "source": "Crypto",
+        "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "timestamp": "03:29 UTC"
+    },
+    {
+        "id": 73,
+        "title": "The $10B question: Where is crypto safe after 2026?",
+        "summary": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both a...",
+        "category": "MARKETS",
+        "source": "Crypto",
+        "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "timestamp": "03:29 UTC"
+    },
+    {
+        "id": 74,
+        "title": "The West is building walls. Build your plan B first",
+        "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to...",
+        "category": "MARKETS",
+        "source": "Crypto",
+        "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "timestamp": "03:29 UTC"
+    },
+    {
+        "id": 75,
+        "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+        "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales ...",
+        "category": "MARKETS",
+        "source": "Crypto",
+        "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "timestamp": "03:29 UTC"
+    },
+    {
+        "id": 76,
         "title": "US crypto regulation: The year in review and what’s at stake in 2027",
         "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the fu...",
         "category": "MARKETS",
         "source": "Crypto",
         "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 72,
+        "id": 77,
         "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
         "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator p...",
         "category": "MARKETS",
         "source": "Crypto",
         "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 73,
+        "id": 78,
         "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
         "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido d...",
         "category": "MARKETS",
         "source": "Crypto",
         "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 74,
+        "id": 79,
         "title": "Bitcoin went mainstream, but can it stay revolutionary?",
         "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freed...",
         "category": "MARKETS",
         "source": "Crypto",
         "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 75,
+        "id": 80,
         "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
         "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
         "category": "MARKETS",
         "source": "Crypto",
         "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 76,
+        "id": 81,
         "title": "Here’s what happened in crypto today",
         "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain...",
         "category": "MARKETS",
         "source": "Crypto",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 77,
+        "id": 82,
         "title": "Coinbase confirms exploit on Christmas, says user funds safe",
         "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its system...",
         "category": "MARKETS",
         "source": "Crypto",
         "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
-        "id": 78,
+        "id": 83,
         "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
         "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further...",
         "category": "MARKETS",
         "source": "Crypto",
         "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "timestamp": "10:01 UTC"
-    },
-    {
-        "id": 79,
-        "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-        "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $29...",
-        "category": "MARKETS",
-        "source": "Crypto",
-        "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "timestamp": "10:01 UTC"
-    },
-    {
-        "id": 80,
-        "title": "6 of the biggest crypto security questions this year",
-        "summary": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027...",
-        "category": "MARKETS",
-        "source": "Crypto",
-        "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "timestamp": "10:01 UTC"
-    },
-    {
-        "id": 81,
-        "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-        "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder D...",
-        "category": "MARKETS",
-        "source": "Crypto",
-        "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "timestamp": "10:01 UTC"
-    },
-    {
-        "id": 82,
-        "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-        "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
-        "category": "MARKETS",
-        "source": "Crypto",
-        "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "timestamp": "10:01 UTC"
-    },
-    {
-        "id": 83,
-        "title": "Dav1d 1.6.0 Concorde",
-        "summary": "Comments",
-        "category": "TECH",
-        "source": "Hacker News",
-        "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-        "timestamp": "10:01 UTC"
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 84,
-        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "title": "M4 Max on Linux: up to 2.8× the battery life",
         "summary": "Comments",
         "category": "TECH",
         "source": "Hacker News",
-        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-        "timestamp": "10:01 UTC"
+        "url": "https://axxzywastaken.github.io/aurora-feed/",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 85,
-        "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+        "title": "Pulling up the ladder, locking down the future",
         "summary": "Comments",
         "category": "TECH",
         "source": "Hacker News",
-        "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-        "timestamp": "10:01 UTC"
+        "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 86,
-        "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+        "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
         "summary": "Comments",
         "category": "TECH",
         "source": "Hacker News",
-        "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-        "timestamp": "10:01 UTC"
+        "url": "https://status.ansible.community",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 87,
-        "title": "Stryker – What is mutation testing?",
+        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
         "summary": "Comments",
         "category": "TECH",
         "source": "Hacker News",
-        "url": "https://stryker-mutator.io/docs/",
-        "timestamp": "10:01 UTC"
+        "url": "http://chunkofcoal.com/posts/gpu-json/",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 88,
-        "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+        "title": "AI in 2050: Three obsessions and a utopia",
         "summary": "Comments",
         "category": "TECH",
         "source": "Hacker News",
-        "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
-        "timestamp": "10:01 UTC"
+        "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 89,
-        "title": "Dither is a programming language for creative coding",
+        "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
         "summary": "Comments",
         "category": "TECH",
         "source": "Hacker News",
-        "url": "https://dither-lang.netlify.app/",
-        "timestamp": "10:01 UTC"
+        "url": "https://echo.ls/smb1-ace/",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 90,
-        "title": "Revisiting Windows NT circa April 1991",
+        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
         "summary": "Comments",
         "category": "TECH",
         "source": "Hacker News",
-        "url": "https://www.pcjs.org/blog/2026/12/21/",
-        "timestamp": "10:01 UTC"
+        "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 91,
-        "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+        "title": "New Collision Attacks on SHA-512",
         "summary": "Comments",
         "category": "TECH",
         "source": "Hacker News",
-        "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-        "timestamp": "10:01 UTC"
+        "url": "https://eprint.iacr.org/2026/3595",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 92,
-        "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+        "title": "Everything I know about arithmetic tensor geometry",
         "summary": "Comments",
         "category": "TECH",
         "source": "Hacker News",
-        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-        "timestamp": "10:01 UTC"
+        "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 93,
-        "title": "Experimental Rust verifier for the SHRINCS signature scheme",
+        "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
         "summary": "Comments",
         "category": "TECH",
         "source": "Hacker News",
-        "url": "https://github.com/yuvadm/shrincs",
-        "timestamp": "10:01 UTC"
+        "url": "https://tinyapps.org/",
+        "timestamp": "03:29 UTC"
     },
     {
         "id": 94,
-        "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
         "summary": "Comments",
         "category": "TECH",
         "source": "Hacker News",
-        "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-        "timestamp": "10:01 UTC"
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "timestamp": "03:29 UTC"
+    },
+    {
+        "id": 95,
+        "title": "Model_Citizens: 40th Chaos Communication Congress",
+        "summary": "Comments",
+        "category": "TECH",
+        "source": "Hacker News",
+        "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+        "timestamp": "03:29 UTC"
     }
 ]

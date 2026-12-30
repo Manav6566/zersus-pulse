@@ -1,16 +1,16 @@
 {
     "social_pulse": [
-        "INDIA",
         "TRUMP",
+        "BANGLADESH",
         "CRACKDOWN",
-        "JAPAN",
-        "TALKS",
-        "CAPITAL"
+        "INDIA",
+        "HASINA",
+        "RETURN"
     ],
     "daily_figurements": {
         "weibo_activity": "SURGING",
         "market_sentiment": "OPTIMISTIC",
         "data_nodes": "58"
     },
-    "last_updated": "05:00 UTC"
+    "last_updated": "03:49 UTC"
 }

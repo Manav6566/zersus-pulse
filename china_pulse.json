@@ -1,16 +1,16 @@
 {
     "social_pulse": [
+        "BANGLADESH",
         "TRUMP",
         "INDIA",
-        "BANGLADESH",
-        "CRACKDOWN",
+        "PARTY",
         "SOUTH",
-        "CAPITAL"
+        "CRACKDOWN"
     ],
     "daily_figurements": {
         "weibo_activity": "SURGING",
         "market_sentiment": "OPTIMISTIC",
         "data_nodes": "58"
     },
-    "last_updated": "04:09 UTC"
+    "last_updated": "03:45 UTC"
 }
